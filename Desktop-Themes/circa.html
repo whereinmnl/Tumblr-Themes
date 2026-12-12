@@ -1,0 +1,3393 @@
+<!---------------------------------------------------
+【 ＴＨＥＭＥ　ＢＹ　ＲＥＬＡ　ＯＦ　ＷＨＥＲＥＩＮＭＮＬ】
+
+MEET CIRCA - Inspired by classic Friendster & MySpace 
+
+Credits:
+- Basecode: eggdesign
+- Poll and audio codes: glennthemes
+- Tags idea: katebeckets
+- Styles: Drawn from various resources and years of experience that I can no longer list individually, though I am deeply grateful for them. If you spot your code, please message me so I can credit you.
+
+Terms:
+- Keep the credit badge visible.
+- Personal use only: do not resell, redistribute, or claim this code as your own.
+- Do not use this theme as a base for a release.
+- Feel free to customize colors and fonts, as long as the credit link stays intact.
+- Always link back to the original blog post.
+----------------------------------------------------->
+
+
+<!DOCTYPE html>
+<html> 
+    <head>
+        <title>{Title}</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <link rel="shortcut icon" href="{Favicon}">
+        <link rel="alternate" type="application/rss+xml" href="{RSS}">
+        {block:Description}<meta name="description" content="{MetaDescription}" />{/block:Description}
+
+        {block:Options}
+        <meta name="color:Page Background" content="#edf3f8"/>
+        <meta name="color:Card Background" content="#ffffff"/>
+        <meta name="color:Header Blue" content="#1e78be"/>
+        <meta name="color:Header Text" content="#ffffff"/>
+        <meta name="color:Friendster Orange" content="#f58220"/>
+        <meta name="color:Box Header Background" content="#e3f0fa"/>
+        <meta name="color:Box Header Text" content="#155d96"/>
+        <meta name="color:Text" content="#2b343b"/>
+        <meta name="color:Muted Text" content="#677682"/>
+        <meta name="color:Links" content="#1e78be"/>
+        <meta name="color:Links Hover" content="#f58220"/>
+        <meta name="color:Borders" content="#c5d9ea"/>
+        <meta name="color:Search Background" content="#ffffff"/>
+        <meta name="color:Search Text" content="#2b343b"/>
+
+        <meta name="font:Font" content="Trebuchet MS"/>
+        <meta name="font:Header Font" content="Trebuchet MS"/>
+
+        <meta name="select:Border Style" content="solid" title="Solid" />
+        <meta name="select:Border Style" content="dashed" title="Dashed" />
+        <meta name="select:Border Style" content="dotted" title="Dotted" />
+        <meta name="select:Border Style" content="double" title="Double" />
+
+        <meta name="select:Post Size" content="500px" title="500px" />
+        <meta name="select:Post Size" content="540px" title="540px" />
+        <meta name="select:Post Size" content="580px" title="580px" />
+        <meta name="select:Post Size" content="620px" title="620px" />
+        <meta name="select:Post Size" content="660px" title="660px" />
+
+        <meta name="text:Font Size" content="12.5px" />
+        <meta name="text:Blog Title Size" content="22px" />
+        <meta name="text:Box Header Size" content="12.5px" />
+        <meta name="text:Small Text Size" content="11px" />
+        <meta name="text:Border Width" content="1px" />
+        <meta name="text:Border Radius" content="8px" />
+
+        <meta name="if:Full Background" content="0"/>
+        <meta name="if:Show Profile Card" content="1"/>
+        <meta name="if:Show Online Pulse" content="1"/>
+        <meta name="if:Show Profile Metadata" content="1"/>
+        <meta name="if:Show Music Player" content="1"/>
+        <meta name="if:Show About Table" content="1"/>
+        <meta name="if:Show FAQ Ask Box" content="1"/>
+        <meta name="if:Show Featured Edits" content="1"/>
+        <meta name="if:Show Sideblogs" content="1"/>
+        <meta name="if:Show Featured Friends" content="1"/>
+        <meta name="if:Show Sidebar Bottom Banner" content="1"/>
+
+        <meta name="image:Background" content=""/>
+        <meta name="image:Banner" content=""/>
+        <meta name="image:Sidebar Avatar" content=""/>
+
+        <meta name="image:Edit 1 Avatar" content=""/>
+        <meta name="image:Edit 2 Avatar" content=""/>
+        <meta name="image:Edit 3 Avatar" content=""/>
+        <meta name="image:Edit 4 Avatar" content=""/>
+        <meta name="image:Edit 5 Avatar" content=""/>
+        <meta name="image:Edit 6 Avatar" content=""/>
+
+        <meta name="image:Sideblog 1 Avatar" content=""/>
+        <meta name="image:Sideblog 2 Avatar" content=""/>
+        <meta name="image:Sideblog 3 Avatar" content=""/>
+        <meta name="image:Sideblog 4 Avatar" content=""/>
+        <meta name="image:Sideblog 5 Avatar" content=""/>
+        <meta name="image:Sideblog 6 Avatar" content=""/>
+        <meta name="image:Sideblog 7 Avatar" content=""/>
+        <meta name="image:Sideblog 8 Avatar" content=""/>
+        <meta name="image:Sideblog 9 Avatar" content=""/>
+
+        <meta name="text:Profile Info Line" content="Preview Age &bull; Preview Status &bull; City / WWW" />
+        <meta name="text:Member Since" content="Preview Year" />
+        <meta name="text:Mood" content="preview mood" />
+        <meta name="text:Last Login" content="Preview Time" />
+    
+        <meta name="text:Status" content="Preview current status update message." />
+
+        <meta name="text:Quick Link 1 Title" content="Preview Link 1" />
+        <meta name="text:Quick Link 1 URL" content="/ask" />
+        <meta name="text:Quick Link 2 Title" content="Preview Link 2" />
+        <meta name="text:Quick Link 2 URL" content="/likes" />
+        <meta name="text:Quick Link 3 Title" content="Preview Link 3" />
+        <meta name="text:Quick Link 3 URL" content="/archive" />
+        <meta name="text:Quick Link 4 Title" content="Preview Link 4" />
+        <meta name="text:Quick Link 4 URL" content="/random" />
+        <meta name="text:Quick Link 5 Title" content="" />
+        <meta name="text:Quick Link 5 URL" content="" />
+        <meta name="text:Quick Link 6 Title" content="" />
+        <meta name="text:Quick Link 6 URL" content="" />
+
+        <meta name="text:Music Box Header" content="Preview Music Box" />
+        <meta name="text:Song Title" content="Preview Song Title" />
+        <meta name="text:Song Artist" content="Preview Artist Name" />
+        <meta name="text:Song Note" content="Preview listening note" />
+    <meta name="text:About Me" content="Preview about me text goes here." />
+        <meta name="text:Interests" content="Preview interest one, interest two, interest three" />
+        <meta name="text:Favorite Music" content="Preview genre one, genre two, genre three" />
+        <meta name="text:Favorite Media" content="Preview movie one, show two, book three" />
+
+        <meta name="text:FAQ Box Header" content="Preview FAQ &amp; Ask" />
+        <meta name="text:FAQ Box Tag" content="Preview Tag" />
+        <meta name="text:FAQ 1 Question" content="Preview question one?" />
+        <meta name="text:FAQ 1 Answer" content="Preview answer one goes here." />
+        <meta name="text:FAQ 2 Question" content="Preview question two?" />
+        <meta name="text:FAQ 2 Answer" content="Preview answer two goes here." />
+        <meta name="text:FAQ 3 Question" content="" />
+        <meta name="text:FAQ 3 Answer" content="" />
+        <meta name="text:Ask Box Link Title" content="Preview Ask Page Link" />
+
+        <meta name="text:Featured Edits Header" content="Preview Featured Edits" />
+        <meta name="text:Edit 1 URL" content="/" />
+        <meta name="text:Edit 2 URL" content="" />
+        <meta name="text:Edit 3 URL" content="" />
+        <meta name="text:Edit 4 URL" content="" />
+        <meta name="text:Edit 5 URL" content="" />
+        <meta name="text:Edit 6 URL" content="" />
+
+        <meta name="text:Sideblogs Header" content="Preview Sideblogs" />
+        <meta name="text:Sideblog 1 Name" content="Preview Sideblog 1" />
+        <meta name="text:Sideblog 1 URL" content="https://example.tumblr.com" />
+        <meta name="text:Sideblog 2 Name" content="" />
+        <meta name="text:Sideblog 2 URL" content="" />
+        <meta name="text:Sideblog 3 Name" content="" />
+        <meta name="text:Sideblog 3 URL" content="" />
+        <meta name="text:Sideblog 4 Name" content="" />
+        <meta name="text:Sideblog 4 URL" content="" />
+        <meta name="text:Sideblog 5 Name" content="" />
+        <meta name="text:Sideblog 5 URL" content="" />
+        <meta name="text:Sideblog 6 Name" content="" />
+        <meta name="text:Sideblog 6 URL" content="" />
+        <meta name="text:Sideblog 7 Name" content="" />
+        <meta name="text:Sideblog 7 URL" content="" />
+        <meta name="text:Sideblog 8 Name" content="" />
+        <meta name="text:Sideblog 8 URL" content="" />
+        <meta name="text:Sideblog 9 Name" content="" />
+        <meta name="text:Sideblog 9 URL" content="" />
+
+        <meta name="text:Blogroll Header" content="Preview Friends" />
+        <meta name="text:Blogroll Tag" content="Preview Tag" />
+
+        <meta name="text:Sidebar Bottom Banner Image URL" content="" />
+        <meta name="text:Header Icon URL" content="" />
+        <meta name="text:Link 1 Title" content="" />
+        <meta name="text:Link 1 URL" content="" />
+        <meta name="text:Link 2 Title" content="" />
+        <meta name="text:Link 2 URL" content="" />
+        <meta name="text:Link 3 Title" content="" />
+        <meta name="text:Link 3 URL" content="" />
+        <meta name="text:Link 4 Title" content="" />
+        <meta name="text:Link 4 URL" content="" />
+        <meta name="text:Link 5 Title" content="" />
+        <meta name="text:Link 5 URL" content="" />
+        <meta name="text:Link 6 Title" content="" />
+        <meta name="text:Link 6 URL" content="" />
+        <meta name="text:Link 7 Title" content="" />
+        <meta name="text:Link 7 URL" content="" />
+        {/block:Options}
+
+        {NewPostStyles}
+
+        <script src="//tmblr-npf-audio.gitlab.io/s/fix.js"></script>
+        <link href="//tmblr-npf-audio.gitlab.io/s/fix.css" rel="stylesheet">
+        <script>
+            tumblr_npf_audio({
+                emptyTitleText: "Untitled track",
+                emptyArtistText: "Untitled artist",
+                emptyAlbumText: "Untitled album",
+                titleLabel: "Track:",
+                artistLabel: "Artist:",
+                albumLabel: "Album:"
+            });
+        </script>
+
+        <link href="//static.tumblr.com/gtjt4bo/mXBrpdj0n/unblue-polls.css" rel="stylesheet">
+         
+        <style>
+
+* {
+                box-sizing: border-box;
+                scrollbar-width: thin;
+                scrollbar-color: var(--header-blue) var(--background);
+            }
+
+            :root {
+                --background-image: url({image:Background});
+                --background: {color:Page Background};
+                --card-bg: {color:Card Background};
+                --header-blue: {color:Header Blue};
+                --header-text: {color:Header Text};
+                --orange: {color:Friendster Orange};
+                --box-header-bg: {color:Box Header Background};
+                --box-header-text: {color:Box Header Text};
+                --accent: {AccentColor};
+                --text: {color:Text};
+                --muted: {color:Muted Text};
+                --links: {color:Links};
+                --links-hover: {color:Links Hover};
+                --borders: {color:Borders};
+                --border-style: {select:Border Style};
+                --border-width: {text:Border Width};
+                --border-radius: {text:Border Radius};
+                --search-bg: {color:Search Background};
+                --search-text: {color:Search Text};
+                --font-main: {font:Font}, 'Trebuchet MS', Verdana, sans-serif;
+                --font-header: {font:Header Font}, 'Trebuchet MS', sans-serif;
+                --font-size: {text:Font Size};
+                --title-size: {text:Blog Title Size};
+                --box-header-size: {text:Box Header Size};
+                --small-size: {text:Small Text Size};
+                --post-width: {select:Post Size};
+                --sidebar-width: 290px;
+                --spacing: 12px;
+                --layout-width: calc(var(--post-width) + var(--sidebar-width) + var(--spacing));
+                --tmblr-controls-top: 47px;
+                --shadow-soft: 0 2px 8px color-mix(in srgb, var(--header-blue) 12%, transparent);
+                --shadow-hover: 0 6px 16px color-mix(in srgb, var(--header-blue) 20%, transparent);
+                --ease-modern: cubic-bezier(0.22, 1, 0.36, 1);
+
+                --cursor-default: url(https://static.tumblr.com/obptcxj/QvHmo0l0g/cursor__6_.png), auto;
+                --cursor-pointer: pointer;
+            }
+
+            iframe.tmblr-iframe,
+            .tmblr-iframe--desktop-logged-in-controls,
+            .tmblr-iframe--desktop-loggedin-controls,
+            .tmblr-iframe--unified-controls {
+                position: fixed !important;
+                top: var(--tmblr-controls-top) !important;
+                right: 10px !important;
+                transform: scale(0.74);
+                transform-origin: top right;
+                z-index: 9999 !important;
+            }
+
+            ::selection {
+                background: var(--orange);
+                color: #ffffff;
+            }
+
+            ::-moz-selection {
+                background: var(--orange);
+                color: #ffffff;
+            }
+
+            ::-webkit-scrollbar {
+                width: 8px;
+                height: 8px;
+            }
+
+            ::-webkit-scrollbar-track {
+                background: var(--background);
+                border-left: 1px solid var(--borders);
+            }
+
+            ::-webkit-scrollbar-thumb {
+                background: var(--header-blue);
+                border-radius: 99px;
+                border: 2px solid var(--background);
+            }
+
+            ::-webkit-scrollbar-thumb:hover {
+                background: var(--orange);
+            }
+
+            @keyframes fadeSlideUp {
+                from { opacity: 0; transform: translateY(8px); }
+                to { opacity: 1; transform: translateY(0); }
+            }
+
+            @keyframes statusPulse {
+                0% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0.65); }
+                70% { box-shadow: 0 0 0 6px rgba(46, 204, 113, 0); }
+                100% { box-shadow: 0 0 0 0 rgba(46, 204, 113, 0); }
+            }
+
+            @keyframes eqBounce {
+                from { height: 3px; }
+                to { height: 14px; }
+            }
+
+            @keyframes eqBounceLoud {
+                from { height: 4px; }
+                to { height: 18px; }
+            }
+
+            @keyframes discSpin {
+                from { transform: rotate(0deg); }
+                to { transform: rotate(360deg); }
+            }
+
+            @keyframes noteFloat {
+                0%, 100% { transform: translateY(0) scale(1); }
+                50% { transform: translateY(-2px) scale(1.06); }
+            }
+
+            html {
+                scroll-behavior: smooth;
+                cursor: var(--cursor-default);
+            }
+
+            body {
+                font-family: var(--font-main);
+                font-size: var(--font-size);
+                line-height: 1.45;
+                margin: 0;
+                padding: 0 0 28px 0;
+                min-height: 100vh;
+                color: var(--text);
+                background-color: var(--background);
+                background-image: var(--background-image);
+                background-position: center top;
+                background-attachment: fixed;
+                word-wrap: break-word;
+                overflow-x: hidden;
+                transition: background-color 0.3s ease, color 0.3s ease;
+                {block:IfFullBackground}
+                background-size: cover;
+                background-repeat: no-repeat;
+                {/block:IfFullBackground}
+            }
+
+            a, button, input[type="submit"], #scroll-top-btn, #whereinmnl-badge, .tag-scroll-btn, .poll-post label, .custom-like-wrap, .custom-reblog-btn {
+                cursor: var(--cursor-pointer);
+            }
+
+            a {
+                color: var(--links);
+                text-decoration: none;
+                transition: color 0.2s ease, opacity 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+            }
+
+            a:hover {
+                color: var(--links-hover);
+            }
+
+            .site-top-bar {
+                position: sticky;
+                top: 0;
+                z-index: 50;
+                width: 100%;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.12);
+            }
+
+            header.friendster-header {
+                width: 100%;
+                background: var(--header-blue);
+                color: var(--header-text);
+                border-bottom: 3px solid var(--orange);
+                position: relative;
+            }
+
+            .header-inner {
+                width: 100%;
+                max-width: none;
+                margin: 0 auto;
+                padding: 10px var(--spacing);
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+            }
+
+            .brand-wrap {
+                display: flex;
+                align-items: center;
+                gap: 9px;
+                min-width: 0;
+            }
+
+            .friendster-smiley {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 26px;
+                height: 26px;
+                flex-shrink: 0;
+                border-radius: 50%;
+                overflow: hidden;
+                background: var(--orange);
+                color: #fff;
+                font-weight: bold;
+                font-size: 14px;
+                box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+                transition: transform 0.35s var(--ease-modern);
+            }
+
+            .friendster-smiley img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+
+            .brand-wrap:hover .friendster-smiley {
+                transform: rotate(18deg) scale(1.08);
+            }
+
+            .blog-title {
+                font-family: var(--font-header);
+                font-size: var(--title-size);
+                font-weight: bold;
+                margin: 0;
+                letter-spacing: -0.4px;
+            }
+
+            .blog-title a {
+                color: var(--header-text);
+            }
+
+            .friendster-subnav {
+                background: var(--card-bg);
+                border-bottom: var(--border-width) var(--border-style) var(--borders);
+            }
+
+            .subnav-inner {
+                width: 100%;
+                max-width: none;
+                margin: 0 auto;
+                padding: 0 var(--spacing);
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 8px;
+                min-height: 31px;
+            }
+
+            .nav-links {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 2px;
+            }
+
+            .nav-links a {
+                position: relative;
+                padding: 7px 9px;
+                font-size: var(--small-size);
+                font-weight: bold;
+                color: var(--links);
+                white-space: nowrap;
+            }
+
+            .nav-links a::after {
+                content: '';
+                position: absolute;
+                left: 9px;
+                right: 9px;
+                bottom: 0;
+                height: 3px;
+                background: var(--orange);
+                border-radius: 3px 3px 0 0;
+                transform: scaleX(0);
+                transform-origin: center;
+                transition: transform 0.25s var(--ease-modern);
+            }
+
+            .nav-links a:hover {
+                color: var(--links-hover);
+            }
+
+            .nav-links a:hover::after {
+                transform: scaleX(1);
+            }
+
+            #search-form {
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                padding: 2px 0;
+            }
+
+            #search-form input {
+                padding: 4px 10px;
+                font-family: var(--font-main);
+                font-size: var(--small-size);
+                background: var(--search-bg);
+                color: var(--search-text);
+                border: 1px solid var(--borders);
+                border-radius: 99px;
+                width: 150px;
+                outline: none;
+                transition: width 0.3s var(--ease-modern), border-color 0.2s ease, box-shadow 0.2s ease;
+            }
+
+            #search-form input:focus {
+                width: 190px;
+                border-color: var(--orange);
+                box-shadow: 0 0 0 3px color-mix(in srgb, var(--orange) 16%, transparent);
+            }
+
+            #search-form button {
+                padding: 4px 11px;
+                font-family: var(--font-main);
+                font-size: var(--small-size);
+                font-weight: bold;
+                background: var(--orange);
+                color: #fff;
+                border: none;
+                border-radius: 99px;
+                flex-shrink: 0;
+                transition: transform 0.18s ease, filter 0.2s ease;
+            }
+
+            #search-form button:hover {
+                filter: brightness(1.06);
+                transform: translateY(-1px);
+            }
+
+            .custom-banner {
+                width: var(--layout-width);
+                max-width: 100%;
+                margin: var(--spacing) auto 0 auto;
+                padding: 0;
+            }
+
+            .custom-banner img {
+                width: 100%;
+                max-height: 220px;
+                object-fit: cover;
+                border-radius: var(--border-radius);
+                border: var(--border-width) var(--border-style) var(--borders);
+                display: block;
+            }
+
+            main {
+                width: var(--layout-width);
+                max-width: 100%;
+                margin: var(--spacing) auto 0 auto;
+                padding: 0;
+                display: flex;
+                flex-wrap: wrap;
+                align-items: flex-start;
+                justify-content: space-between;
+                gap: var(--spacing);
+            }
+
+            aside.left-col {
+                width: var(--sidebar-width);
+                flex-shrink: 0;
+                min-width: 0;
+                position: static;
+                height: auto;
+                display: flex;
+                flex-direction: column;
+                gap: var(--spacing);
+            }
+
+            aside.left-col:empty {
+                display: none;
+            }
+
+            section.right-col {
+                width: var(--post-width);
+                max-width: 100%;
+                flex-shrink: 0;
+                min-width: 0;
+                display: flex;
+                flex-direction: column;
+                gap: var(--spacing);
+            }
+
+            aside.left-col:empty + section.right-col {
+                width: var(--post-width);
+                margin: 0 auto;
+            }
+
+            .f-card {
+                background: var(--card-bg);
+                border: var(--border-width) var(--border-style) var(--borders);
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow-soft);
+                overflow: hidden;
+                animation: fadeSlideUp 0.45s var(--ease-modern) both;
+                transition: transform 0.25s var(--ease-modern), box-shadow 0.25s var(--ease-modern), border-color 0.25s ease;
+            }
+
+            .f-card:has(.friends-grid:not(:has(.friend-tile))) {
+                display: none;
+            }
+
+            .f-card:hover {
+                transform: translateY(-2px);
+                box-shadow: var(--shadow-hover);
+                border-color: var(--header-blue);
+            }
+
+            .f-card-header {
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+                font-family: var(--font-header);
+                font-size: var(--box-header-size);
+                font-weight: bold;
+                padding: 6px 11px;
+                border-bottom: var(--border-width) var(--border-style) var(--borders);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 6px;
+                transition: border-color 0.25s ease, background-color 0.25s ease;
+            }
+
+            .f-card:hover .f-card-header {
+                border-bottom-color: var(--orange);
+            }
+
+            .f-card-header .accent-tag {
+                color: var(--orange);
+                font-size: var(--small-size);
+                flex-shrink: 0;
+                transition: transform 0.25s var(--ease-modern);
+            }
+
+            .f-card:hover .f-card-header .accent-tag {
+                transform: scale(1.06);
+            }
+
+            .f-card-body {
+                padding: 10px 11px;
+            }
+
+            .profile-top {
+                display: flex;
+                gap: 10px;
+                align-items: center;
+            }
+
+            .avatar-frame {
+                position: relative;
+                width: 88px;
+                height: 88px;
+                flex-shrink: 0;
+                border-radius: var(--border-radius);
+                overflow: hidden;
+                border: 2px solid var(--borders);
+                transition: border-color 0.25s ease, transform 0.25s var(--ease-modern);
+            }
+
+            .avatar-frame:hover {
+                border-color: var(--orange);
+                transform: scale(1.03);
+            }
+
+            .avatar-frame img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+            }
+
+            .profile-meta {
+                flex: 1;
+                min-width: 0;
+            }
+
+            .profile-name {
+                font-family: var(--font-header);
+                font-size: calc(var(--title-size) * 0.82);
+                font-weight: bold;
+                margin: 0 0 2px 0;
+                transition: color 0.2s ease;
+            }
+
+            .profile-name:hover {
+                color: var(--orange);
+            }
+
+            .profile-info-line {
+                font-size: var(--small-size);
+                color: var(--muted);
+                margin-bottom: 5px;
+            }
+
+            .online-pill {
+                display: inline-flex;
+                align-items: center;
+                gap: 5px;
+                padding: 2px 8px;
+                border-radius: 99px;
+                background: rgba(46, 204, 113, 0.14);
+                color: #1e8e4e;
+                font-size: 10px;
+                font-weight: bold;
+                letter-spacing: 0.4px;
+                text-transform: uppercase;
+                transition: transform 0.22s var(--ease-modern), background-color 0.22s ease;
+            }
+
+            .online-pill:hover {
+                transform: scale(1.05);
+                background: rgba(46, 204, 113, 0.22);
+            }
+
+            .online-dot {
+                width: 7px;
+                height: 7px;
+                border-radius: 50%;
+                background: #2ecc71;
+                animation: statusPulse 1.8s infinite;
+            }
+
+            .profile-meta-strip {
+                margin-top: 9px;
+                padding: 6px 8px;
+                background: var(--box-header-bg);
+                border: 1px dashed var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: space-between;
+                gap: 5px 8px;
+                font-size: 10.5px;
+                line-height: 1.3;
+                transition: border-color 0.25s ease, background-color 0.25s ease;
+            }
+
+            .profile-meta-strip:hover {
+                border-color: var(--orange);
+                background: var(--card-bg);
+            }
+
+            .meta-chip {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+                color: var(--text);
+                transition: transform 0.2s var(--ease-modern), color 0.2s ease;
+            }
+
+            .meta-chip:hover {
+                transform: translateY(-1px);
+                color: var(--orange);
+            }
+
+            .meta-chip strong {
+                color: var(--box-header-text);
+            }
+
+            .profile-intro {
+                margin-top: 9px;
+                padding: 6px 6px 4px 6px;
+                border-top: 1px dashed var(--borders);
+                border-radius: calc(var(--border-radius) * 0.6);
+                font-size: var(--small-size);
+                color: var(--text);
+                line-height: 1.4;
+                max-height: 120px;
+                overflow-y: auto;
+                overflow-x: hidden;
+                transition: background-color 0.25s ease, padding-left 0.25s var(--ease-modern);
+            }
+
+            .profile-intro::-webkit-scrollbar {
+                width: 5px;
+            }
+
+            .profile-intro:hover {
+                background: var(--box-header-bg);
+                padding-left: 9px;
+            }
+
+            .profile-intro p {
+                margin: 0 0 4px 0;
+            }
+
+            .profile-intro p:last-child {
+                margin-bottom: 0;
+            }
+
+            .status-bubble {
+                position: relative;
+                margin-top: 8px;
+                padding: 7px 10px;
+                background: var(--box-header-bg);
+                border: 1px solid transparent;
+                border-radius: var(--border-radius);
+                font-size: var(--small-size);
+                border-left: 3px solid var(--orange);
+                transition: transform 0.25s var(--ease-modern), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            .status-bubble:hover {
+                transform: translateX(3px);
+                background: var(--card-bg);
+                border-color: var(--borders);
+                border-left: 3px solid var(--orange);
+                box-shadow: var(--shadow-soft);
+            }
+
+            .status-bubble strong {
+                color: var(--orange);
+            }
+
+            .quick-actions {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 5px;
+                margin-top: 10px;
+            }
+
+            .quick-actions:not(:has(*)) {
+                display: none;
+            }
+
+            .quick-actions a {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 4px;
+                padding: 5px 7px;
+                font-size: var(--small-size);
+                font-weight: bold;
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                background: var(--card-bg);
+                color: var(--links);
+                text-align: center;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .quick-actions a:hover {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #fff;
+                transform: translateY(-1px);
+            }
+
+            .music-card {
+                transition: transform 0.28s var(--ease-modern), box-shadow 0.28s var(--ease-modern), border-color 0.25s ease;
+            }
+
+            .music-card:hover {
+                transform: translateY(-3px);
+                border-color: var(--orange);
+                box-shadow: 0 8px 20px color-mix(in srgb, var(--orange) 24%, transparent), 0 4px 12px color-mix(in srgb, var(--header-blue) 22%, transparent);
+            }
+
+            .music-card .f-card-header {
+                transition: background-color 0.25s ease, border-color 0.25s ease;
+            }
+
+            .music-card:hover .f-card-header {
+                background: linear-gradient(90deg, var(--box-header-bg), color-mix(in srgb, var(--orange) 18%, transparent));
+                border-bottom-color: var(--orange);
+            }
+
+            .music-card .accent-tag {
+                padding: 1px 7px;
+                border-radius: 99px;
+                transition: background-color 0.25s ease, color 0.25s ease;
+            }
+
+            .music-card:hover .accent-tag {
+                background: var(--orange);
+                color: #ffffff;
+                animation: noteFloat 0.85s ease-in-out infinite;
+            }
+
+            .fav-song-box {
+                position: relative;
+                overflow: hidden;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 10px;
+                padding: 9px 11px;
+                background: linear-gradient(135deg, var(--header-blue), color-mix(in srgb, var(--header-blue) 72%, black));
+                color: #fff;
+                transition: padding 0.28s var(--ease-modern), filter 0.28s ease;
+            }
+
+            .fav-song-box::before {
+                content: '';
+                position: absolute;
+                inset: 0;
+                background: linear-gradient(135deg, color-mix(in srgb, var(--orange) 12%, transparent) 0%, color-mix(in srgb, var(--orange) 42%, transparent) 100%);
+                opacity: 0;
+                transition: opacity 0.3s ease;
+                pointer-events: none;
+            }
+
+            .music-card:hover .fav-song-box::before {
+                opacity: 1;
+            }
+
+            .fav-song-box::after {
+                content: '';
+                position: absolute;
+                top: 0;
+                left: -120%;
+                width: 65%;
+                height: 100%;
+                background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.28), transparent);
+                transform: skewX(-22deg);
+                transition: left 0.65s var(--ease-modern);
+                pointer-events: none;
+            }
+
+            .music-card:hover .fav-song-box::after {
+                left: 150%;
+            }
+
+            .song-disc-wrap {
+                position: relative;
+                z-index: 1;
+                flex-shrink: 0;
+                transition: transform 0.3s var(--ease-modern);
+            }
+
+            .music-card:hover .song-disc-wrap {
+                transform: scale(1.16);
+            }
+
+            .song-disc {
+                width: 30px;
+                height: 30px;
+                border-radius: 50%;
+                background: radial-gradient(circle at 35% 35%, color-mix(in srgb, var(--orange) 75%, white), var(--orange) 68%, color-mix(in srgb, var(--orange) 78%, black) 100%);
+                border: 1.5px solid rgba(255, 255, 255, 0.55);
+                color: #fff;
+                font-size: 13px;
+                font-weight: bold;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.22);
+                animation: discSpin 7s linear infinite;
+                transition: box-shadow 0.3s ease;
+            }
+
+            .music-card:hover .song-disc {
+                animation-duration: 2.2s;
+                box-shadow: 0 0 0 2px #ffffff, 0 0 0 5px color-mix(in srgb, var(--orange) 60%, transparent), 0 4px 12px rgba(0, 0, 0, 0.32);
+            }
+
+            .track-meta {
+                position: relative;
+                z-index: 1;
+                flex: 1;
+                min-width: 0;
+                transition: transform 0.28s var(--ease-modern);
+            }
+
+            .music-card:hover .track-meta {
+                transform: translateX(3px);
+            }
+
+            .track-title {
+                font-weight: bold;
+                font-size: var(--small-size);
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                transition: text-shadow 0.25s ease;
+            }
+
+            .music-card:hover .track-title {
+                text-shadow: 0 1px 6px rgba(0, 0, 0, 0.28);
+            }
+
+            .track-artist {
+                font-size: 10.5px;
+                opacity: 0.92;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .track-note {
+                font-size: 9.5px;
+                opacity: 0.85;
+                font-style: italic;
+                margin-top: 1px;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            .eq-bars {
+                position: relative;
+                z-index: 1;
+                display: flex;
+                align-items: flex-end;
+                gap: 2.5px;
+                height: 18px;
+                flex-shrink: 0;
+            }
+
+            .eq-bars span {
+                width: 3px;
+                height: 4px;
+                border-radius: 2px;
+                background: #fff;
+                transition: background-color 0.25s ease, width 0.25s ease;
+            }
+
+            .music-card:hover .eq-bars span {
+                width: 3.5px;
+                background: color-mix(in srgb, var(--orange) 38%, white);
+            }
+
+            .eq-bars span:nth-child(1) { animation: eqBounce 0.65s infinite alternate; }
+            .eq-bars span:nth-child(2) { animation: eqBounce 0.45s infinite alternate; }
+            .eq-bars span:nth-child(3) { animation: eqBounce 0.75s infinite alternate; }
+            .eq-bars span:nth-child(4) { animation: eqBounce 0.52s infinite alternate; }
+
+            .music-card:hover .eq-bars span:nth-child(1) { animation: eqBounceLoud 0.3s infinite alternate; }
+            .music-card:hover .eq-bars span:nth-child(2) { animation: eqBounceLoud 0.22s infinite alternate; }
+            .music-card:hover .eq-bars span:nth-child(3) { animation: eqBounceLoud 0.36s infinite alternate; }
+            .music-card:hover .eq-bars span:nth-child(4) { animation: eqBounceLoud 0.26s infinite alternate; }
+
+            .about-list {
+                display: flex;
+                flex-direction: column;
+                gap: 6px;
+                font-size: var(--small-size);
+            }
+
+            .about-item {
+                padding: 4px 6px 6px 6px;
+                border-bottom: 1px dashed var(--borders);
+                border-radius: calc(var(--border-radius) * 0.6);
+                transition: transform 0.22s var(--ease-modern), background-color 0.22s ease;
+            }
+
+            .about-item:hover {
+                transform: translateX(3px);
+                background: var(--box-header-bg);
+            }
+
+            .about-item:hover .about-label {
+                color: var(--orange);
+            }
+
+            .about-item:last-child {
+                padding-bottom: 4px;
+                border-bottom: none;
+            }
+
+            .about-label {
+                display: block;
+                font-weight: bold;
+                color: var(--box-header-text);
+                margin-bottom: 1px;
+                transition: color 0.2s ease;
+            }
+
+            .faq-list {
+                display: flex;
+                flex-direction: column;
+                gap: 7px;
+                font-size: var(--small-size);
+            }
+
+            .faq-item {
+                padding: 6px 8px;
+                background: var(--box-header-bg);
+                border: 1px solid var(--borders);
+                border-left: 3px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.7);
+                transition: transform 0.22s var(--ease-modern), background-color 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+            }
+
+            .faq-item:hover {
+                transform: translateX(3px);
+                background: var(--card-bg);
+                border-color: var(--orange);
+                box-shadow: var(--shadow-soft);
+            }
+
+            .faq-q {
+                display: block;
+                font-weight: bold;
+                color: var(--box-header-text);
+                margin-bottom: 2px;
+            }
+
+            .faq-q::before {
+                content: 'Q: ';
+                color: var(--orange);
+            }
+
+            .faq-a {
+                color: var(--text);
+                line-height: 1.38;
+            }
+
+            .mini-ask-wrap {
+                margin-top: 8px;
+                padding-top: 8px;
+                border-top: 1px dashed var(--borders);
+            }
+
+            .faq-list:empty + .mini-ask-wrap {
+                margin-top: 0;
+                padding-top: 0;
+                border-top: none;
+            }
+
+            .mini-ask-frame {
+                width: 100%;
+                height: 190px;
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                background: var(--box-header-bg);
+                overflow-y: auto;
+                overflow-x: hidden;
+                transition: border-color 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            .mini-ask-frame:hover {
+                border-color: var(--orange);
+                box-shadow: 0 3px 10px color-mix(in srgb, var(--orange) 14%, transparent);
+            }
+
+            .mini-ask-frame iframe {
+                width: 100%;
+                height: 265px;
+                border: 0;
+                display: block;
+            }
+
+            .ask-box-link {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                gap: 5px;
+                margin-top: 7px;
+                padding: 5px 9px;
+                font-size: var(--small-size);
+                font-weight: bold;
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+            }
+
+            .mini-ask-frame + .ask-box-link {
+                margin-top: 7px;
+            }
+
+            .mini-ask-wrap > .ask-box-link:first-child {
+                margin-top: 0;
+            }
+
+            .ask-box-link:hover {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #ffffff;
+                transform: translateY(-1px);
+            }
+
+            .blogroll-scroll {
+                max-height: 224px;
+                overflow-y: auto;
+                padding-right: 4px;
+            }
+
+            .friends-grid {
+                display: grid;
+                grid-template-columns: repeat(3, 1fr);
+                gap: 8px;
+            }
+
+            .friends-grid.centered-grid {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+            }
+
+            .friends-grid.centered-grid .friend-tile {
+                width: calc((100% - 16.5px) / 3);
+                flex-shrink: 0;
+            }
+
+            .friend-tile {
+                display: block;
+                text-align: center;
+                padding: 5px;
+                border-radius: calc(var(--border-radius) * 0.8);
+                border: 1px solid transparent;
+                background: var(--box-header-bg);
+                min-width: 0;
+                transition: transform 0.25s var(--ease-modern), border-color 0.25s ease, background 0.25s ease;
+            }
+
+            .friend-tile:hover {
+                transform: translateY(-2px);
+                border-color: var(--orange);
+                background: var(--card-bg);
+            }
+
+            .friend-tile-img {
+                width: 100%;
+                aspect-ratio: 1 / 1;
+                border-radius: calc(var(--border-radius) * 0.6);
+                overflow: hidden;
+                margin-bottom: 4px;
+            }
+
+            .edit-tile .friend-tile-img,
+            .sideblog-tile .friend-tile-img {
+                margin-bottom: 0;
+            }
+
+            .friend-tile-img img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+                display: block;
+                transition: transform 0.3s var(--ease-modern);
+            }
+
+            .friend-tile:hover .friend-tile-img img {
+                transform: scale(1.06);
+            }
+
+            .friend-tile-name {
+                font-size: var(--small-size);
+                font-weight: bold;
+                display: block;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+                transition: color 0.2s ease;
+            }
+
+            .friend-tile:hover .friend-tile-name {
+                color: var(--orange);
+            }
+
+            .edit-tile .tile-hover-label,
+            .sideblog-tile .tile-hover-label {
+                display: block;
+                max-height: 0;
+                opacity: 0;
+                overflow: hidden;
+                margin-top: 0;
+                font-size: 10px;
+                font-weight: bold;
+                color: var(--orange);
+                white-space: nowrap;
+                text-overflow: ellipsis;
+                transform: translateY(-3px);
+                transition: max-height 0.24s var(--ease-modern), opacity 0.2s ease, margin-top 0.24s var(--ease-modern), transform 0.24s var(--ease-modern);
+            }
+
+            .edit-tile:hover .tile-hover-label,
+            .sideblog-tile:hover .tile-hover-label {
+                max-height: 18px;
+                opacity: 1;
+                margin-top: 3px;
+                transform: translateY(0);
+            }
+
+            .sidebar-bottom-banner {
+                display: block;
+                background: var(--card-bg);
+                border: var(--border-width) var(--border-style) var(--borders);
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow-soft);
+                overflow: hidden;
+                animation: fadeSlideUp 0.45s var(--ease-modern) both;
+                transition: transform 0.25s var(--ease-modern), border-color 0.25s ease, box-shadow 0.25s ease;
+            }
+
+            .sidebar-bottom-banner:hover {
+                transform: translateY(-2px);
+                border-color: var(--orange);
+                box-shadow: var(--shadow-hover);
+            }
+
+            .sidebar-bottom-banner img {
+                width: 100%;
+                height: auto;
+                display: block;
+                transition: transform 0.35s var(--ease-modern);
+            }
+
+            .sidebar-bottom-banner:hover img {
+                transform: scale(1.03);
+            }
+
+            article.post-card {
+                width: 100%;
+                max-width: 100%;
+                margin: 0;
+                background: var(--card-bg);
+                border: var(--border-width) var(--border-style) var(--borders);
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow-soft);
+                overflow: hidden;
+                animation: fadeSlideUp 0.45s var(--ease-modern) both;
+                transition: transform 0.25s var(--ease-modern), box-shadow 0.25s var(--ease-modern), border-color 0.25s ease;
+            }
+
+            article.post-card:hover {
+                transform: translateY(-2px);
+                box-shadow: var(--shadow-hover);
+                border-color: var(--header-blue);
+            }
+
+            article.post-card.is-pinned {
+                border-top: 3px solid var(--orange);
+                box-shadow: 0 3px 12px color-mix(in srgb, var(--orange) 14%, transparent);
+            }
+
+            .post-top-strip {
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+                padding: 5px 10px;
+                font-size: var(--small-size);
+                font-weight: bold;
+                border-bottom: var(--border-width) var(--border-style) var(--borders);
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 8px;
+            }
+
+            .post-header-date {
+                display: inline-flex;
+                align-items: center;
+                flex-wrap: wrap;
+                gap: 5px;
+                min-width: 0;
+            }
+
+            .post-header-notes {
+                flex-shrink: 0;
+                color: var(--orange);
+                font-weight: bold;
+                white-space: nowrap;
+            }
+
+            .post-header-notes:hover {
+                color: var(--links);
+            }
+
+            article.post-card.is-pinned .post-top-strip {
+                background: linear-gradient(90deg, color-mix(in srgb, var(--orange) 16%, transparent), var(--box-header-bg));
+            }
+
+            .pinned-badge {
+                display: inline-flex;
+                align-items: center;
+                gap: 3px;
+                background: var(--orange);
+                color: #fff;
+                padding: 1px 7px;
+                border-radius: 99px;
+                font-size: 9.5px;
+                text-transform: uppercase;
+                letter-spacing: 0.4px;
+                box-shadow: 0 1px 4px color-mix(in srgb, var(--orange) 35%, transparent);
+            }
+
+            article h1,
+            article h2,
+            article h3,
+            article h4,
+            .reblog-content h1,
+            .reblog-content h2,
+            .reblog-content h3,
+            .reblog-content h4 {
+                font-family: var(--font-header);
+                font-weight: 700;
+                color: var(--box-header-text);
+                line-height: 1.3;
+                margin: 8px 0 5px 0;
+            }
+
+            article .post-title {
+                font-family: var(--font-header);
+                font-size: calc(var(--font-size) * 1.48);
+                font-weight: 700;
+                text-transform: uppercase;
+                text-align: center;
+                letter-spacing: 0.6px;
+                color: var(--box-header-text);
+                margin: 0 0 8px 0;
+                padding-bottom: 6px;
+                border-bottom: 1px dashed var(--borders);
+            }
+
+            article h1:not(.post-title), .reblog-content h1:not(.post-title) {
+                font-size: calc(var(--font-size) * 1.24);
+            }
+            article h2:not(.post-title), .reblog-content h2:not(.post-title) {
+                font-size: calc(var(--font-size) * 1.15);
+            }
+            article h3, .reblog-content h3 {
+                font-size: calc(var(--font-size) * 1.07);
+            }
+            article h4, .reblog-content h4 {
+                font-size: var(--font-size);
+                color: var(--orange);
+            }
+
+            .caption p,
+            .reblog-content p,
+            .original-post p {
+                margin: 0 0 6px 0;
+            }
+
+            .caption p:last-child,
+            .reblog-content p:last-child,
+            .original-post p:last-child {
+                margin-bottom: 0;
+            }
+
+            article b, article strong {
+                color: var(--box-header-text);
+                font-weight: 700;
+            }
+
+            article i, article em {
+                font-style: italic;
+            }
+
+            article s, article strike, article del {
+                text-decoration: line-through;
+                text-decoration-color: var(--orange);
+                text-decoration-thickness: 1.5px;
+                color: var(--muted);
+            }
+
+            article u, article ins {
+                text-decoration: none;
+                border-bottom: 2px solid var(--orange);
+                padding-bottom: 0.5px;
+            }
+
+            .reblog-content a:not(.read_more):not(:has(img)),
+            .original-post a:not(.read_more):not(:has(img)),
+            .question-body a:not(:has(img)),
+            .replies a:not(:has(img)),
+            .quote-source a:not(:has(img)) {
+                color: var(--links);
+                font-weight: 600;
+                border-bottom: 1px dotted var(--orange);
+                padding: 0 1px;
+            }
+
+            .reblog-content a:not(.read_more):not(:has(img)):hover,
+            .original-post a:not(.read_more):not(:has(img)):hover,
+            .question-body a:not(:has(img)):hover,
+            .replies a:not(:has(img)):hover,
+            .quote-source a:not(:has(img)):hover {
+                color: var(--links-hover);
+                background: var(--box-header-bg);
+                border-bottom-style: solid;
+            }
+
+            article blockquote {
+                margin: 7px 0;
+                padding: 6px 10px;
+                background: var(--box-header-bg);
+                border-left: 3px solid var(--orange);
+                border-radius: 0 calc(var(--border-radius) * 0.6) calc(var(--border-radius) * 0.6) 0;
+                color: var(--text);
+                font-size: calc(var(--font-size) * 0.96);
+            }
+
+            article blockquote p {
+                margin: 0 0 4px 0 !important;
+                padding: 0 !important;
+            }
+
+            .caption ul, .reblog-content ul, .original-post ul,
+            .caption ol, .reblog-content ol, .original-post ol {
+                margin: 6px 0;
+                padding-left: 18px;
+                list-style: none;
+            }
+
+            .caption ol, .reblog-content ol, .original-post ol {
+                counter-reset: friendster-ol;
+            }
+
+            .caption ul li, .reblog-content ul li, .original-post ul li,
+            .caption ol li, .reblog-content ol li, .original-post ol li {
+                position: relative;
+                padding-left: 13px;
+                margin-bottom: 3px;
+            }
+
+            .caption ul li::before, .reblog-content ul li::before, .original-post ul li::before {
+                content: '▪';
+                position: absolute;
+                left: 0;
+                color: var(--orange);
+                font-weight: bold;
+            }
+
+            .caption ol li::before, .reblog-content ol li::before, .original-post ol li::before {
+                counter-increment: friendster-ol;
+                content: counter(friendster-ol) ".";
+                position: absolute;
+                left: 0;
+                color: var(--orange);
+                font-weight: bold;
+                font-size: var(--small-size);
+            }
+
+            article a.read_more {
+                display: inline-flex;
+                align-items: center;
+                gap: 5px;
+                margin-top: 4px;
+                padding: 4px 12px;
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+                border: 1px solid var(--borders);
+                border-radius: 99px;
+                font-family: var(--font-header);
+                font-size: var(--small-size);
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 0.4px;
+            }
+
+            article a.read_more::after {
+                content: '»';
+                color: var(--orange);
+                font-weight: bold;
+            }
+
+            article a.read_more:hover {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #fff;
+                transform: translateY(-1px);
+            }
+
+            article a.read_more:hover::after {
+                color: #fff;
+            }
+
+            article img {
+                max-width: 100%;
+                height: auto;
+                display: block;
+                border-radius: calc(var(--border-radius) * 0.5);
+            }
+
+            article iframe, .tumblr_video_container {
+                max-width: 100%;
+            }
+
+            .media-wrap iframe[src*="open.spotify.com"],
+            article iframe[src*="open.spotify.com"],
+            .media-wrap iframe[src*="youtube.com"],
+            .media-wrap iframe[src*="youtube-nocookie.com"],
+            article iframe[src*="youtube.com"],
+            article iframe[src*="youtube-nocookie.com"] {
+                width: 100% !important;
+                max-width: 420px !important;
+                margin: 0 auto;
+                display: block;
+                border-radius: calc(var(--border-radius) * 0.7);
+            }
+
+            .media-wrap iframe[src*="open.spotify.com"],
+            article iframe[src*="open.spotify.com"] {
+                height: 152px !important;
+            }
+
+            .media-wrap iframe[src*="youtube.com"],
+            .media-wrap iframe[src*="youtube-nocookie.com"],
+            article iframe[src*="youtube.com"],
+            article iframe[src*="youtube-nocookie.com"] {
+                height: 215px !important;
+            }
+
+            .media-wrap {
+                padding: 9px 10px 0 10px;
+            }
+
+            .npf-photos, figure.tmblr-full {
+                margin: 0 0 8px 0;
+            }
+
+            .npf_row {
+                display: flex;
+                gap: 5px;
+                margin-bottom: 5px;
+            }
+
+            .npf_row:last-child {
+                margin-bottom: 0;
+            }
+
+            .npf_col {
+                flex: 1;
+            }
+
+            .npf_col img {
+                width: 100%;
+                height: 100%;
+                object-fit: cover;
+            }
+
+            .npf-link-block {
+                margin: 8px 0;
+                padding: 9px 11px;
+                background: var(--box-header-bg);
+                border: 1px solid var(--borders);
+                border-left: 3px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.6);
+            }
+
+            .npf-link-block a {
+                font-weight: bold;
+                color: var(--box-header-text);
+                border-bottom: none !important;
+            }
+
+            .ask-card-wrap {
+                margin: 7px 10px 4px 10px;
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.8);
+                overflow: hidden;
+                background: var(--box-header-bg);
+                box-shadow: 0 2px 6px color-mix(in srgb, var(--box-header-text) 10%, transparent);
+            }
+
+            .ask-card-header {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 8px;
+                padding: 5px 9px;
+                background: linear-gradient(90deg, var(--header-blue), color-mix(in srgb, var(--header-blue) 82%, black));
+                color: var(--header-text);
+                font-size: var(--small-size);
+                font-weight: bold;
+            }
+
+            .asker-info {
+                display: flex;
+                align-items: center;
+                gap: 9px;
+                min-width: 0;
+            }
+
+            .asker-avatar {
+                width: 44px;
+                height: 44px;
+                border-radius: calc(var(--border-radius) * 0.7);
+                border: 2px solid #ffffff;
+                object-fit: cover;
+                flex-shrink: 0;
+                box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+            }
+
+            .asker-name-wrap {
+                display: flex;
+                flex-direction: column;
+                line-height: 1.2;
+                min-width: 0;
+            }
+
+            .asker-name-wrap a {
+                color: #ffffff !important;
+                border-bottom: none !important;
+                font-weight: bold;
+            }
+
+            .asker-name-wrap a:hover {
+                color: color-mix(in srgb, var(--orange) 35%, white) !important;
+            }
+
+            .asker-sublabel {
+                font-size: 9.5px;
+                font-weight: normal;
+                opacity: 0.88;
+            }
+
+            .question-body {
+                padding: 6px 10px;
+                font-size: calc(var(--font-size) * 0.96);
+                line-height: 1.35;
+                color: var(--text);
+                border-left: 3px solid var(--orange);
+                background: var(--box-header-bg);
+            }
+
+            .question-body p:last-child {
+                margin-bottom: 0;
+            }
+
+            .answer-reply-box {
+                margin: 4px 10px 6px 10px;
+                padding: 6px 9px;
+                background: var(--card-bg);
+                border: 1px dashed var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+            }
+
+            .answerer-header {
+                display: flex;
+                align-items: center;
+                gap: 6px;
+                margin-bottom: 4px;
+                padding-bottom: 3px;
+                border-bottom: 1px dotted var(--borders);
+                font-size: var(--small-size);
+                font-weight: bold;
+                color: var(--orange);
+            }
+
+            .answerer-header img {
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+                border: 1px solid var(--borders);
+            }
+
+            .quote-container {
+                position: relative;
+                margin: 9px 10px;
+                padding: 14px 16px 12px 18px;
+                background: linear-gradient(135deg, var(--box-header-bg), color-mix(in srgb, var(--box-header-bg) 45%, transparent));
+                border: 1px solid var(--borders);
+                border-left: 4px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.8);
+                overflow: hidden;
+            }
+
+            .quote-container::before {
+                content: '“';
+                position: absolute;
+                top: -8px;
+                right: 10px;
+                font-family: Georgia, serif;
+                font-size: 64px;
+                line-height: 1;
+                color: var(--orange);
+                opacity: 0.18;
+                pointer-events: none;
+            }
+
+            .quote-container .quote {
+                position: relative;
+                z-index: 1;
+                font-family: var(--font-header);
+                font-weight: bold;
+                font-style: italic;
+                color: var(--box-header-text);
+                line-height: 1.45;
+            }
+
+            .quote-container.quote-short .quote {
+                font-size: calc(var(--font-size) * 1.24);
+            }
+
+            .quote-container.quote-medium .quote {
+                font-size: calc(var(--font-size) * 1.12);
+            }
+
+            .quote-container.quote-long .quote {
+                font-size: calc(var(--font-size) * 1.02);
+            }
+
+            .quote-container .quote-source {
+                position: relative;
+                z-index: 1;
+                margin-top: 8px;
+                padding-top: 6px;
+                border-top: 1px dashed var(--borders);
+                font-size: var(--small-size);
+                font-weight: bold;
+                color: var(--muted);
+                display: flex;
+                align-items: baseline;
+                gap: 5px;
+            }
+
+            .quote-container .quote-source::before {
+                content: '—';
+                color: var(--orange);
+                font-weight: bold;
+            }
+
+            p.npf_quote {
+                position: relative;
+                margin: 4px 0 0 0 !important;
+                padding: 13px 16px 11px 16px;
+                background: linear-gradient(135deg, var(--box-header-bg), color-mix(in srgb, var(--box-header-bg) 45%, transparent));
+                border: 1px solid var(--borders);
+                border-left: 4px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.8);
+                font-family: var(--font-header);
+                font-size: calc(var(--font-size) * 1.14);
+                font-weight: bold;
+                font-style: italic;
+                color: var(--box-header-text);
+                line-height: 1.45;
+                overflow: hidden;
+            }
+
+            p.npf_quote::after {
+                content: '“';
+                position: absolute;
+                top: -8px;
+                right: 10px;
+                font-family: Georgia, serif;
+                font-size: 58px;
+                font-style: normal;
+                line-height: 1;
+                color: var(--orange);
+                opacity: 0.18;
+                pointer-events: none;
+            }
+
+            p.npf_quote:has(+ p.npf_source),
+            p.npf_quote:has(+ p:last-child) {
+                border-bottom: none;
+                border-bottom-left-radius: 0;
+                border-bottom-right-radius: 0;
+            }
+
+            p.npf_quote + p.npf_source,
+            p.npf_quote + p:last-child {
+                margin: 0 0 6px 0 !important;
+                padding: 7px 16px 9px 16px;
+                background: linear-gradient(135deg, var(--box-header-bg), color-mix(in srgb, var(--box-header-bg) 45%, transparent));
+                border: 1px solid var(--borders);
+                border-top: 1px dashed var(--borders);
+                border-left: 4px solid var(--orange);
+                border-radius: 0 0 calc(var(--border-radius) * 0.8) calc(var(--border-radius) * 0.8);
+                font-size: var(--small-size);
+                font-weight: bold;
+                color: var(--muted);
+            }
+
+            ul.chat {
+                list-style: none;
+                margin: 9px 10px;
+                padding: 0;
+                border: 1px solid var(--borders);
+                border-left: 3px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.7);
+                overflow: hidden;
+                background: var(--card-bg);
+            }
+
+            ul.chat li {
+                padding: 6px 10px;
+                border-bottom: 1px dashed var(--borders);
+                font-family: var(--font-main);
+                font-size: var(--font-size);
+            }
+
+            ul.chat li:nth-child(odd) {
+                background: color-mix(in srgb, var(--box-header-bg) 35%, transparent);
+            }
+
+            ul.chat li:last-child {
+                border-bottom: none;
+            }
+
+            ul.chat li strong {
+                color: var(--header-blue);
+                margin-right: 4px;
+            }
+
+            p.npf_chat {
+                margin: 0 !important;
+                padding: 6px 11px;
+                background: var(--card-bg);
+                border-left: 3px solid var(--orange);
+                border-right: 1px solid var(--borders);
+                border-bottom: 1px dashed var(--borders);
+                font-family: var(--font-main);
+                font-size: var(--font-size);
+                line-height: 1.4;
+            }
+
+            p.npf_chat:nth-of-type(odd) {
+                background: color-mix(in srgb, var(--box-header-bg) 38%, transparent);
+            }
+
+            :not(.npf_chat) + p.npf_chat,
+            p.npf_chat:first-child {
+                margin-top: 4px !important;
+                border-top: 1px solid var(--borders);
+                border-top-left-radius: calc(var(--border-radius) * 0.7);
+                border-top-right-radius: calc(var(--border-radius) * 0.7);
+            }
+
+            p.npf_chat:not(:has(+ p.npf_chat)) {
+                margin-bottom: 6px !important;
+                border-bottom: 1px solid var(--borders);
+                border-bottom-left-radius: calc(var(--border-radius) * 0.7);
+                border-bottom-right-radius: calc(var(--border-radius) * 0.7);
+            }
+
+            p.npf_chat b,
+            p.npf_chat strong {
+                color: var(--header-blue);
+                font-weight: 700;
+            }
+
+            .reblog-header {
+                padding: 6px 10px;
+                border-bottom: 1px dashed var(--borders);
+                background: color-mix(in srgb, var(--box-header-bg) 25%, transparent);
+            }
+
+            .reblog-header:not(.original) {
+                border-top: 1px solid var(--borders);
+            }
+
+            .reblog-header a,
+            .reblog-header a:hover {
+                display: inline-flex;
+                align-items: center;
+                gap: 6px;
+                font-size: var(--small-size);
+                font-weight: bold;
+                border-bottom: none !important;
+                text-decoration: none !important;
+                background: transparent !important;
+                padding: 0 !important;
+            }
+
+            .reblog-header img {
+                width: 20px;
+                height: 20px;
+                border-radius: 50%;
+                border: 1px solid var(--borders);
+            }
+
+            .original-post {
+                padding: 9px 10px;
+            }
+
+            .reblog-content {
+                padding: 7px 10px;
+            }
+
+            .link-container {
+                margin: 9px 10px;
+                padding: 9px 11px;
+                background: var(--box-header-bg);
+                border-left: 3px solid var(--orange);
+                border-radius: calc(var(--border-radius) * 0.6);
+            }
+
+            p:empty,
+            .caption:not(:has(*)),
+            .permalink-notes-box:not(:has(*)) {
+                display: none;
+            }
+
+            .npf-audio-wrapper {
+                margin: 8px 0;
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                overflow: hidden;
+                --NPF-Audio-Buttons-Size: 1.25rem;
+                --NPF-Audio-Buttons-Color: var(--orange);
+                --NPF-Audio-Buttons-Spacing: 1rem;
+                --NPF-Audio-Image-Size: 72px;
+                --NPF-Audio-Image-Spacing: 0px;
+            }
+
+            .npf-audio-background {
+                background-color: var(--box-header-bg) !important;
+                padding: 0.55rem 1rem !important;
+                border-left: 3px solid var(--orange);
+            }
+
+            .npf-audio-title-label,
+            .npf-audio-artist-label,
+            .npf-audio-album-label {
+                font-weight: bold;
+                color: var(--box-header-text) !important;
+                font-size: var(--small-size);
+            }
+
+            .npf-audio-title,
+            .npf-audio-artist,
+            .npf-audio-album {
+                color: var(--text) !important;
+                font-size: var(--small-size);
+            }
+
+            .poll-post {
+                margin: 8px 0;
+                --Poll-Question-Font-Size: 13.5px;
+                --Poll-Option-Background-Color: var(--box-header-bg);
+                --Poll-Option-Corner-Rounding: 99px;
+                --Poll-Option-Border-Size: 1px;
+                --Poll-Option-Border-Color: var(--borders);
+                --Poll-Option-Padding: 8px 14px;
+                --Poll-Option-Font-Size: var(--small-size);
+                --Poll-Option-Spacing: 6px;
+                --Poll-Option-Text-Color: var(--box-header-text);
+                --Poll-Option-HOVER-Border-Color: var(--orange);
+                --Poll-Option-HOVER-Background-Color: var(--orange);
+                --Poll-Option-HOVER-Text-Color: #ffffff;
+                --Poll-Option-HOVER-Speed: 0.25s;
+            }
+
+            .poll-post .poll-question {
+                font-family: var(--font-header);
+                font-weight: bold;
+                color: var(--box-header-text);
+                margin-bottom: 8px;
+            }
+
+            .post-footer {
+                padding: 6px 10px;
+                border-top: var(--border-width) var(--border-style) var(--borders);
+                font-size: var(--small-size);
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 8px;
+                min-height: 32px;
+            }
+
+            .footer-perma-meta {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 6px;
+                min-width: 0;
+            }
+
+            .perma-pill {
+                display: inline-flex;
+                align-items: center;
+                gap: 4px;
+                padding: 2px 9px;
+                border-radius: 99px;
+                background: var(--box-header-bg);
+                border: 1px solid var(--borders);
+                font-size: 10.5px;
+                line-height: 1.35;
+                transition: border-color 0.2s ease, background-color 0.2s ease;
+            }
+
+            .perma-pill:hover {
+                border-color: var(--orange);
+                background: var(--card-bg);
+            }
+
+            .perma-label {
+                font-size: 9.5px;
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 0.4px;
+                color: var(--orange);
+            }
+
+            .perma-pill a {
+                font-weight: bold;
+                color: var(--box-header-text);
+            }
+
+            .perma-pill a:hover {
+                color: var(--orange);
+            }
+
+            .footer-tags-wrap {
+                flex: 1;
+                min-width: 0;
+                display: flex;
+                align-items: center;
+                gap: 4px;
+                overflow: hidden;
+            }
+
+            .tag-scroll-btn {
+                display: none;
+                align-items: center;
+                justify-content: center;
+                width: 18px;
+                height: 18px;
+                padding: 0;
+                border-radius: 50%;
+                border: 1px solid var(--borders);
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+                font-size: 12px;
+                font-weight: bold;
+                line-height: 1;
+                flex-shrink: 0;
+                transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, opacity 0.2s ease;
+            }
+
+            .footer-tags-wrap.has-overflow .tag-scroll-btn {
+                display: inline-flex;
+            }
+
+            .tag-scroll-btn:hover:not(:disabled) {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #fff;
+            }
+
+            .tag-scroll-btn:disabled {
+                opacity: 0.35;
+                pointer-events: none;
+            }
+
+            .tags-line {
+                flex: 1;
+                min-width: 0;
+                display: flex;
+                flex-wrap: nowrap;
+                align-items: center;
+                gap: 4px;
+                overflow-x: auto;
+                scrollbar-width: none;
+                -ms-overflow-style: none;
+                scroll-behavior: smooth;
+            }
+
+            .tags-line::-webkit-scrollbar {
+                display: none;
+            }
+
+            .tags-line a {
+                flex-shrink: 0;
+                white-space: nowrap;
+                font-size: var(--small-size);
+                padding: 2px 8px;
+                border-radius: 99px;
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+                border: 1px solid transparent;
+            }
+
+            .tags-line a:hover {
+                background: var(--orange);
+                color: #fff;
+            }
+
+            .like-and-reblog {
+                flex-shrink: 0;
+                margin-left: auto;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+            }
+
+            .custom-reblog-btn,
+            .custom-like-wrap {
+                position: relative;
+                width: 21px;
+                height: 21px;
+                border-radius: 50%;
+                background: var(--box-header-bg);
+                border: 1px solid var(--borders);
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--box-header-text);
+                font-size: 11px;
+                line-height: 1;
+                transition: transform 0.2s var(--ease-modern), background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+            }
+
+            .custom-reblog-btn::after,
+            .custom-like-wrap::after {
+                content: attr(data-tooltip);
+                position: absolute;
+                bottom: calc(100% + 6px);
+                left: 50%;
+                transform: translate(-50%, 3px);
+                background: var(--header-blue);
+                color: var(--header-text);
+                border: 1.5px solid var(--orange);
+                border-radius: 99px;
+                padding: 2px 9px;
+                font-family: var(--font-header);
+                font-size: 10px;
+                font-weight: bold;
+                line-height: 1.3;
+                white-space: nowrap;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+                opacity: 0;
+                pointer-events: none;
+                z-index: 30;
+                transition: opacity 0.16s ease, transform 0.16s var(--ease-modern);
+            }
+
+            .custom-like-wrap::after {
+                left: auto;
+                right: -2px;
+                transform: translateY(3px);
+            }
+
+            .custom-reblog-btn:hover::after {
+                opacity: 1;
+                transform: translate(-50%, 0);
+            }
+
+            .custom-like-wrap:hover::after {
+                opacity: 1;
+                transform: translateY(0);
+            }
+
+            .custom-reblog-btn:hover,
+            .custom-like-wrap:hover {
+                transform: scale(1.14);
+                border-color: var(--orange);
+                background: var(--card-bg);
+            }
+
+            .custom-reblog-btn:hover {
+                color: var(--orange);
+            }
+
+            .custom-reblog-btn .reblog_button {
+                position: absolute;
+                inset: 0;
+                width: 100% !important;
+                height: 100% !important;
+                opacity: 0;
+                z-index: 2;
+            }
+
+            .custom-like-wrap .like_button {
+                position: absolute;
+                inset: 0;
+                width: 100% !important;
+                height: 100% !important;
+                opacity: 0;
+                z-index: 2;
+            }
+
+            .custom-like-wrap .like_button iframe {
+                width: 100% !important;
+                height: 100% !important;
+            }
+
+            .custom-like-btn {
+                pointer-events: none;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                width: 100%;
+                height: 100%;
+                border-radius: 50%;
+                font-size: 10.5px;
+                color: var(--box-header-text);
+                transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s var(--ease-modern);
+            }
+
+            .custom-like-wrap:hover .custom-like-btn {
+                color: #ff5a79;
+            }
+
+            .custom-like-wrap .like_button.liked + .custom-like-btn {
+                background: #ff5a79;
+                color: #ffffff;
+                box-shadow: 0 0 0 1px #ff5a79;
+            }
+
+            .permalink-notes-box {
+                margin: 0 10px 10px 10px;
+                max-height: 230px;
+                overflow-y: auto;
+                overflow-x: hidden;
+                background: var(--card-bg);
+                border: 1px solid var(--borders);
+                border-radius: calc(var(--border-radius) * 0.75);
+                font-size: var(--small-size);
+            }
+
+            .notes-top-tags {
+                position: sticky;
+                top: 0;
+                z-index: 2;
+                max-height: 72px;
+                overflow-y: auto;
+                overflow-x: hidden;
+                background: var(--box-header-bg);
+                padding: 6px 9px;
+                border-bottom: 1px solid var(--borders);
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                align-content: flex-start;
+                gap: 4px;
+            }
+
+            .notes-top-tags::-webkit-scrollbar {
+                width: 5px;
+            }
+
+            .notes-top-tags .tags-label {
+                font-weight: bold;
+                color: var(--box-header-text);
+                margin-right: 3px;
+            }
+
+            .notes-top-tags a {
+                padding: 1px 7px;
+                border-radius: 99px;
+                background: var(--card-bg);
+                color: var(--links);
+                border: 1px solid var(--borders);
+                font-size: 10.5px;
+            }
+
+            .notes-top-tags a:hover {
+                background: var(--orange);
+                color: #fff;
+                border-color: var(--orange);
+            }
+
+            ol.notes {
+                list-style: none;
+                margin: 0;
+                padding: 4px 9px;
+            }
+
+            ol.notes li.note {
+                display: block;
+                padding: 5px 2px;
+                border-bottom: 1px dotted var(--borders);
+                line-height: 1.4;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+
+            ol.notes li.note:last-child {
+                border-bottom: none;
+            }
+
+            ol.notes li.note img.avatar {
+                display: inline-block !important;
+                vertical-align: -3px;
+                width: 16px;
+                height: 16px;
+                border-radius: 50%;
+                margin-right: 6px;
+                border: 1px solid var(--borders);
+            }
+
+            ol.notes li.note blockquote,
+            ol.notes li.note blockquote p {
+                display: inline !important;
+                margin: 0 0 0 5px !important;
+                padding: 0 !important;
+                background: transparent !important;
+                border: none !important;
+                font-style: italic;
+                color: var(--muted);
+            }
+
+            .pagination {
+                padding: 8px 10px;
+                background: var(--card-bg);
+                border: var(--border-width) var(--border-style) var(--borders);
+                border-radius: var(--border-radius);
+                box-shadow: var(--shadow-soft);
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                justify-content: center;
+                gap: 5px;
+                font-size: var(--small-size);
+            }
+
+            .pagination a, .pagination .current-page {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                min-width: 26px;
+                height: 26px;
+                padding: 0 9px;
+                border-radius: 99px;
+                font-weight: bold;
+                border: 1px solid var(--borders);
+                background: var(--box-header-bg);
+                color: var(--box-header-text);
+            }
+
+            .pagination a:hover {
+                background: var(--header-blue);
+                border-color: var(--header-blue);
+                color: #fff;
+                transform: translateY(-1px);
+            }
+
+            .pagination .current-page {
+                background: var(--orange);
+                border-color: var(--orange);
+                color: #fff;
+                box-shadow: 0 2px 6px color-mix(in srgb, var(--orange) 35%, transparent);
+            }
+
+            #scroll-top-btn {
+                position: fixed;
+                right: 16px;
+                bottom: 16px;
+                z-index: 99;
+                height: 34px;
+                width: 34px;
+                border-radius: 50%;
+                background: var(--header-blue);
+                color: #fff;
+                border: 1px solid var(--orange);
+                box-shadow: var(--shadow-hover);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-size: 12px;
+                font-weight: bold;
+                opacity: 0;
+                pointer-events: none;
+                transition: transform 0.25s var(--ease-modern), opacity 0.25s ease, background-color 0.2s ease;
+            }
+
+            #scroll-top-btn.visible {
+                opacity: 1;
+                pointer-events: auto;
+            }
+
+            #scroll-top-btn:hover {
+                background: var(--orange);
+                transform: translateY(-3px) scale(1.08);
+            }
+
+            #whereinmnl-badge {
+                position: fixed;
+                left: 16px;
+                bottom: 16px;
+                z-index: 99;
+                height: 34px;
+                width: 34px;
+                border-radius: 50%;
+                background: var(--header-blue);
+                color: var(--header-text);
+                border: 1.5px solid var(--orange);
+                box-shadow: var(--shadow-hover);
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                font-family: var(--font-header);
+                font-size: 13px;
+                font-weight: bold;
+                letter-spacing: -0.3px;
+                transition: transform 0.25s var(--ease-modern), background-color 0.2s ease;
+            }
+
+            #whereinmnl-badge:hover {
+                background: var(--orange);
+                color: var(--header-text);
+                transform: translateY(-3px) scale(1.08);
+            }
+
+            #whereinmnl-badge .w-tooltip {
+                position: absolute;
+                left: calc(100% + 9px);
+                top: 50%;
+                transform: translateY(-50%) translateX(-4px);
+                background: var(--header-blue);
+                color: var(--header-text);
+                border: 1.5px solid var(--orange);
+                border-radius: 99px;
+                padding: 3px 10px;
+                font-family: var(--font-header);
+                font-size: 10.5px;
+                font-weight: bold;
+                letter-spacing: 0.6px;
+                white-space: nowrap;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+                opacity: 0;
+                pointer-events: none;
+                transition: opacity 0.18s ease, transform 0.18s var(--ease-modern);
+            }
+
+            #whereinmnl-badge:hover .w-tooltip,
+            #whereinmnl-badge:focus-visible .w-tooltip {
+                opacity: 1;
+                transform: translateY(-50%) translateX(0);
+            }
+
+            @media only screen and (max-width: 980px) {
+                .custom-banner,
+                main {
+                    width: 100%;
+                    padding-left: var(--spacing);
+                    padding-right: var(--spacing);
+                }
+                aside.left-col, section.right-col {
+                    width: 100%;
+                }
+                iframe.tmblr-iframe,
+                .tmblr-iframe--desktop-logged-in-controls,
+                .tmblr-iframe--desktop-loggedin-controls,
+                .tmblr-iframe--unified-controls {
+                    transform: scale(0.68);
+                }
+            }
+
+            @media only screen and (max-width: 600px) {
+                .header-inner {
+                    padding: 7px 10px;
+                    gap: 6px;
+                }
+                .blog-title {
+                    font-size: clamp(16px, 4.8vw, var(--title-size));
+                }
+                #search-form {
+                    width: 100%;
+                }
+                #search-form input {
+                    flex: 1;
+                    width: auto;
+                    font-size: 16px;
+                }
+                #search-form input:focus {
+                    width: auto;
+                }
+                .subnav-inner {
+                    padding: 0 6px;
+                    min-height: 29px;
+                }
+                .nav-links {
+                    max-width: 100%;
+                    width: 100%;
+                    flex-wrap: nowrap;
+                    overflow-x: auto;
+                    scrollbar-width: none;
+                    -webkit-overflow-scrolling: touch;
+                }
+                .nav-links::-webkit-scrollbar {
+                    display: none;
+                }
+                .nav-links a {
+                    padding: 6px 8px;
+                }
+                iframe.tmblr-iframe,
+                .tmblr-iframe--desktop-logged-in-controls,
+                .tmblr-iframe--desktop-loggedin-controls,
+                .tmblr-iframe--unified-controls {
+                    top: 3px !important;
+                    right: 6px !important;
+                    transform: scale(0.66);
+                }
+                main {
+                    padding: 0 8px;
+                    margin-top: 8px;
+                    gap: 8px;
+                }
+                .custom-banner {
+                    padding: 0 8px;
+                    margin-top: 8px;
+                }
+                .post-top-strip {
+                    font-size: 10.5px;
+                    padding: 5px 8px;
+                }
+                #whereinmnl-badge {
+                    left: 10px;
+                    bottom: 10px;
+                    width: 30px;
+                    height: 30px;
+                    font-size: 12px;
+                }
+                #scroll-top-btn {
+                    right: 10px;
+                    bottom: 10px;
+                    width: 30px;
+                    height: 30px;
+                    font-size: 11px;
+                }
+            }
+
+            @media only screen and (max-width: 400px) {
+                .avatar-frame {
+                    width: 72px;
+                    height: 72px;
+                }
+                .friends-grid,
+                .friends-grid.centered-grid {
+                    gap: 6px;
+                }
+                .friends-grid.centered-grid .friend-tile {
+                    width: calc((100% - 12.5px) / 3);
+                }
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after {
+                    animation: none !important;
+                    transition: none !important;
+                    scroll-behavior: auto !important;
+                }
+            }
+.profile-intro img {
+    max-width: 100%;
+    height: auto;
+}
+
+.f-card:has(.about-list:not(:has(*))) {
+    display: none;
+}
+            {CustomCSS}
+        </style>
+    </head>
+    <body class="default{block:HomePage} home-page{/block:HomePage}{block:TagPage} tag-page{/block:TagPage}{block:SearchPage} search-page{/block:SearchPage}{block:SubmitPage} submit-page{/block:SubmitPage}{block:AskPage} ask-page{/block:AskPage}">
+        
+        <button id="scroll-top-btn" title="Scroll to Top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">▲</button>
+
+        <a id="whereinmnl-badge" href="https://whereinmnl.tumblr.com" aria-label="Theme by WHEREINMNL">
+            W
+            <span class="w-tooltip">WHEREINMNL</span>
+        </a>
+
+        <div class="site-top-bar">
+            <header class="friendster-header">
+                <div class="header-inner">
+                  <div class="brand-wrap">
+                        {block:IfHeaderIconURL}
+                        <span class="friendster-smiley">
+                            <img src="{text:Header Icon URL}" alt="" referrerpolicy="no-referrer">
+                        </span>
+                        {/block:IfHeaderIconURL}
+                        {block:ShowTitle}<h1 class="blog-title"><a href="/">{Title}</a></h1>{/block:ShowTitle}
+                    </div>
+                    <form action="/search" method="get" id="search-form">
+                        <input type="text" name="q" class="query" value="" placeholder="Search posts...">
+                        <button type="submit">Find</button>
+                    </form>
+                </div>
+            </header>
+
+            <nav class="friendster-subnav">
+                <div class="subnav-inner">
+                    <div class="nav-links">
+                        <a href="/">{lang:Home}</a>
+                        {block:AskEnabled}<a href="/ask">Ask</a>{/block:AskEnabled}
+                        {block:SubmissionsEnabled}<a href="/submit">Submit</a>{/block:SubmissionsEnabled}
+                        <a href="/archive">Archive</a>
+                        <a href="/random">Random</a>
+                        {block:HasPages}
+                            {block:Pages}
+                                <a href="{URL}">{Label}</a>
+                            {/block:Pages}
+                        {/block:HasPages}
+                        {block:IfLink1Title}<a href="{text:Link 1 URL}">{text:Link 1 Title}</a>{/block:IfLink1Title}
+                        {block:IfLink2Title}<a href="{text:Link 2 URL}">{text:Link 2 Title}</a>{/block:IfLink2Title}
+                        {block:IfLink3Title}<a href="{text:Link 3 URL}">{text:Link 3 Title}</a>{/block:IfLink3Title}
+                        {block:IfLink4Title}<a href="{text:Link 4 URL}">{text:Link 4 Title}</a>{/block:IfLink4Title}
+                        {block:IfLink5Title}<a href="{text:Link 5 URL}">{text:Link 5 Title}</a>{/block:IfLink5Title}
+                        {block:IfLink6Title}<a href="{text:Link 6 URL}">{text:Link 6 Title}</a>{/block:IfLink6Title}
+                        {block:IfLink7Title}<a href="{text:Link 7 URL}">{text:Link 7 Title}</a>{/block:IfLink7Title}
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        {block:IfBannerImage}
+        <div class="custom-banner">
+            <img src="{image:Banner}" alt="{Title} Banner">
+        </div>
+        {/block:IfBannerImage}
+
+        <main>
+            <aside class="left-col">{block:IfShowProfileCard}<div class="f-card">
+                    <div class="f-card-header">
+                        <span>@{Name}</span>
+                        {block:IfMemberSince}<span class="accent-tag">Since {text:Member Since}</span>{/block:IfMemberSince}
+                    </div>
+                    <div class="f-card-body">
+                        <div class="profile-top">
+                            {block:IfSidebarAvatarImage}
+                            <a href="/" class="avatar-frame">
+                                <img src="{image:Sidebar Avatar}" alt="{Name}">
+                            </a>
+                            {/block:IfSidebarAvatarImage}
+                            {block:IfNotSidebarAvatarImage}
+                                {block:ShowAvatar}
+                                <a href="/" class="avatar-frame">
+                                    <img src="{PortraitURL-128}" alt="{Name}">
+                                </a>
+                                {/block:ShowAvatar}
+                            {/block:IfNotSidebarAvatarImage}
+                            <div class="profile-meta">
+                                <h2 class="profile-name">{Name}</h2>
+                                {block:IfProfileInfoLine}<div class="profile-info-line">{text:Profile Info Line}</div>{/block:IfProfileInfoLine}
+                                {block:IfShowOnlinePulse}
+                                <div class="online-pill"><span class="online-dot"></span> Online Now</div>
+                                {/block:IfShowOnlinePulse}
+                            </div>
+                        </div>
+
+                        {block:IfShowProfileMetadata}
+                        <div class="profile-meta-strip">
+                            {block:IfMood}<span class="meta-chip"><strong>Mood:</strong> {text:Mood}</span>{/block:IfMood}
+                            {block:IfLastLogin}<span class="meta-chip"><strong>Last Login:</strong> {text:Last Login}</span>{/block:IfLastLogin}
+                        </div>
+                        {/block:IfShowProfileMetadata}
+
+                        {block:Description}
+                        <div class="profile-intro">
+                            <span class="about-label">About Me</span>
+                            {Description}
+                        </div>
+                        {/block:Description}
+                        
+                        {block:IfStatus}
+                        <div class="status-bubble">
+                            <strong>Status:</strong> {text:Status}
+                        </div>
+                        {/block:IfStatus}
+
+                        <div class="quick-actions">
+                            {block:IfQuickLink1Title}<a href="{text:Quick Link 1 URL}">{text:Quick Link 1 Title}</a>{/block:IfQuickLink1Title}
+                            {block:IfQuickLink2Title}<a href="{text:Quick Link 2 URL}">{text:Quick Link 2 Title}</a>{/block:IfQuickLink2Title}
+                            {block:IfQuickLink3Title}<a href="{text:Quick Link 3 URL}">{text:Quick Link 3 Title}</a>{/block:IfQuickLink3Title}
+                            {block:IfQuickLink4Title}<a href="{text:Quick Link 4 URL}">{text:Quick Link 4 Title}</a>{/block:IfQuickLink4Title}
+                            {block:IfQuickLink5Title}<a href="{text:Quick Link 5 URL}">{text:Quick Link 5 Title}</a>{/block:IfQuickLink5Title}
+                            {block:IfQuickLink6Title}<a href="{text:Quick Link 6 URL}">{text:Quick Link 6 Title}</a>{/block:IfQuickLink6Title}
+                        </div>
+                    </div>
+                </div>{/block:IfShowProfileCard}{block:IfShowMusicPlayer}<div class="f-card music-card">
+                    <div class="f-card-header">
+                        <span>{text:Music Box Header}</span>
+                        <span class="accent-tag">♫ Now</span>
+                    </div>
+                    <div class="fav-song-box">
+                        <div class="song-disc-wrap"><div class="song-disc">♫</div></div>
+                        <div class="track-meta">
+                            <div class="track-title">{text:Song Title}</div>
+                            {block:IfSongArtist}<div class="track-artist">{text:Song Artist}</div>{/block:IfSongArtist}
+                            {block:IfSongNote}<div class="track-note">{text:Song Note}</div>{/block:IfSongNote}
+                        </div>
+                        <div class="eq-bars" aria-hidden="true">
+                            <span></span><span></span><span></span><span></span>
+                        </div>
+                    </div>
+                </div>{/block:IfShowMusicPlayer}{block:IfShowAboutTable}<div class="f-card">
+                    <div class="f-card-header">
+                        <span>More About @{Name}</span>
+                    </div>
+                    <div class="f-card-body">
+                        <div class="about-list">
+                            {block:IfAboutMe}
+                            <div class="about-item">
+                                <span class="about-label">About Me</span>
+                                {text:About Me}
+                            </div>
+                            {/block:IfAboutMe}
+
+                            {block:IfInterests}
+                            <div class="about-item">
+                                <span class="about-label">Interests</span>
+                                {text:Interests}
+                            </div>
+                            {/block:IfInterests}
+                            {block:IfFavoriteMusic}
+                            <div class="about-item">
+                                <span class="about-label">Favorite Music</span>
+                                {text:Favorite Music}
+                            </div>
+                            {/block:IfFavoriteMusic}
+                            {block:IfFavoriteMedia}
+                            <div class="about-item">
+                                <span class="about-label">Movies &amp; Shows</span>
+                                {text:Favorite Media}
+                            </div>
+                            {/block:IfFavoriteMedia}
+                        </div>
+                    </div>
+                </div>{/block:IfShowAboutTable}{block:IfShowFAQAskBox}<div class="f-card">
+                    <div class="f-card-header">
+                        <span>{text:FAQ Box Header}</span>
+                        {block:IfFAQBoxTag}<span class="accent-tag">{text:FAQ Box Tag}</span>{/block:IfFAQBoxTag}
+                    </div>
+                    <div class="f-card-body">
+                        <div class="faq-list">{block:IfFAQ1Question}<div class="faq-item">
+                                <span class="faq-q">{text:FAQ 1 Question}</span>
+                                <div class="faq-a">{text:FAQ 1 Answer}</div>
+                            </div>{/block:IfFAQ1Question}{block:IfFAQ2Question}<div class="faq-item">
+                                <span class="faq-q">{text:FAQ 2 Question}</span>
+                                <div class="faq-a">{text:FAQ 2 Answer}</div>
+                            </div>{/block:IfFAQ2Question}{block:IfFAQ3Question}<div class="faq-item">
+                                <span class="faq-q">{text:FAQ 3 Question}</span>
+                                <div class="faq-a">{text:FAQ 3 Answer}</div>
+                            </div>{/block:IfFAQ3Question}</div>
+                        {block:AskEnabled}
+                        <div class="mini-ask-wrap">
+                            <div class="mini-ask-frame">
+                                <iframe frameborder="0" scrolling="auto" loading="lazy" src="https://www.tumblr.com/ask_form/{Name}.tumblr.com" title="Ask Box"></iframe>
+                            </div>
+                            {block:IfAskBoxLinkTitle}
+                            <a href="/ask" class="ask-box-link">{text:Ask Box Link Title}</a>
+                            {/block:IfAskBoxLinkTitle}
+                        </div>
+                        {/block:AskEnabled}
+                    </div>
+                </div>{/block:IfShowFAQAskBox}{block:IfShowFeaturedEdits}<div class="f-card">
+                        <div class="f-card-header">
+                            <span>{text:Featured Edits Header}</span>
+                            <span class="accent-tag">Edits</span>
+                        </div>
+                        <div class="f-card-body">
+                            <div class="friends-grid centered-grid">
+                                {block:IfEdit1URL}
+                                <a href="{text:Edit 1 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit1AvatarImage}<img src="{image:Edit 1 Avatar}" alt="Featured Edit 1">{/block:IfEdit1AvatarImage}
+                                        {block:IfNotEdit1AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 1">{/block:IfNotEdit1AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit1URL}
+
+                                {block:IfEdit2URL}
+                                <a href="{text:Edit 2 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit2AvatarImage}<img src="{image:Edit 2 Avatar}" alt="Featured Edit 2">{/block:IfEdit2AvatarImage}
+                                        {block:IfNotEdit2AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 2">{/block:IfNotEdit2AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit2URL}
+
+                                {block:IfEdit3URL}
+                                <a href="{text:Edit 3 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit3AvatarImage}<img src="{image:Edit 3 Avatar}" alt="Featured Edit 3">{/block:IfEdit3AvatarImage}
+                                        {block:IfNotEdit3AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 3">{/block:IfNotEdit3AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit3URL}
+
+                                {block:IfEdit4URL}
+                                <a href="{text:Edit 4 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit4AvatarImage}<img src="{image:Edit 4 Avatar}" alt="Featured Edit 4">{/block:IfEdit4AvatarImage}
+                                        {block:IfNotEdit4AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 4">{/block:IfNotEdit4AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit4URL}
+
+                                {block:IfEdit5URL}
+                                <a href="{text:Edit 5 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit5AvatarImage}<img src="{image:Edit 5 Avatar}" alt="Featured Edit 5">{/block:IfEdit5AvatarImage}
+                                        {block:IfNotEdit5AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 5">{/block:IfNotEdit5AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit5URL}
+
+                                {block:IfEdit6URL}
+                                <a href="{text:Edit 6 URL}" class="friend-tile edit-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfEdit6AvatarImage}<img src="{image:Edit 6 Avatar}" alt="Featured Edit 6">{/block:IfEdit6AvatarImage}
+                                        {block:IfNotEdit6AvatarImage}<img src="{PortraitURL-128}" alt="Featured Edit 6">{/block:IfNotEdit6AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">view edits</span>
+                                </a>
+                                {/block:IfEdit6URL}
+                            </div>
+                        </div>
+                    </div>{/block:IfShowFeaturedEdits}{block:IfShowSideblogs}<div class="f-card">
+                        <div class="f-card-header">
+                            <span>{text:Sideblogs Header}</span>
+                            <span class="accent-tag">Sideblogs</span>
+                        </div>
+                        <div class="f-card-body">
+                            <div class="friends-grid centered-grid">
+                                {block:IfSideblog1Name}
+                                <a href="{text:Sideblog 1 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog1AvatarImage}<img src="{image:Sideblog 1 Avatar}" alt="{text:Sideblog 1 Name}">{/block:IfSideblog1AvatarImage}
+                                        {block:IfNotSideblog1AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 1 Name}">{/block:IfNotSideblog1AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 1 URL}</span>
+                                </a>
+                                {/block:IfSideblog1Name}
+
+                                {block:IfSideblog2Name}
+                                <a href="{text:Sideblog 2 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog2AvatarImage}<img src="{image:Sideblog 2 Avatar}" alt="{text:Sideblog 2 Name}">{/block:IfSideblog2AvatarImage}
+                                        {block:IfNotSideblog2AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 2 Name}">{/block:IfNotSideblog2AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 2 URL}</span>
+                                </a>
+                                {/block:IfSideblog2Name}
+
+                                {block:IfSideblog3Name}
+                                <a href="{text:Sideblog 3 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog3AvatarImage}<img src="{image:Sideblog 3 Avatar}" alt="{text:Sideblog 3 Name}">{/block:IfSideblog3AvatarImage}
+                                        {block:IfNotSideblog3AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 3 Name}">{/block:IfNotSideblog3AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 3 URL}</span>
+                                </a>
+                                {/block:IfSideblog3Name}
+
+                                {block:IfSideblog4Name}
+                                <a href="{text:Sideblog 4 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog4AvatarImage}<img src="{image:Sideblog 4 Avatar}" alt="{text:Sideblog 4 Name}">{/block:IfSideblog4AvatarImage}
+                                        {block:IfNotSideblog4AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 4 Name}">{/block:IfNotSideblog4AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 4 URL}</span>
+                                </a>
+                                {/block:IfSideblog4Name}
+
+                                {block:IfSideblog5Name}
+                                <a href="{text:Sideblog 5 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog5AvatarImage}<img src="{image:Sideblog 5 Avatar}" alt="{text:Sideblog 5 Name}">{/block:IfSideblog5AvatarImage}
+                                        {block:IfNotSideblog5AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 5 Name}">{/block:IfNotSideblog5AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 5 URL}</span>
+                                </a>
+                                {/block:IfSideblog5Name}
+
+                                {block:IfSideblog6Name}
+                                <a href="{text:Sideblog 6 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog6AvatarImage}<img src="{image:Sideblog 6 Avatar}" alt="{text:Sideblog 6 Name}">{/block:IfSideblog6AvatarImage}
+                                        {block:IfNotSideblog6AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 6 Name}">{/block:IfNotSideblog6AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 6 URL}</span>
+                                </a>
+                                {/block:IfSideblog6Name}
+
+                                {block:IfSideblog7Name}
+                                <a href="{text:Sideblog 7 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog7AvatarImage}<img src="{image:Sideblog 7 Avatar}" alt="{text:Sideblog 7 Name}">{/block:IfSideblog7AvatarImage}
+                                        {block:IfNotSideblog7AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 7 Name}">{/block:IfNotSideblog7AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 7 URL}</span>
+                                </a>
+                                {/block:IfSideblog7Name}
+
+                                {block:IfSideblog8Name}
+                                <a href="{text:Sideblog 8 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog8AvatarImage}<img src="{image:Sideblog 8 Avatar}" alt="{text:Sideblog 8 Name}">{/block:IfSideblog8AvatarImage}
+                                        {block:IfNotSideblog8AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 8 Name}">{/block:IfNotSideblog8AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 8 URL}</span>
+                                </a>
+                                {/block:IfSideblog8Name}
+
+                                {block:IfSideblog9Name}
+                                <a href="{text:Sideblog 9 URL}" target="_blank" class="friend-tile sideblog-tile">
+                                    <div class="friend-tile-img">
+                                        {block:IfSideblog9AvatarImage}<img src="{image:Sideblog 9 Avatar}" alt="{text:Sideblog 9 Name}">{/block:IfSideblog9AvatarImage}
+                                        {block:IfNotSideblog9AvatarImage}<img src="{PortraitURL-128}" alt="{text:Sideblog 9 Name}">{/block:IfNotSideblog9AvatarImage}
+                                    </div>
+                                    <span class="tile-hover-label">{text:Sideblog 9 URL}</span>
+                                </a>
+                                {/block:IfSideblog9Name}
+                            </div>
+                        </div>
+                    </div>{/block:IfShowSideblogs}{block:IfShowFeaturedFriends}{block:Following}<div class="f-card">
+                        <div class="f-card-header">
+                            <span>{text:Blogroll Header}</span>
+                            {block:IfBlogrollTag}<span class="accent-tag">{text:Blogroll Tag}</span>{/block:IfBlogrollTag}
+                        </div>
+                        <div class="f-card-body">
+                            <div class="blogroll-scroll">
+                                <div class="friends-grid">
+                                    {block:Followed}
+                                    <a href="{FollowedURL}" target="_blank" class="friend-tile" title="@{FollowedName}">
+                                        <div class="friend-tile-img">
+                                            <img src="{FollowedPortraitURL-64}" alt="{FollowedName}">
+                                        </div>
+                                        <span class="friend-tile-name">{FollowedName}</span>
+                                    </a>
+                                    {/block:Followed}
+                                </div>
+                            </div>
+                        </div>
+                    </div>{/block:Following}{/block:IfShowFeaturedFriends}{block:IfShowSidebarBottomBanner}{block:IfSidebarBottomBannerImageURL}<div class="sidebar-bottom-banner"><img src="{text:Sidebar Bottom Banner Image URL}" alt="" referrerpolicy="no-referrer"></div>{/block:IfSidebarBottomBannerImageURL}{/block:IfShowSidebarBottomBanner}</aside>
+
+            <section class="right-col">
+
+                {block:SearchPage}
+                    <article class="post-card">
+                        <div class="original-post">
+                            <strong>{lang:Found SearchResultCount results for SearchQuery}</strong>
+                            {block:NoSearchResults}
+                                <p style="margin-top: 5px;">{lang:No results for SearchQuery}</p>
+                            {/block:NoSearchResults}
+                        </div>
+                    </article>
+                {/block:SearchPage}
+                {block:TagPage}
+                    <article class="post-card">
+                        <div class="original-post"><strong>{lang:Showing TagResultCount posts tagged Tag}</strong></div>
+                    </article>
+                {/block:TagPage}
+                {block:DayPage}
+                    <article class="post-card">
+                        <div class="original-post"><strong>{lang:Viewing everything posted on Month DayOfMonth Year}</strong></div>
+                    </article>
+                {/block:DayPage}
+
+                {block:Posts}
+                <article id="post-{PostID}" class="post-card {PostType}-post posts {block:PinnedPostLabel}is-pinned{/block:PinnedPostLabel}">
+                    {block:Date}
+                    <div class="post-top-strip">
+                        <span class="post-header-date">
+                            {block:PinnedPostLabel}<span class="pinned-badge">📌 Pinned</span>{/block:PinnedPostLabel}
+                            <a href="/day/{Year}/{MonthNumberWithZero}/{DayOfMonthWithZero}">{DayOfWeek}, {Month} {DayOfMonth}, {Year}</a> &bull; {12Hour}:{Minutes} {CapitalAmPm}
+                        </span>
+                        <a href="{Permalink}" class="post-header-notes">{NoteCountWithLabel}</a>
+                    </div>
+                    {/block:Date}
+
+                    {block:Photo}
+                        <div class="media-wrap">
+                            <img src="{PhotoURL-HighRes}" alt="{PhotoAlt}" class="photos">
+                        </div>
+                    {/block:Photo}
+
+                    {block:Photoset}
+                        <div class="media-wrap">{Photoset}</div>
+                    {/block:Photoset}
+
+                    {block:Panorama}
+                        <div class="media-wrap">
+                            <img src="{PhotoURL-Panorama}" alt="{PhotoAlt}">
+                        </div>
+                    {/block:Panorama}
+
+                    {block:Quote}
+                        <div class="quote-container quote-{Length}">
+                            <div class="quote">“{Quote}”</div>
+                            {block:Source}<div class="quote-source">{Source}</div>{/block:Source}
+                        </div>
+                    {/block:Quote}
+
+                    {block:Chat}
+                        <ul class="chat">
+                            {block:Lines}
+                                <li>{block:Label}<strong>{Label}</strong>{/block:Label} {Line}</li>
+                            {/block:Lines}
+                        </ul>
+                    {/block:Chat}
+
+                    {block:Link}
+                        <div class="link-container">
+                            <a href="{URL}" {Target}><strong>{Name}</strong></a>
+                            {block:Description}<p style="margin-bottom:0;">{Description}</p>{/block:Description}
+                        </div>
+                    {/block:Link}
+
+                    {block:Video}
+                        <div class="media-wrap">{Video-700}</div>
+                    {/block:Video}
+
+                    {block:Audio}
+                        <div class="media-wrap">{AudioEmbed}</div>
+                    {/block:Audio}
+
+                    {block:Answer}
+                        <div class="ask-card-wrap">
+                            <div class="ask-card-header">
+                                <div class="asker-info">
+                                    <img src="{AskerPortraitURL-64}" alt="" class="asker-avatar">
+                                    <div class="asker-name-wrap">
+                                        <span>{Asker}</span>
+                                        <span class="asker-sublabel">sent a message</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="question-body">{Question}</div>
+                        </div>
+                        {block:Answerer}
+                        <div class="answer-reply-box">
+                            <div class="answerer-header">
+                                <img src="{AnswererPortraitURL-64}" alt="">
+                                <span>↳ {Answerer} replied:</span>
+                            </div>
+                            <div>{Answer}</div>
+                        </div>
+                        {/block:Answerer}
+                        {block:NotReblog}
+                        <div class="answer-reply-box">{Replies}</div>
+                        {/block:NotReblog}
+                    {/block:Answer}
+
+                    <div class="caption {block:NotReblog}original-post{/block:NotReblog}">
+                        {block:Text}
+                            {block:Title}<h1 class="post-title">{Title}</h1>{/block:Title}
+                        {/block:Text}
+
+                        {block:NotReblog}
+                            {block:Caption}{Caption}{/block:Caption}
+                            {block:Audio}{block:Description}{Description}{/block:Description}{/block:Audio}
+                            {block:Video}{block:Description}{Description}{/block:Description}{/block:Video}
+                            {block:Text}{Body}{/block:Text}
+                        {/block:NotReblog}
+
+                        {block:RebloggedFrom}
+                            {block:Reblogs}
+                            <div class="reblogs">
+                                <div class="reblog-header {block:IsOriginalEntry}original{/block:IsOriginalEntry}">
+                                    <a href="{Permalink}" target="_blank" {block:isdeactivated}class="inactive"{/block:isdeactivated}>
+                                        <img src="{PortraitURL-64}" alt="{Username}"> {Username}
+                                    </a>
+                                </div>
+                                <div class="reblog-content">{Body}</div>
+                            </div>
+                            {/block:Reblogs}
+                        {/block:RebloggedFrom}
+                    </div>
+
+                    {block:Date}
+                    <div class="post-footer">
+                        {block:IndexPage}
+                            {block:HasTags}
+                            <div class="footer-tags-wrap">
+                                <button type="button" class="tag-scroll-btn tag-prev" aria-label="Scroll tags left">‹</button>
+                                <div class="tags-line">
+                                    {block:Tags}
+                                    <a href="{TagURL}">#{Tag}</a>
+                                    {/block:Tags}
+                                </div>
+                                <button type="button" class="tag-scroll-btn tag-next" aria-label="Scroll tags right">›</button>
+                            </div>
+                            {/block:HasTags}
+                        {/block:IndexPage}
+
+                        {block:PermalinkPage}
+                            {block:RebloggedFrom}
+                            <div class="footer-perma-meta">
+                                <span class="perma-pill"><span class="perma-label">Via</span> <a href="{ReblogParentURL}">{ReblogParentName}</a></span>
+                                <span class="perma-pill"><span class="perma-label">Source</span> <a href="{ReblogRootURL}">{ReblogRootName}</a></span>
+                            </div>
+                            {/block:RebloggedFrom}
+                        {/block:PermalinkPage}
+
+                        <div class="like-and-reblog">
+                            <span class="custom-reblog-btn" data-tooltip="Reblog" aria-label="Reblog">{ReblogButton}↻</span>
+                            <span class="custom-like-wrap" data-tooltip="Like" aria-label="Like">{LikeButton}<span class="custom-like-btn">♥</span></span>
+                        </div>
+                    </div>
+                    {/block:Date}
+
+                    {block:PermalinkPage}
+                        <div class="permalink-notes-box">
+                            {block:HasTags}
+                            <div class="notes-top-tags">
+                                <span class="tags-label">Tags:</span>
+                                {block:Tags}
+                                <a href="{TagURL}">#{Tag}</a>
+                                {/block:Tags}
+                            </div>
+                            {/block:HasTags}
+                            {PostNotes}
+                        </div>
+                    {/block:PermalinkPage}
+                </article>
+                {/block:Posts}
+
+                {block:Pagination}
+                <div class="pagination">
+                    {block:PreviousPage}<a href="{PreviousPage}">&laquo; Prev</a>{/block:PreviousPage}
+                    {block:JumpPagination length="5"}
+                        {block:CurrentPage}<span class="current-page">{PageNumber}</span>{/block:CurrentPage}
+                        {block:JumpPage}<a href="{URL}">{PageNumber}</a>{/block:JumpPage}
+                    {/block:JumpPagination}
+                    {block:NextPage}<a href="{NextPage}">Next &raquo;</a>{/block:NextPage}
+                </div>
+                {/block:Pagination}
+
+                {block:DayPagination}
+                <div class="pagination">
+                    {block:PreviousDayPage}<a href="{PreviousDayPage}">&laquo; {lang:Previous day}</a>{/block:PreviousDayPage}
+                    {block:NextDayPage}<a href="{NextDayPage}">{lang:Next day} &raquo;</a>{/block:NextDayPage}
+                </div>
+                {/block:DayPagination}
+
+            </section>
+        </main>
+
+        <script>
+            function syncControlsOffset() {
+                const topHeader = document.querySelector('header.friendster-header');
+                if (!topHeader) return;
+                if (window.innerWidth > 600) {
+                    document.documentElement.style.setProperty('--tmblr-controls-top', `${Math.max(0, topHeader.offsetHeight - 4)}px`);
+                }
+            }
+            syncControlsOffset();
+            window.addEventListener('load', syncControlsOffset);
+            window.addEventListener('resize', syncControlsOffset);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(syncControlsOffset);
+            }
+
+            document.querySelectorAll('.custom-like-wrap').forEach(wrap => {
+                const btn = wrap.querySelector('.like_button');
+                const syncLikeLabel = () => {
+                    const label = btn && btn.classList.contains('liked') ? 'Unlike' : 'Like';
+                    wrap.setAttribute('data-tooltip', label);
+                    wrap.setAttribute('aria-label', label);
+                };
+                syncLikeLabel();
+                if (btn) {
+                    const observer = new MutationObserver(syncLikeLabel);
+                    observer.observe(btn, { attributes: true, attributeFilter: ['class'] });
+                }
+                wrap.addEventListener('click', () => {
+                    setTimeout(syncLikeLabel, 220);
+                });
+            });
+
+            function initTagScrollers() {
+                document.querySelectorAll('.footer-tags-wrap').forEach(wrap => {
+                    const track = wrap.querySelector('.tags-line');
+                    const prevBtn = wrap.querySelector('.tag-prev');
+                    const nextBtn = wrap.querySelector('.tag-next');
+                    if (!track || !prevBtn || !nextBtn) return;
+
+                    const updateState = () => {
+                        const isOverflowing = track.scrollWidth > track.clientWidth + 2;
+                        wrap.classList.toggle('has-overflow', isOverflowing);
+                        prevBtn.disabled = track.scrollLeft <= 1;
+                        nextBtn.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+                    };
+
+                    if (!wrap.dataset.bound) {
+                        prevBtn.addEventListener('click', () => {
+                            track.scrollBy({ left: -140, behavior: 'smooth' });
+                        });
+                        nextBtn.addEventListener('click', () => {
+                            track.scrollBy({ left: 140, behavior: 'smooth' });
+                        });
+                        track.addEventListener('scroll', updateState, { passive: true });
+                        wrap.dataset.bound = '1';
+                    }
+
+                    updateState();
+                });
+            }
+
+            window.addEventListener('load', initTagScrollers);
+            window.addEventListener('resize', initTagScrollers);
+            if (document.fonts && document.fonts.ready) {
+                document.fonts.ready.then(initTagScrollers);
+            }
+
+            const scrollTopBtn = document.getElementById('scroll-top-btn');
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 240) {
+                    scrollTopBtn.classList.add('visible');
+                } else {
+                    scrollTopBtn.classList.remove('visible');
+                }
+            });
+
+            for (const p of document.querySelectorAll('article p')) {
+                if (p.innerHTML.trim() === '') {
+                    p.remove();
+                }
+            }
+
+            let posts = [];
+            {block:Posts}
+                posts.push({ npf: JSON.parse({JSNPF}), id: {JSPostID} });
+            {/block:Posts}
+
+            function updateTypes(type, article) {
+                article.classList.remove('text-post');
+                article.classList.add(`${type}-post`, 'npf-post');
+            }
+
+            for (const post of posts) {
+                let npf = post.npf;
+                let article = document.getElementById(`post-${post.id}`);
+                if (!article) continue;
+
+                let caption = article.querySelector('.caption:is(:not(:empty))');
+                if (caption != null && article.classList.contains('text-post')) {
+                    if (npf.trail.length || npf.content.length) {
+                        switch (npf.trail[0]?.content[0]?.type ?? npf.content[0]?.type) {
+                            case 'image':
+                                updateTypes('photos', article);
+                                if (article.querySelector('.npf_row') == null && article.querySelector('figure')) {
+                                    caption.prepend(article.querySelector('figure'));
+                                }
+                                break;
+                            case 'video':
+                                updateTypes('video', article);
+                                let video = article.querySelector('figure');
+                                if (video) caption.prepend(video);
+                                break;
+                            case 'link':
+                                updateTypes('link', article);
+                                break;
+                            case 'audio':
+                                updateTypes('audio', article);
+                                break;
+                            case 'quote':
+                                updateTypes('quote', article);
+                                break;
+                        }
+
+                        if (article.classList.contains('photos-post')) {
+                            let photoset = document.createElement('div');
+                            photoset.classList.add('npf-photos');
+                            caption.prepend(photoset);
+
+                            let photoBreak = article.querySelector('.reblog-content p, .reblog-content h1, .reblog-content h2');
+                            let elements = [];
+                            if (photoBreak) {
+                                let prevElement = photoBreak.parentNode.firstElementChild;
+                                while (prevElement && prevElement !== photoBreak) {
+                                    elements.push(prevElement);
+                                    prevElement = prevElement.nextElementSibling;
+                                }
+                            } else {
+                                elements = article.querySelectorAll('.npf_row');
+                            }
+
+                            for (const el of elements) {
+                                photoset.append(el);
+                            }
+
+                            if (article.querySelectorAll('.npf_row').length > 1) {
+                                updateTypes('photoset', article);
+                            } else {
+                                updateTypes('photo', article);
+                            }
+                        }
+
+                        let reblogHeader = article.querySelector('.reblog-header');
+                        let reblogContent = article.querySelector('.reblog-content');
+                        if (reblogHeader?.nextElementSibling === reblogContent && reblogContent?.childElementCount === 0) {
+                            reblogHeader.remove();
+                            reblogContent.remove();
+                        }
+                    }
+                }
+            }
+            initTagScrollers();
+        </script>
+        <script src="https://static.tumblr.com/svdghan/uIEropkzb/keyboardscrolling.js"></script>
+    </body>
+</html>
