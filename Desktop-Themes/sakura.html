@@ -1,0 +1,3491 @@
+<!---------------------------------------------------
+【 ＴＨＥＭＥ　ＢＹ　ＲＥＬＡ　ＯＦ　ＷＨＥＲＥＩＮＭＮＬ】
+
+SAKURA FREE VERSION - 21 DECEMBER 2026
+
+Credits:
+- Basecode: eggdesign
+- Poll and audio codes: glennthemes
+- Tags idea: katebeckets
+- Styles: Drawn from various resources and years of experience that I can no longer list individually, though I am deeply grateful for them. If you spot your code, please message me so I can credit you.
+
+Terms:
+- Keep the credit badge visible.
+- Personal use only: do not resell, redistribute, or claim this code as your own.
+- Do not use this theme as a base for a release.
+- Feel free to customize colors and fonts, as long as the credit link stays intact.
+- Always link back to the original blog post.
+----------------------------------------------------->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1" />
+  <title>{Title}{block:PostSummary} — {PostSummary}{/block:PostSummary}</title>
+  {block:Description}<meta name="description" content="{MetaDescription}" />{/block:Description}
+  <link rel="shortcut icon" href="{Favicon}" />
+  <link rel="alternate" type="application/rss+xml" href="{RSS}" />
+  {NewPostStyles}
+
+  <meta name="color:Background" content="#f5e9eb" />
+  <meta name="color:Card Background" content="#ffffff" />
+  <meta name="color:Header Background" content="#ffffff" />
+  <meta name="color:Post Background" content="#ffffff" />
+  <meta name="color:Sidebar Background" content="#ffffff" />
+  <meta name="color:Secondary Box" content="#f5e9eb" />
+  <meta name="color:Border" content="#ebcad3" />
+  <meta name="color:Primary Accent" content="#e69a9a" />
+  <meta name="color:Secondary Accent" content="#ac332c" />
+  <meta name="color:Text" content="#662933" />
+  <meta name="color:Muted Text" content="#8c525c" />
+
+  <meta name="color:Dark Background" content="#1b1316" />
+  <meta name="color:Dark Card Background" content="#24191e" />
+  <meta name="color:Dark Header Background" content="#24191e" />
+  <meta name="color:Dark Post Background" content="#24191e" />
+  <meta name="color:Dark Sidebar Background" content="#24191e" />
+  <meta name="color:Dark Secondary Box" content="#2f2026" />
+  <meta name="color:Dark Border" content="#4a323b" />
+  <meta name="color:Dark Primary Accent" content="#e285a3" />
+  <meta name="color:Dark Secondary Accent" content="#f0a3bc" />
+  <meta name="color:Dark Text" content="#f4e7ec" />
+  <meta name="color:Dark Muted Text" content="#b89ea7" />
+
+  <meta name="image:Background" content="" />
+  <meta name="image:Sidebar Portrait" content="" />
+
+  <meta name="font:Title Font" content="Baskerville" />
+  <meta name="font:Body Font" content="Helvetica Neue" />
+  <meta name="font:Accent Font" content="Courier New" />
+
+  <meta name="select:Background Image Style" content="cover" title="Cover (Fill Screen)" />
+  <meta name="select:Background Image Style" content="tile" title="Tile (Repeat)" />
+  <meta name="select:Background Image Style" content="contain" title="Contain (Fit)" />
+  <meta name="select:Background Image Style" content="center" title="Center (Original Size)" />
+
+  <meta name="if:Header Search" content="1" />
+  <meta name="if:Dark Mode Toggle" content="1" />
+  <meta name="if:Show Custom Pages" content="1" />
+  <meta name="if:Custom Cursor" content="1" />
+
+  <meta name="text:Header Note" content="welcome to my little archive ✿" />
+  <meta name="text:Status Pill" content="currently daydreaming ✿" />
+
+  <meta name="text:Update Title" content="updates" />
+  <meta name="text:Update Tag" content="for everyone ✉" />
+  <meta name="text:Update Text" content="Welcome to my corner of Tumblr! Make yourself cozy, browse my tags, or drop a message in my ask box anytime." />
+
+  <meta name="text:Directory Title" content="directory" />
+  <meta name="text:Link 1 Label" content="index" />
+  <meta name="text:Link 1 URL" content="/" />
+  <meta name="text:Link 2 Label" content="ask box" />
+  <meta name="text:Link 2 URL" content="/ask" />
+  <meta name="text:Link 3 Label" content="archive" />
+  <meta name="text:Link 3 URL" content="/archive" />
+  <meta name="text:Link 4 Label" content="submit" />
+  <meta name="text:Link 4 URL" content="/submit" />
+  <meta name="text:Link 5 Label" content="moodboards" />
+  <meta name="text:Link 5 URL" content="/tagged/moodboard" />
+  <meta name="text:Link 6 Label" content="playlists" />
+  <meta name="text:Link 6 URL" content="/tagged/music" />
+  <meta name="text:Link 7 Label" content="" />
+  <meta name="text:Link 7 URL" content="" />
+  <meta name="text:Link 8 Label" content="" />
+  <meta name="text:Link 8 URL" content="" />
+  <meta name="text:Link 9 Label" content="" />
+  <meta name="text:Link 9 URL" content="" />
+  <meta name="text:Link 10 Label" content="" />
+  <meta name="text:Link 10 URL" content="" />
+
+  <link href="https://static.tumblr.com/gtjt4bo/mXBrpdj0n/unblue-polls.css" rel="stylesheet" />
+  <script src="https://tmblr-npf-audio.gitlab.io/s/fix.js"></script>
+  <link href="https://tmblr-npf-audio.gitlab.io/s/fix.css" rel="stylesheet" />
+  <script>
+    tumblr_npf_audio({
+      emptyTitleText: "Untitled track",
+      emptyArtistText: "Untitled artist",
+      emptyAlbumText: "Untitled album",
+      titleLabel: "Track:",
+      artistLabel: "Artist:",
+      albumLabel: "Album:"
+    });
+  </script>
+
+  {block:IfDarkModeToggle}
+  <script>
+    try { if (localStorage.getItem('theme-mode') === 'dark') document.documentElement.setAttribute('data-theme', 'dark'); } catch (e) {}
+  </script>
+  {/block:IfDarkModeToggle}
+
+  <style>
+    :root {
+      --bg: {color:Background};
+      --card: {color:Card Background};
+      --header-bg: {color:Header Background};
+      --post-bg: {color:Post Background};
+      --sidebar-bg: {color:Sidebar Background};
+      --blush: {color:Secondary Box};
+      --border: {color:Border};
+      --pink: {color:Primary Accent};
+      --rose: {color:Secondary Accent};
+      --ink: {color:Text};
+      --muted: {color:Muted Text};
+      --post-width: 500px;
+      --rail-width: 238px;
+      --spacing: 0.85rem;
+      --font-serif: {font:Title Font};
+      --font-sans: {font:Body Font};
+      --font-mono: {font:Accent Font};
+      --blog-title-size: 22px;
+      --post-title-size: 24px;
+      --widget-title-size: 16.5px;
+      --body-size: 13.5px;
+      --sidebar-size: 11.5px;
+      --meta-size: 10px;
+      --shadow-soft: 0 8px 24px -10px color-mix(in srgb, var(--rose) 16%, transparent);
+      {block:IfCustomCursor}
+      --cursor-default: url(https://static.tumblr.com/obptcxj/QvHmo0l0g/cursor__6_.png), auto;
+      --cursor-pointer: url(https://static.tumblr.com/obptcxj/QvHmo0l0g/cursor__6_.png), pointer;
+      {/block:IfCustomCursor}
+      {block:IfNotCustomCursor}
+      --cursor-default: auto;
+      --cursor-pointer: pointer;
+      {/block:IfNotCustomCursor}
+    }
+
+    [data-theme="dark"] {
+      --bg: {color:Dark Background};
+      --card: {color:Dark Card Background};
+      --header-bg: {color:Dark Header Background};
+      --post-bg: {color:Dark Post Background};
+      --sidebar-bg: {color:Dark Sidebar Background};
+      --blush: {color:Dark Secondary Box};
+      --border: {color:Dark Border};
+      --pink: {color:Dark Primary Accent};
+      --rose: {color:Dark Secondary Accent};
+      --ink: {color:Dark Text};
+      --muted: {color:Dark Muted Text};
+      --shadow-soft: 0 8px 24px -10px rgba(0, 0, 0, 0.45);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--bg);
+      cursor: var(--cursor-default);
+    }
+
+    ::selection {
+      background: var(--pink);
+      color: var(--card);
+    }
+
+    ::-moz-selection {
+      background: var(--pink);
+      color: var(--card);
+    }
+
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: var(--bg);
+      border-radius: 99px;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 99px;
+      border: 1px solid var(--bg);
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: var(--pink);
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: var(--body-size);
+      line-height: 1.65;
+      word-wrap: break-word;
+      overflow-x: clip;
+      -webkit-font-smoothing: antialiased;
+      cursor: var(--cursor-default);
+      position: relative;
+      min-height: 100vh;
+    }
+
+    {block:IfBackgroundImage}
+    body {
+      background-image: url('{image:Background}');
+      background-attachment: fixed;
+    }
+    body[data-bg-style="cover"] {
+      background-size: cover;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+    body[data-bg-style="tile"] {
+      background-size: auto;
+      background-position: top left;
+      background-repeat: repeat;
+    }
+    body[data-bg-style="contain"] {
+      background-size: contain;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+    body[data-bg-style="center"] {
+      background-size: auto;
+      background-position: center center;
+      background-repeat: no-repeat;
+    }
+    {/block:IfBackgroundImage}
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image: radial-gradient(var(--border) 1.15px, transparent 1.15px);
+      background-size: 18px 18px;
+    }
+
+    a,
+    button,
+    [role="button"],
+    input[type="submit"] {
+      cursor: var(--cursor-pointer);
+    }
+
+    a {
+      color: var(--rose);
+      text-decoration: none;
+      transition: all 0.25s ease;
+    }
+
+    a:hover {
+      color: var(--pink);
+    }
+
+    figure,
+    figure.tmblr-full {
+      margin: 0;
+    }
+
+    .controls-gear {
+      position: relative;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blush);
+      border: 1px solid var(--border);
+      color: var(--rose);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      padding: 0;
+      transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease;
+    }
+
+    .controls-gear::before {
+      content: "";
+      position: absolute;
+      inset: -6px -4px;
+    }
+
+    .controls-gear svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+      transition: transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .controls-gear:hover,
+    body.is-controls-open .controls-gear {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--card);
+    }
+
+    .controls-gear:hover svg,
+    body.is-controls-open .controls-gear svg {
+      transform: rotate(65deg);
+    }
+
+    iframe.tmblr-iframe--unified-controls,
+    iframe.tmblr-iframe--desktop-logged-in-controls,
+    iframe.tmblr-iframe--desktop-loggedin-controls,
+    iframe.tmblr-iframe--controls-in-blog-theme,
+    iframe.tmblr-iframe--follow-teaser,
+    iframe.tmblr-iframe--compact,
+    iframe.tmblr-iframe-compact,
+    iframe#tumblr_controls {
+      position: fixed !important;
+      top: 26px !important;
+      right: 120px !important;
+      z-index: 9998 !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+      transform: scale(0.74) translateX(8px) !important;
+      transform-origin: center right !important;
+      transition: opacity 0.24s ease, transform 0.24s ease, visibility 0.24s ease !important;
+      filter: drop-shadow(0 1px 1.5px rgba(102, 41, 51, 0.42));
+    }
+
+    [data-theme="dark"] iframe.tmblr-iframe--unified-controls,
+    [data-theme="dark"] iframe.tmblr-iframe--desktop-logged-in-controls,
+    [data-theme="dark"] iframe.tmblr-iframe--desktop-loggedin-controls,
+    [data-theme="dark"] iframe.tmblr-iframe--controls-in-blog-theme,
+    [data-theme="dark"] iframe.tmblr-iframe--follow-teaser,
+    [data-theme="dark"] iframe.tmblr-iframe--compact,
+    [data-theme="dark"] iframe.tmblr-iframe-compact,
+    [data-theme="dark"] iframe#tumblr_controls {
+      filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.45));
+    }
+
+    body.is-controls-below iframe.tmblr-iframe--unified-controls,
+    body.is-controls-below iframe.tmblr-iframe--desktop-logged-in-controls,
+    body.is-controls-below iframe.tmblr-iframe--desktop-loggedin-controls,
+    body.is-controls-below iframe.tmblr-iframe--controls-in-blog-theme,
+    body.is-controls-below iframe.tmblr-iframe--follow-teaser,
+    body.is-controls-below iframe.tmblr-iframe--compact,
+    body.is-controls-below iframe.tmblr-iframe-compact,
+    body.is-controls-below iframe#tumblr_controls {
+      transform: scale(0.74) translateY(-4px) !important;
+      transform-origin: top right !important;
+    }
+
+    body.is-controls-open iframe.tmblr-iframe--unified-controls,
+    body.is-controls-open iframe.tmblr-iframe--desktop-logged-in-controls,
+    body.is-controls-open iframe.tmblr-iframe--desktop-loggedin-controls,
+    body.is-controls-open iframe.tmblr-iframe--controls-in-blog-theme,
+    body.is-controls-open iframe.tmblr-iframe--follow-teaser,
+    body.is-controls-open iframe.tmblr-iframe--compact,
+    body.is-controls-open iframe.tmblr-iframe-compact,
+    body.is-controls-open iframe#tumblr_controls,
+    iframe.tmblr-iframe--unified-controls:hover,
+    iframe.tmblr-iframe--desktop-logged-in-controls:hover,
+    iframe.tmblr-iframe--desktop-loggedin-controls:hover,
+    iframe.tmblr-iframe--controls-in-blog-theme:hover,
+    iframe.tmblr-iframe--follow-teaser:hover,
+    iframe.tmblr-iframe--compact:hover,
+    iframe.tmblr-iframe-compact:hover,
+    iframe#tumblr_controls:hover {
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+      transform: scale(0.74) translate(0, 0) !important;
+    }
+
+    .page-shell {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: calc(var(--post-width) + var(--rail-width) + 68px);
+      margin: 0 auto;
+      padding: 28px 20px 76px;
+    }
+
+    .top-ribbon {
+      position: relative;
+      width: 100%;
+      background: var(--header-bg);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 6px 14px 6px 18px;
+      margin-bottom: 26px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .ribbon-note {
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      color: var(--rose);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      transition: opacity 0.2s ease;
+    }
+
+    .ribbon-note span:last-child {
+      min-width: 0;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    body.controls-overlap-note .ribbon-note {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .ribbon-controls {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-shrink: 0;
+    }
+
+    .ribbon-search {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--blush);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      width: 26px;
+      height: 26px;
+      padding: 0;
+      transition: width 0.28s ease, padding 0.28s ease, border-color 0.25s ease;
+    }
+
+    .ribbon-search.is-open {
+      width: 168px;
+      padding: 3px 10px;
+      justify-content: space-between;
+    }
+
+    .ribbon-search:focus-within,
+    .ribbon-search:hover {
+      border-color: var(--pink);
+    }
+
+    .ribbon-search input {
+      background: transparent;
+      border: none;
+      outline: none;
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      color: var(--ink);
+      width: 0;
+      opacity: 0;
+      padding: 0;
+      pointer-events: none;
+      transition: width 0.25s ease, opacity 0.2s ease;
+    }
+
+    .ribbon-search.is-open input {
+      width: 128px;
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .ribbon-search input::placeholder {
+      color: var(--muted);
+    }
+
+    .ribbon-search button {
+      position: relative;
+      background: none;
+      border: none;
+      color: var(--rose);
+      font-size: 12px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .ribbon-search.is-open button {
+      padding-left: 4px;
+    }
+
+    .theme-toggle-btn,
+    .update-toggle-btn {
+      position: relative;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--blush);
+      border: 1px solid var(--border);
+      color: var(--rose);
+      font-size: 11px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: all 0.25s ease;
+    }
+
+    .theme-toggle-btn:hover,
+    .update-toggle-btn:hover,
+    .update-toggle-btn.is-active {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--card);
+    }
+
+    .ribbon-search button[data-tooltip]::after,
+    .theme-toggle-btn[data-tooltip]::after,
+    .update-toggle-btn[data-tooltip]::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      top: calc(100% + 8px);
+      right: 0;
+      background: var(--card);
+      color: var(--rose);
+      border: 1px solid var(--pink);
+      border-radius: 99px;
+      padding: 3px 9px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 1px));
+      line-height: 1.3;
+      white-space: nowrap;
+      box-shadow: var(--shadow-soft);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(-3px);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      pointer-events: none;
+      z-index: 30;
+    }
+
+    .ribbon-search button[data-tooltip]:hover::after,
+    .theme-toggle-btn[data-tooltip]:hover::after,
+    .update-toggle-btn[data-tooltip]:hover::after {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .updates-drawer {
+      position: absolute;
+      top: calc(100% + 10px);
+      right: 0;
+      width: min(340px, 100%);
+      z-index: 40;
+    }
+
+    .updates-drawer[hidden] {
+      display: none;
+    }
+
+    .main-wrapper {
+      width: 100%;
+      display: grid;
+      grid-template-columns: var(--rail-width) minmax(0, var(--post-width));
+      gap: 28px;
+      align-items: start;
+      justify-content: center;
+    }
+
+    .stationery-card {
+      background: var(--sidebar-bg);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 7px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .stationery-inner {
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      padding: 12px 13px;
+      position: relative;
+      background: var(--sidebar-bg);
+    }
+
+    .left-rail {
+      position: sticky;
+      top: 26px;
+      display: flex;
+      flex-direction: column;
+      gap: 13px;
+    }
+
+    .profile-inner {
+      text-align: center;
+      padding-top: 18px;
+      padding-bottom: 14px;
+      background: linear-gradient(180deg, var(--blush) 0%, var(--sidebar-bg) 42%);
+    }
+
+    .corner-sparkle {
+      position: absolute;
+      font-size: 9px;
+      color: var(--pink);
+      line-height: 1;
+      user-select: none;
+    }
+
+    .corner-sparkle.tl { top: 7px; left: 9px; }
+    .corner-sparkle.tr { top: 7px; right: 9px; }
+
+    .cameo-frame {
+      position: relative;
+      width: 94px;
+      height: 110px;
+      margin: 0 auto 10px;
+      padding: 4px;
+      background: var(--sidebar-bg);
+      border: 1px solid var(--border);
+      border-radius: 90px 90px 12px 12px;
+      box-shadow: 0 5px 14px color-mix(in srgb, var(--pink) 18%, transparent);
+    }
+
+    .cameo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 85px 85px 9px 9px;
+      display: block;
+    }
+
+    .wax-emblem {
+      position: absolute;
+      bottom: -7px;
+      right: -7px;
+      width: 24px;
+      height: 24px;
+      background: var(--pink);
+      color: var(--sidebar-bg);
+      border: 2px solid var(--sidebar-bg);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      box-shadow: 0 3px 8px color-mix(in srgb, var(--rose) 25%, transparent);
+      transition: transform 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .left-rail:hover .wax-emblem {
+      transform: rotate(90deg) scale(1.08);
+    }
+
+    .blog-title {
+      font-family: var(--font-serif);
+      font-size: var(--blog-title-size);
+      font-weight: 600;
+      font-style: italic;
+      line-height: 1.2;
+      color: var(--ink);
+      margin-bottom: 5px;
+    }
+
+    .blog-title a {
+      color: var(--ink);
+    }
+
+    .blog-title a:hover {
+      color: var(--rose);
+    }
+
+    .status-pill {
+      display: inline-block;
+      align-self: center;
+      background: var(--blush);
+      border: 1px solid var(--border);
+      color: var(--rose);
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      letter-spacing: 0.02em;
+      padding: 2px 9px;
+      border-radius: 99px;
+      margin-bottom: 9px;
+    }
+
+    .blog-desc {
+      max-height: 86px;
+      overflow-y: auto;
+      padding: 8px 10px;
+      background: var(--blush);
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+      font-size: var(--sidebar-size);
+      line-height: 1.52;
+      color: var(--muted);
+      text-align: center;
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--blush);
+    }
+
+    .blog-desc::-webkit-scrollbar,
+    .message-body::-webkit-scrollbar,
+    .directory-list::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .blog-desc::-webkit-scrollbar-track,
+    .message-body::-webkit-scrollbar-track,
+    .directory-list::-webkit-scrollbar-track {
+      background: var(--blush);
+      border-radius: 99px;
+    }
+
+    .blog-desc::-webkit-scrollbar-thumb,
+    .message-body::-webkit-scrollbar-thumb,
+    .directory-list::-webkit-scrollbar-thumb {
+      background: var(--pink);
+      border-radius: 99px;
+    }
+
+    .widget-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: var(--font-serif);
+      font-size: var(--widget-title-size);
+      font-weight: 600;
+      font-style: italic;
+      color: var(--rose);
+      padding-bottom: 5px;
+      margin-bottom: 7px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .widget-header span.glyph {
+      font-style: normal;
+      font-size: 11px;
+      color: var(--pink);
+    }
+
+    .sidebar-pagination {
+      background: var(--sidebar-bg);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 5px 8px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 4px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      box-shadow: var(--shadow-soft);
+      width: 100%;
+    }
+
+    .page-btn {
+      padding: 3px 8px;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      background: var(--blush);
+      color: var(--rose);
+      flex-shrink: 0;
+    }
+
+    .page-btn:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--sidebar-bg);
+    }
+
+    .page-btn.is-disabled {
+      opacity: 0.45;
+      pointer-events: none;
+    }
+
+    .jump-pages {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      min-width: 0;
+      margin: 0 auto;
+    }
+
+    .page-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid transparent;
+      color: var(--muted);
+      font-size: max(8px, calc(var(--meta-size) - 0.8px));
+    }
+
+    .page-num:hover {
+      background: var(--blush);
+      border-color: var(--border);
+      color: var(--rose);
+    }
+
+    .page-num.is-current {
+      background: var(--pink);
+      color: var(--sidebar-bg);
+      font-weight: 600;
+    }
+
+    .message-card-inner {
+      background: linear-gradient(180deg, var(--blush) 0%, var(--sidebar-bg) 55%);
+    }
+
+    .message-tag {
+      display: inline-block;
+      background: var(--sidebar-bg);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 1px 8px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 1px));
+      color: var(--rose);
+      margin-bottom: 6px;
+    }
+
+    .message-body {
+      background: var(--blush);
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: var(--sidebar-size);
+      line-height: 1.5;
+      color: var(--ink);
+      max-height: 130px;
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--blush);
+    }
+
+    .directory-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      max-height: 136px;
+      overflow-y: auto;
+      padding-right: 3px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--blush);
+    }
+
+    .directory-list a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: var(--blush);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 4px 9px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.4px));
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+
+    .directory-list a::after {
+      content: "↗";
+      font-size: 10px;
+      color: var(--pink);
+      transition: transform 0.2s ease;
+    }
+
+    .directory-list a:hover {
+      background: var(--sidebar-bg);
+      border-color: var(--pink);
+      color: var(--rose);
+      transform: translateX(2px);
+    }
+
+    .directory-list a:hover::after {
+      transform: translate(1px, -1px);
+    }
+
+    .posts-column {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      width: 100%;
+    }
+
+    .page-banner {
+      background: var(--post-bg);
+    }
+
+    .page-banner-inner {
+      text-align: center;
+      padding: 13px 16px;
+      background: linear-gradient(180deg, var(--blush) 0%, var(--post-bg) 100%);
+    }
+
+    .page-banner-kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      color: var(--rose);
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 1px 9px;
+      margin-bottom: 5px;
+      letter-spacing: 0.02em;
+    }
+
+    .page-banner-title {
+      font-family: var(--font-serif);
+      font-size: calc(var(--post-title-size) - 3px);
+      font-weight: 600;
+      font-style: italic;
+      color: var(--ink);
+      line-height: 1.25;
+    }
+
+    .page-banner-meta {
+      margin-top: 4px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      color: var(--muted);
+    }
+
+    .page-banner-empty {
+      font-size: calc(var(--body-size) - 1px);
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .page-banner-empty a {
+      color: var(--rose);
+      border-bottom: 1px dotted var(--pink);
+    }
+
+    article.posts {
+      position: relative;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 7px;
+      box-shadow: var(--shadow-soft);
+      width: 100%;
+      transition: box-shadow 0.25s ease;
+    }
+
+    article.posts:hover {
+      box-shadow: 0 12px 28px -10px color-mix(in srgb, var(--rose) 22%, transparent);
+    }
+
+    article.posts:has(.pinned-tape) {
+      margin-top: 20px;
+      border: 1.5px solid var(--pink);
+      box-shadow: 0 12px 32px -10px color-mix(in srgb, var(--rose) 30%, transparent);
+    }
+
+    article.posts:has(.pinned-tape) .post-inner {
+      border: 1.5px dashed var(--pink);
+    }
+
+    article.posts:has(.pinned-tape) .post-header {
+      padding-top: 18px;
+      background: color-mix(in srgb, var(--pink) 24%, var(--blush));
+      border-bottom-color: var(--pink);
+    }
+
+    [data-theme="dark"] article.posts:has(.pinned-tape) .post-header {
+      background: color-mix(in srgb, var(--pink) 16%, var(--blush));
+    }
+
+    .pinned-tape {
+      position: absolute;
+      top: -18px;
+      left: 50%;
+      transform: translateX(-50%) rotate(-1.6deg);
+      z-index: 6;
+      min-width: 154px;
+      padding: 6px 26px;
+      background: repeating-linear-gradient(
+        -45deg,
+        color-mix(in srgb, var(--pink) 58%, var(--post-bg)) 0px,
+        color-mix(in srgb, var(--pink) 58%, var(--post-bg)) 6px,
+        color-mix(in srgb, var(--blush) 92%, var(--post-bg)) 6px,
+        color-mix(in srgb, var(--blush) 92%, var(--post-bg)) 12px
+      );
+      border-top: 1.5px solid var(--pink);
+      border-bottom: 1.5px solid var(--pink);
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--rose) 24%, transparent);
+      clip-path: polygon(
+        0% 0%, 100% 0%,
+        96% 18%, 100% 36%, 96% 54%, 100% 72%, 96% 88%, 100% 100%,
+        0% 100%,
+        4% 84%, 0% 66%, 4% 48%, 0% 30%, 4% 14%
+      );
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 1.5px);
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: lowercase;
+      line-height: 1.35;
+      color: var(--rose);
+      text-align: center;
+      white-space: nowrap;
+      pointer-events: none;
+      opacity: 1;
+    }
+
+    .pinned-tape::before,
+    .pinned-tape::after {
+      content: "✦";
+      font-size: 9.5px;
+      color: var(--rose);
+      margin: 0 6px;
+      vertical-align: middle;
+    }
+
+    [data-theme="dark"] .pinned-tape {
+      background: repeating-linear-gradient(
+        -45deg,
+        color-mix(in srgb, var(--pink) 28%, var(--post-bg)) 0px,
+        color-mix(in srgb, var(--pink) 28%, var(--post-bg)) 6px,
+        color-mix(in srgb, var(--blush) 92%, var(--post-bg)) 6px,
+        color-mix(in srgb, var(--blush) 92%, var(--post-bg)) 12px
+      );
+      color: var(--ink);
+    }
+
+    [data-theme="dark"] .pinned-tape::before,
+    [data-theme="dark"] .pinned-tape::after {
+      color: var(--rose);
+    }
+
+    .post-inner {
+      border: 1px dashed var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      background: var(--post-bg);
+    }
+
+    .post-header {
+      background: var(--blush);
+      border-bottom: 1px dashed var(--border);
+      padding: 7px 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px 10px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.2px));
+      color: var(--muted);
+    }
+
+    .post-date {
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-wrap: wrap;
+    }
+
+    .post-date .flower {
+      color: var(--pink);
+      font-size: 11px;
+    }
+
+    .post-date .time-dot {
+      color: var(--pink);
+    }
+
+    .post-date:hover {
+      color: var(--rose);
+    }
+
+    .header-notes {
+      flex-shrink: 0;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      padding: 2px 9px;
+      border-radius: 99px;
+      color: var(--rose);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+    }
+
+    .header-notes:hover {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--post-bg);
+    }
+
+    .post-title,
+    .caption h1,
+    .caption h2,
+    .caption h3,
+    .caption h4,
+    .reblog-content h1,
+    .reblog-content h2,
+    .reblog-content h3,
+    .reblog-content h4 {
+      font-family: var(--font-serif);
+      color: var(--ink);
+      line-height: 1.28;
+    }
+
+    .post-title {
+      font-size: var(--post-title-size);
+      font-weight: 700;
+      text-transform: uppercase;
+      text-align: center;
+      letter-spacing: 0.06em;
+      padding: 14px 18px 6px;
+      color: var(--rose);
+    }
+
+    .caption h1, .reblog-content h1 { font-size: calc(var(--body-size) + 5.5px); font-weight: 600; margin: 10px 0 6px; }
+    .caption h2, .reblog-content h2 { font-size: calc(var(--body-size) + 3.5px); font-weight: 600; margin: 9px 0 5px; }
+    .caption h3, .reblog-content h3 { font-size: calc(var(--body-size) + 2px); font-weight: 600; margin: 8px 0 4px; }
+    .caption h4, .reblog-content h4 { font-size: calc(var(--body-size) + 1px); font-weight: 600; font-style: italic; margin: 7px 0 4px; }
+
+    .legacy-photo,
+    .legacy-photoset,
+    .npf-photos {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      display: block;
+    }
+
+    .legacy-photo img,
+    .npf-photos img,
+    .photo-post figure.tmblr-full img,
+    .photoset-post figure.tmblr-full img,
+    article img,
+    .tmblr-full img {
+      width: 100%;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .reblog-header img { width: 20px; }
+    .asker-avatar { width: 38px; }
+    .source-avatar { width: 15px; }
+    ol.notes li.note img.avatar { width: 18px; }
+
+    .legacy-photoset iframe,
+    .legacy-photoset .photoset {
+      width: 100% !important;
+      max-width: 100% !important;
+      display: block !important;
+      margin: 0 !important;
+      border: none !important;
+      border-radius: 0 !important;
+    }
+
+    .npf_row {
+      display: flex;
+      gap: 4px;
+      margin: 0 0 4px;
+      width: 100%;
+    }
+
+    .npf_row:last-child {
+      margin-bottom: 0;
+    }
+
+    .npf_col {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .npf_col img,
+    .npf_col figure {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .caption {
+      padding: 0;
+    }
+
+    .caption.original-post {
+      padding: 14px 18px;
+    }
+
+    .caption.original-post:empty,
+    .caption:empty {
+      display: none;
+    }
+
+    .caption.original-post > *:first-child,
+    .reblog-content > *:first-child {
+      margin-top: 0;
+    }
+
+    .caption.original-post > *:last-child,
+    .reblog-content > *:last-child {
+      margin-bottom: 0;
+    }
+
+    .reblogs {
+      padding: 11px 18px;
+    }
+
+    .reblogs + .reblogs {
+      border-top: 1px dashed var(--border);
+    }
+
+    .reblog-header {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 6px;
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 0.5px);
+    }
+
+    .reblog-header.above-photo {
+      padding: 9px 14px;
+      margin-bottom: 0;
+      border-bottom: 1px dashed var(--border);
+      background: var(--post-bg);
+    }
+
+    .reblog-header img {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .reblog-header a,
+    .reblog-header a:hover,
+    .reblog-header span.inactive {
+      color: var(--rose);
+      font-weight: 600;
+      background: none !important;
+      border-bottom: none !important;
+      padding: 0 !important;
+      border-radius: 0 !important;
+    }
+
+    .reblog-header a.inactive,
+    .reblog-header a.inactive:hover,
+    .reblog-header span.inactive {
+      color: var(--muted);
+      text-decoration: line-through;
+    }
+
+    .reblog-content {
+      white-space: normal;
+    }
+
+    .reblog-content:empty {
+      display: none;
+    }
+
+    p:empty {
+      display: none;
+    }
+
+    .caption p,
+    .reblog-content p,
+    .question p,
+    .answer p {
+      margin-bottom: 9px;
+    }
+
+    .caption b,
+    .caption strong,
+    .reblog-content b,
+    .reblog-content strong {
+      color: var(--rose);
+      font-weight: 700;
+    }
+
+    .caption i,
+    .caption em,
+    .reblog-content i,
+    .reblog-content em {
+      font-family: var(--font-serif);
+      font-size: inherit;
+      font-style: italic;
+      color: var(--ink);
+    }
+
+    .caption s,
+    .caption strike,
+    .caption del,
+    .reblog-content s,
+    .reblog-content strike,
+    .reblog-content del {
+      color: var(--muted);
+      text-decoration: line-through;
+      text-decoration-color: var(--pink);
+      text-decoration-thickness: 1.5px;
+    }
+
+    .caption u,
+    .reblog-content u {
+      text-decoration: underline wavy var(--pink);
+      text-underline-offset: 3px;
+    }
+
+    .caption a:not(.read_more):not(.tag-stamp),
+    .reblog-content a:not(.read_more):not(.tag-stamp) {
+      color: var(--rose);
+      background: linear-gradient(180deg, transparent 62%, var(--blush) 62%);
+      border-bottom: 1px dotted var(--pink);
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+
+    .caption a:not(.read_more):not(.tag-stamp):hover,
+    .reblog-content a:not(.read_more):not(.tag-stamp):hover {
+      background: var(--blush);
+      border-bottom-style: solid;
+    }
+
+    .caption blockquote,
+    .reblog-content blockquote {
+      border-left: 2.5px solid var(--pink);
+      background: var(--blush);
+      padding: 8px 13px;
+      margin: 8px 0;
+      border-radius: 0 9px 9px 0;
+      font-size: calc(var(--body-size) - 0.5px);
+      color: var(--ink);
+    }
+
+    .caption blockquote blockquote,
+    .reblog-content blockquote blockquote {
+      background: var(--post-bg);
+      border-left-color: var(--rose);
+    }
+
+    .caption ul,
+    .reblog-content ul {
+      list-style: none;
+      margin: 7px 0 9px 4px;
+      padding-left: 16px;
+    }
+
+    .caption ul li,
+    .reblog-content ul li {
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .caption ul li::before,
+    .reblog-content ul li::before {
+      content: "✿";
+      position: absolute;
+      left: -16px;
+      top: 1px;
+      font-size: 10px;
+      color: var(--pink);
+    }
+
+    .caption ol,
+    .reblog-content ol {
+      margin: 7px 0 9px 20px;
+    }
+
+    .caption ol li,
+    .reblog-content ol li {
+      margin-bottom: 4px;
+      padding-left: 3px;
+    }
+
+    .caption ol li::marker,
+    .reblog-content ol li::marker {
+      color: var(--rose);
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 1px);
+      font-weight: 600;
+    }
+
+    .caption hr,
+    .reblog-content hr {
+      border: 0;
+      border-top: 1px dashed var(--border);
+      margin: 12px 0;
+    }
+
+    .caption code,
+    .reblog-content code {
+      font-family: var(--font-mono);
+      font-size: calc(var(--body-size) - 2px);
+      background: var(--blush);
+      border: 1px solid var(--border);
+      color: var(--rose);
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
+
+    a.read_more,
+    .read-more-container a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin: 8px auto 4px;
+      padding: 6px 16px;
+      background: var(--blush);
+      border: 1px solid var(--pink);
+      border-radius: 99px;
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 0.5px);
+      color: var(--rose) !important;
+      text-transform: lowercase;
+      letter-spacing: 0.03em;
+      box-shadow: 0 3px 10px color-mix(in srgb, var(--pink) 16%, transparent);
+    }
+
+    a.read_more::after,
+    .read-more-container a::after {
+      content: "✦";
+      font-size: 9px;
+      color: var(--pink);
+    }
+
+    a.read_more:hover,
+    .read-more-container a:hover {
+      background: var(--pink);
+      color: var(--post-bg) !important;
+      transform: translateY(-1px);
+    }
+
+    a.read_more:hover::after,
+    .read-more-container a:hover::after {
+      color: var(--post-bg);
+    }
+
+    .quote-wrap,
+    p.npf_quote {
+      position: relative;
+      margin: 12px 16px 8px;
+      padding: 18px 22px 14px;
+      background: linear-gradient(180deg, var(--blush) 0%, var(--post-bg) 100%);
+      border: 1px solid var(--border);
+      outline: 1px dashed var(--pink);
+      outline-offset: -5px;
+      border-radius: 12px;
+      text-align: center;
+      font-family: var(--font-serif) !important;
+      font-size: calc(var(--body-size) + 6.5px) !important;
+      font-style: italic;
+      line-height: 1.42;
+      color: var(--ink);
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--rose) 10%, transparent);
+    }
+
+    .caption p.npf_quote,
+    .reblog-content p.npf_quote {
+      margin: 6px 0 8px;
+    }
+
+    .quote-wrap::before,
+    p.npf_quote::before {
+      content: "“ ✉ ”";
+      display: block;
+      font-family: var(--font-mono);
+      font-style: normal;
+      font-size: var(--meta-size);
+      letter-spacing: 0.15em;
+      color: var(--pink);
+      margin-bottom: 6px;
+    }
+
+    .quote {
+      font-family: var(--font-serif);
+      font-size: calc(var(--body-size) + 6.5px);
+      font-style: italic;
+      line-height: 1.4;
+      color: var(--ink);
+    }
+
+    .source,
+    p.npf_quote + p {
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      color: var(--rose);
+      text-align: center;
+      margin-top: 6px;
+      letter-spacing: 0.03em;
+    }
+
+    .chat,
+    .npf-chat-group {
+      list-style: none;
+      margin: 12px 16px;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 6px;
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--rose) 10%, transparent);
+    }
+
+    .caption .npf-chat-group,
+    .reblog-content .npf-chat-group {
+      margin: 6px 0 10px;
+    }
+
+    .chat li,
+    p.npf_chat {
+      padding: 8px 12px;
+      font-size: calc(var(--body-size) - 1px);
+      line-height: 1.55;
+      border-bottom: 1px dashed var(--border);
+      border-radius: 7px;
+      margin-bottom: 3px !important;
+      position: relative;
+      color: var(--ink);
+    }
+
+    .chat li:last-child,
+    p.npf_chat:last-of-type {
+      border-bottom: none;
+      margin-bottom: 0 !important;
+    }
+
+    .chat li:nth-child(odd),
+    p.npf_chat:nth-of-type(odd) {
+      background: var(--blush);
+    }
+
+    .chat li:nth-child(even),
+    p.npf_chat:nth-of-type(even) {
+      background: var(--post-bg);
+    }
+
+    .chat-label,
+    p.npf_chat b,
+    p.npf_chat strong {
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 0.5px);
+      color: var(--rose);
+      font-weight: 600;
+      margin-right: 5px;
+    }
+
+    .ask-envelope-wrap {
+      padding: 14px 16px 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .question-card,
+    .answer-card {
+      position: relative;
+      background: linear-gradient(180deg, var(--blush) 0%, var(--post-bg) 100%);
+      border: 1px solid var(--border);
+      outline: 1px dashed var(--pink);
+      outline-offset: -5px;
+      border-radius: 13px;
+      padding: 14px 16px;
+      box-shadow: 0 4px 14px color-mix(in srgb, var(--rose) 10%, transparent);
+    }
+
+    .answer-card {
+      background: var(--post-bg);
+      outline-color: var(--border);
+    }
+
+    .wax-seal-corner {
+      position: absolute;
+      top: 11px;
+      right: 14px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--pink);
+      color: var(--post-bg);
+      font-size: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 2px 6px color-mix(in srgb, var(--rose) 25%, transparent);
+      user-select: none;
+    }
+
+    .asker-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 9px;
+      padding-bottom: 8px;
+      padding-right: 26px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .asker-avatar {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      padding: 2px;
+      background: var(--post-bg);
+      border: 1.5px solid var(--pink);
+      object-fit: cover;
+      flex-shrink: 0;
+      box-shadow: 0 3px 8px color-mix(in srgb, var(--rose) 18%, transparent);
+    }
+
+    .asker-meta {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.3;
+    }
+
+    .asker-salutation {
+      font-family: var(--font-serif);
+      font-size: calc(var(--body-size) + 1.5px);
+      font-style: italic;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .asker-salutation a {
+      color: var(--rose) !important;
+      font-style: normal;
+      font-family: var(--font-mono);
+      font-size: calc(var(--meta-size) + 1px);
+      border-bottom: 1px dotted var(--pink);
+    }
+
+    .asker-sub {
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 1px));
+      color: var(--muted);
+    }
+
+    .question,
+    .answer {
+      font-size: calc(var(--body-size) - 0.5px);
+      line-height: 1.62;
+      color: var(--ink);
+    }
+
+    .question > *:last-child,
+    .answer > *:last-child {
+      margin-bottom: 0;
+    }
+
+    .ask-page .post-title {
+      padding-bottom: 2px;
+    }
+
+    .ask-page-banner {
+      margin: 6px 0 12px;
+      padding: 9px 14px;
+      background: var(--blush);
+      border: 1px dashed var(--pink);
+      border-radius: 10px;
+      text-align: center;
+      font-family: var(--font-serif);
+      font-size: calc(var(--body-size) + 2px);
+      font-style: italic;
+      color: var(--rose);
+    }
+
+    .ask-page iframe#ask_form {
+      border-radius: 12px;
+      background: var(--blush);
+      padding: 8px;
+      border: 1px solid var(--border);
+      outline: 1px dashed var(--pink);
+      outline-offset: -5px;
+    }
+
+    .npf-link-block {
+      margin: 12px 16px !important;
+      background: var(--blush) !important;
+      border: 1px solid var(--border) !important;
+      border-radius: 10px !important;
+      padding: 12px 15px !important;
+    }
+
+    .npf-link-block a {
+      font-family: var(--font-serif);
+      font-size: calc(var(--body-size) + 4.5px);
+      font-weight: 600;
+      color: var(--rose);
+    }
+
+    .audio-embed-wrap {
+      padding: 12px 18px;
+    }
+
+    .audio-embed-wrap:empty {
+      display: none;
+    }
+
+    .npf-audio-wrapper {
+      --NPF-Audio-Buttons-Size: 1.25rem;
+      --NPF-Audio-Buttons-Color: var(--rose);
+      --NPF-Audio-Buttons-Spacing: 1.1rem;
+      --NPF-Audio-Image-Size: 76px;
+      --NPF-Audio-Image-Spacing: 0px;
+      width: 100% !important;
+      max-width: 100% !important;
+      margin: 10px auto !important;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px color-mix(in srgb, var(--rose) 10%, transparent);
+    }
+
+    .audio-embed-wrap .npf-audio-wrapper {
+      margin: 0 auto !important;
+    }
+
+    .npf-audio-background {
+      background-color: var(--blush);
+      padding: 0.6rem 1.15rem;
+    }
+
+    .npf-audio-title-label,
+    .npf-audio-artist-label,
+    .npf-audio-album-label {
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      font-weight: 600;
+      color: var(--rose);
+    }
+
+    .npf-audio-title,
+    .npf-audio-artist,
+    .npf-audio-album {
+      font-family: var(--font-sans);
+      font-size: calc(var(--body-size) - 1px);
+      color: var(--ink);
+    }
+
+    figure.tmblr-embed:has(> iframe[src*="spotify.com"]),
+    figure.tmblr-full:has(> iframe[src*="spotify.com"]) {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      background: transparent !important;
+      border: none !important;
+    }
+
+    .spotify_audio_player,
+    article iframe[src*="spotify.com"] {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      height: 80px !important;
+      margin: 4px 0 !important;
+      border: none !important;
+      border-radius: 12px !important;
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    .audio-embed-wrap .spotify_audio_player,
+    .audio-embed-wrap iframe[src*="spotify.com"] {
+      margin: 0 !important;
+    }
+
+    article iframe[src*="spotify.com/embed/album"],
+    article iframe[src*="spotify.com/embed/playlist"],
+    article iframe[src*="spotify.com/embed/artist"],
+    article iframe[src*="spotify:album"],
+    article iframe[src*="spotify:playlist"],
+    article iframe[src*="spotify:artist"],
+    article iframe[src*="spotify%3Aalbum"],
+    article iframe[src*="spotify%3Aplaylist"],
+    article iframe[src*="spotify%3Aartist"],
+    article iframe[src*="spotify%3aalbum"],
+    article iframe[src*="spotify%3aplaylist"],
+    article iframe[src*="spotify%3aartist"] {
+      height: 352px !important;
+    }
+
+    article iframe[src*="spotify.com/embed/episode"],
+    article iframe[src*="spotify.com/embed/show"],
+    article iframe[src*="spotify:episode"],
+    article iframe[src*="spotify:show"],
+    article iframe[src*="spotify%3Aepisode"],
+    article iframe[src*="spotify%3Ashow"],
+    article iframe[src*="spotify%3aepisode"],
+    article iframe[src*="spotify%3ashow"] {
+      height: 152px !important;
+    }
+
+    .video-post figure.tmblr-full,
+    .video-post .tumblr_video_container,
+    .video-post .crt-video,
+    .tumblr_video_container,
+    .tmblr-embed {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      display: block !important;
+      position: relative !important;
+      overflow: hidden !important;
+    }
+
+    .video-post video,
+    .tmblr-full video,
+    article video {
+      width: 100% !important;
+      max-width: 100% !important;
+      height: auto !important;
+      max-height: none !important;
+      object-fit: contain !important;
+      display: block !important;
+      margin: 0 !important;
+      border: none !important;
+      border-radius: 0 !important;
+      pointer-events: auto !important;
+      position: relative;
+      z-index: 2;
+    }
+
+    .tumblr_video_container iframe,
+    iframe.tumblr_video_iframe,
+    iframe[src*="tumblr.com/video"] {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      height: 100% !important;
+      margin: 0 !important;
+      border: none !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+      pointer-events: auto !important;
+      position: relative;
+      z-index: 2;
+    }
+
+    figure.tmblr-embed:has(> iframe[src*="youtube.com"]),
+    figure.tmblr-embed:has(> iframe[src*="youtube-nocookie.com"]),
+    figure.tmblr-embed:has(> iframe[src*="youtu.be"]),
+    figure.tmblr-embed:has(> iframe[src*="vimeo.com"]),
+    figure.tmblr-full:has(> iframe[src*="youtube.com"]),
+    figure.tmblr-full:has(> iframe[src*="youtube-nocookie.com"]),
+    figure.tmblr-full:has(> iframe[src*="youtu.be"]),
+    figure.tmblr-full:has(> iframe[src*="vimeo.com"]) {
+      position: relative !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      aspect-ratio: 16 / 9;
+      height: auto !important;
+      margin: 0 !important;
+      padding: 0 !important;
+      overflow: hidden !important;
+      display: block !important;
+    }
+
+    figure.tmblr-embed:has(> iframe[src*="youtube.com"]) > iframe,
+    figure.tmblr-embed:has(> iframe[src*="youtube-nocookie.com"]) > iframe,
+    figure.tmblr-embed:has(> iframe[src*="youtu.be"]) > iframe,
+    figure.tmblr-embed:has(> iframe[src*="vimeo.com"]) > iframe,
+    figure.tmblr-full:has(> iframe[src*="youtube.com"]) > iframe,
+    figure.tmblr-full:has(> iframe[src*="youtube-nocookie.com"]) > iframe,
+    figure.tmblr-full:has(> iframe[src*="youtu.be"]) > iframe,
+    figure.tmblr-full:has(> iframe[src*="vimeo.com"]) > iframe {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100% !important;
+      height: 100% !important;
+      max-width: 100% !important;
+      border: none !important;
+      display: block !important;
+    }
+
+    article iframe[src*="youtube.com"],
+    article iframe[src*="youtube-nocookie.com"],
+    article iframe[src*="youtu.be"],
+    article iframe[src*="vimeo.com"] {
+      display: block !important;
+      width: 100% !important;
+      max-width: 100% !important;
+      aspect-ratio: 16 / 9;
+      height: auto !important;
+      margin: 0 !important;
+      border: none !important;
+      border-radius: 0 !important;
+      pointer-events: auto !important;
+    }
+
+    article iframe {
+      max-width: 100%;
+    }
+
+    .poll-post {
+      --Poll-Question-Font-Size: calc(var(--body-size) + 1.5px);
+      --Poll-Option-Background-Color: var(--blush);
+      --Poll-Option-Corner-Rounding: 14px;
+      --Poll-Option-Border-Size: 1.5px;
+      --Poll-Option-Border-Color: var(--border);
+      --Poll-Option-Padding: 11px 14px;
+      --Poll-Option-Font-Size: calc(var(--body-size) - 1px);
+      --Poll-Option-Spacing: 8px;
+      --Poll-Option-Text-Color: var(--ink);
+      --Poll-Option-HOVER-Border-Color: var(--pink);
+      --Poll-Option-HOVER-Background-Color: var(--post-bg);
+      --Poll-Option-HOVER-Text-Color: var(--rose);
+      --Poll-Option-HOVER-Speed: 0.3s;
+      padding: 8px 16px;
+    }
+
+    .post-footer {
+      padding: 8px 14px;
+      border-top: 1px dashed var(--border);
+      background: linear-gradient(180deg, var(--post-bg) 0%, var(--blush) 100%);
+    }
+
+    .footer-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.2px));
+    }
+
+    .footer-source {
+      display: flex;
+      align-items: center;
+      flex-wrap: nowrap;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .source-item {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      color: var(--ink);
+      min-width: 0;
+      max-width: 130px;
+    }
+
+    .source-item:hover {
+      color: var(--rose);
+    }
+
+    .source-item[data-tooltip]::after {
+      content: attr(data-tooltip);
+      position: absolute;
+      bottom: calc(100% + 7px);
+      left: 0;
+      background: var(--post-bg);
+      color: var(--rose);
+      border: 1px solid var(--pink);
+      border-radius: 99px;
+      padding: 3px 9px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 1px));
+      line-height: 1.3;
+      white-space: nowrap;
+      box-shadow: var(--shadow-soft);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(3px);
+      transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+      pointer-events: none;
+      z-index: 20;
+    }
+
+    .source-item[data-tooltip]:hover::after {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .source-icon {
+      width: 11px;
+      height: 11px;
+      fill: var(--pink);
+      flex-shrink: 0;
+    }
+
+    .source-avatar {
+      width: 15px;
+      height: 15px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      object-fit: cover;
+      flex-shrink: 0;
+    }
+
+    .source-name {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .footer-divider {
+      color: var(--pink);
+      font-size: 8.5px;
+      flex-shrink: 0;
+      user-select: none;
+    }
+
+    .footer-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      flex-shrink: 0;
+    }
+
+    .btn-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 24px;
+      height: 24px;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 50%;
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      font-weight: 600;
+      color: var(--rose);
+      transition: all 0.25s ease;
+    }
+
+    .btn-icon:hover,
+    .btn-icon.is-active {
+      background: var(--pink);
+      border-color: var(--pink);
+      color: var(--post-bg);
+      transform: translateY(-1px);
+    }
+
+    .btn-icon svg {
+      width: 11px;
+      height: 11px;
+      fill: currentColor;
+    }
+
+    .copy-link-btn.is-copied {
+      background: var(--rose);
+      border-color: var(--rose);
+      color: var(--post-bg);
+    }
+
+    .like-wrap {
+      position: relative;
+      width: 24px;
+      height: 24px;
+    }
+
+    .like-wrap .like_button {
+      position: absolute;
+      inset: 0;
+      opacity: 0;
+      z-index: 2;
+    }
+
+    .like-wrap .like_button iframe {
+      width: 24px !important;
+      height: 24px !important;
+    }
+
+    .like-wrap:has(.like_button.liked) .btn-icon,
+    .like-wrap.is-liked .btn-icon {
+      background: var(--rose);
+      border-color: var(--rose);
+      color: var(--post-bg);
+    }
+
+    .tags-drawer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      margin-top: 8px;
+      padding-top: 8px;
+      border-top: 1px dashed var(--border);
+    }
+
+    .tags-drawer[hidden] {
+      display: none;
+    }
+
+    .tag-stamp {
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      color: var(--muted);
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      padding: 2px 7px;
+      border-radius: 5px;
+    }
+
+    .tag-stamp:hover {
+      color: var(--rose);
+      border-color: var(--pink);
+      background: var(--blush);
+    }
+
+    .permalink-tags-box,
+    .permalink-notes-box {
+      margin-top: 14px;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 7px;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .permalink-tags-inner {
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+      padding: 9px 12px;
+      background: var(--blush);
+    }
+
+    .tags-box-label {
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      color: var(--rose);
+      margin-bottom: 6px;
+      padding-bottom: 4px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .permalink-tags-scroll {
+      max-height: 76px;
+      overflow-y: auto;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      align-items: center;
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--blush);
+    }
+
+    .permalink-tags-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .permalink-tags-scroll::-webkit-scrollbar-thumb {
+      background: var(--pink);
+      border-radius: 99px;
+    }
+
+    .permalink-notes-scroll {
+      max-height: 230px;
+      overflow-y: auto;
+      border: 1px dashed var(--border);
+      border-radius: 9px;
+      padding: 10px 14px;
+      background: var(--post-bg);
+      scrollbar-width: thin;
+      scrollbar-color: var(--pink) var(--blush);
+    }
+
+    .permalink-notes-scroll::-webkit-scrollbar {
+      width: 4px;
+    }
+
+    .permalink-notes-scroll::-webkit-scrollbar-thumb {
+      background: var(--pink);
+      border-radius: 99px;
+    }
+
+    .notes-box-label {
+      font-family: var(--font-mono);
+      font-size: var(--meta-size);
+      color: var(--rose);
+      margin-bottom: 6px;
+      padding-bottom: 5px;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .permalink-pagination {
+      margin-top: 14px;
+      background: var(--post-bg);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 6px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: max(8px, calc(var(--meta-size) - 0.5px));
+      box-shadow: var(--shadow-soft);
+    }
+
+    .permalink-pagination .page-btn {
+      padding: 3px 11px;
+    }
+
+    .permalink-pagination .next-post-btn {
+      margin-left: auto;
+    }
+
+    ol.notes {
+      list-style: none;
+      font-size: calc(var(--body-size) - 2px);
+      color: var(--muted);
+    }
+
+    ol.notes li.note {
+      padding: 6px 2px;
+      border-bottom: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    ol.notes li.note:last-child {
+      border-bottom: none;
+    }
+
+    ol.notes li.note img.avatar {
+      display: inline-block !important;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    ol.notes li.note blockquote {
+      margin: 4px 0 0 26px;
+      padding: 4px 10px;
+      background: var(--blush);
+      border-left: 2px solid var(--pink);
+      border-radius: 0 6px 6px 0;
+      font-size: calc(var(--body-size) - 2px);
+    }
+
+    .credit-badge {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      z-index: 90;
+      display: inline-flex;
+      align-items: center;
+      cursor: var(--cursor-default);
+    }
+
+    .credit-badge:focus-visible {
+      outline: none;
+    }
+
+    .credit-circle {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--post-bg);
+      border: 1.5px solid var(--rose);
+      color: var(--rose);
+      font-family: var(--font-serif);
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 5px 16px color-mix(in srgb, var(--rose) 28%, transparent);
+      transition: background 0.25s ease, border-color 0.25s ease, color 0.25s ease, transform 0.25s ease;
+      user-select: none;
+    }
+
+    .credit-label {
+      position: absolute;
+      left: calc(100% + 7px);
+      top: 50%;
+      background: var(--post-bg);
+      color: var(--rose);
+      border: 1px solid var(--pink);
+      border-radius: 99px;
+      padding: 3px 10px;
+      font-family: var(--font-mono);
+      font-size: max(9px, var(--meta-size));
+      line-height: 1.3;
+      letter-spacing: 0.02em;
+      white-space: nowrap;
+      box-shadow: var(--shadow-soft);
+      opacity: 0;
+      visibility: hidden;
+      transform: translate(-6px, -50%);
+      transition: opacity 0.22s ease, transform 0.22s ease, visibility 0.22s ease;
+      pointer-events: none;
+    }
+
+    .credit-badge:hover .credit-circle,
+    .credit-badge:focus-visible .credit-circle {
+      background: var(--rose);
+      border-color: var(--rose);
+      color: var(--post-bg);
+      transform: translateY(-2px);
+    }
+
+    .credit-badge:hover .credit-label,
+    .credit-badge:focus-visible .credit-label {
+      opacity: 1;
+      visibility: visible;
+      transform: translate(0, -50%);
+    }
+
+    .scroll-top-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--post-bg);
+      border: 1.5px solid var(--pink);
+      color: var(--rose);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 18px color-mix(in srgb, var(--rose) 24%, transparent);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+      z-index: 90;
+    }
+
+    .scroll-top-btn.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .scroll-top-btn:hover {
+      background: var(--pink);
+      color: var(--post-bg);
+      transform: translateY(-3px);
+    }
+
+    .scroll-top-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 860px) {
+      .top-ribbon,
+      .main-wrapper {
+        max-width: 540px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .main-wrapper {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+      }
+
+      .left-rail {
+        position: static;
+        order: 1;
+      }
+
+      .posts-column {
+        order: 2;
+        gap: 20px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .page-shell {
+        padding: 16px 12px 62px;
+      }
+
+      .top-ribbon {
+        padding: 6px 10px 6px 14px;
+        margin-bottom: 18px;
+      }
+
+      .ribbon-search.is-open {
+        width: 132px;
+      }
+
+      .ribbon-search.is-open input {
+        width: 94px;
+      }
+
+      article.posts:has(.pinned-tape) {
+        margin-top: 16px;
+      }
+
+      article.posts:has(.pinned-tape) .post-header {
+        padding-top: 16px;
+      }
+
+      .pinned-tape {
+        top: -16px;
+        min-width: 132px;
+        padding: 5px 20px;
+        font-size: calc(var(--meta-size) + 0.5px);
+      }
+
+      .post-title {
+        font-size: calc(var(--post-title-size) - 4px);
+        padding: 12px 14px 4px;
+      }
+
+      .caption.original-post {
+        padding: 12px 14px;
+      }
+
+      .reblogs {
+        padding: 10px 14px;
+      }
+
+      .audio-embed-wrap {
+        padding: 10px 14px;
+      }
+
+      .source-item {
+        max-width: 78px;
+      }
+
+      .credit-badge {
+        bottom: 14px;
+        left: 14px;
+      }
+
+      .credit-circle {
+        width: 28px;
+        height: 28px;
+        font-size: 12px;
+      }
+
+      .scroll-top-btn {
+        bottom: 14px;
+        right: 14px;
+        width: 32px;
+        height: 32px;
+      }
+    }
+
+    @media (max-height: 750px) {
+      .left-rail {
+        position: static;
+      }
+    }
+
+    {CustomCSS}
+  </style>
+</head>
+<body
+  data-bg-style="{select:Background Image Style}"
+  class="{block:IndexPage}home-page{/block:IndexPage}{block:PermalinkPage}permalink-page{/block:PermalinkPage}{block:AskPage} ask-page{/block:AskPage}"
+>
+  <div class="page-shell" id="top">
+    <div class="top-ribbon">
+      <div class="ribbon-note">
+        <span>✦</span>
+        <span>{text:Header Note}</span>
+      </div>
+      <div class="ribbon-controls">
+        {block:IfHeaderSearch}
+        <form class="ribbon-search" id="ribbonSearchForm" action="/search" method="get">
+          <input type="text" name="q" id="ribbonSearchInput" value="{SearchQuery}" placeholder="search posts..." aria-label="Search blog" />
+          <button type="button" id="ribbonSearchBtn" data-tooltip="search posts" aria-label="Toggle search">⌕</button>
+        </form>
+        {/block:IfHeaderSearch}
+        <button type="button" class="update-toggle-btn" id="updateToggleBtn" data-tooltip="updates" aria-label="Toggle updates tab" aria-expanded="false">✉</button>
+        {block:IfDarkModeToggle}
+        <button type="button" class="theme-toggle-btn" id="themeToggleBtn" data-tooltip="dark mode" aria-label="Toggle dark mode">☾</button>
+        {/block:IfDarkModeToggle}
+        <button type="button" class="controls-gear" id="controlsGearBtn" aria-label="Tumblr controls" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M19.14 12.94c.04-.31.06-.63.06-.94s-.02-.63-.06-.94l2.03-1.58a.5.5 0 0 0 .12-.64l-1.92-3.32a.5.5 0 0 0-.6-.22l-2.39.96a7.03 7.03 0 0 0-1.62-.94l-.36-2.54a.5.5 0 0 0-.49-.42h-3.84a.5.5 0 0 0-.49.42l-.36 2.54c-.59.24-1.13.56-1.62.94l-2.39-.96a.5.5 0 0 0-.6.22L2.71 8.84a.5.5 0 0 0 .12.64l2.03 1.58c-.04.31-.06.63-.06.94s.02.63.06.94l-2.03 1.58a.5.5 0 0 0-.12.64l1.92 3.32c.13.22.39.3.6.22l2.39-.96c.49.38 1.03.7 1.62.94l.36 2.54c.05.24.25.42.49.42h3.84c.24 0 .44-.18.49-.42l.36-2.54c.59-.24 1.13-.56 1.62-.94l2.39.96c.22.08.47 0 .6-.22l1.92-3.32a.5.5 0 0 0-.12-.64l-2.03-1.58zM12 15.6A3.6 3.6 0 1 1 12 8.4a3.6 3.6 0 0 1 0 7.2z"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="updates-drawer stationery-card" id="updatesDrawer" hidden>
+        <div class="stationery-inner message-card-inner">
+          <div class="widget-header">
+            <span>{text:Update Title}</span>
+            <span class="glyph">✉</span>
+          </div>
+          {block:IfUpdateTag}<div class="message-tag">{text:Update Tag}</div>{/block:IfUpdateTag}
+          <div class="message-body">{text:Update Text}</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-wrapper">
+      <aside class="left-rail">
+        <div class="stationery-card">
+          <div class="stationery-inner profile-inner">
+            <span class="corner-sparkle tl">✦</span>
+            <span class="corner-sparkle tr">✦</span>
+            <div class="cameo-frame">
+              {block:IfSidebarPortraitImage}
+                <img src="{image:Sidebar Portrait}" alt="{Title}" />
+              {/block:IfSidebarPortraitImage}
+              {block:IfNotSidebarPortraitImage}
+                <img src="{PortraitURL-128}" alt="{Title}" />
+              {/block:IfNotSidebarPortraitImage}
+              <span class="wax-emblem" title="{Title}">✿</span>
+            </div>
+            <h1 class="blog-title"><a href="/">{Title}</a></h1>
+            {block:IfStatusPill}
+            <div class="status-pill">{text:Status Pill}</div>
+            {/block:IfStatusPill}
+            {block:Description}
+            <div class="blog-desc">{Description}</div>
+            {/block:Description}
+          </div>
+        </div>
+
+        <div class="stationery-card">
+          <div class="stationery-inner">
+            <div class="widget-header">
+              <span>{text:Directory Title}</span>
+              <span class="glyph">✿</span>
+            </div>
+            <nav class="directory-list" aria-label="Directory Links">
+              {block:IfLink1Label}<a href="{text:Link 1 URL}">{text:Link 1 Label}</a>{/block:IfLink1Label}
+              {block:IfLink2Label}<a href="{text:Link 2 URL}">{text:Link 2 Label}</a>{/block:IfLink2Label}
+              {block:IfLink3Label}<a href="{text:Link 3 URL}">{text:Link 3 Label}</a>{/block:IfLink3Label}
+              {block:IfLink4Label}<a href="{text:Link 4 URL}">{text:Link 4 Label}</a>{/block:IfLink4Label}
+              {block:IfLink5Label}<a href="{text:Link 5 URL}">{text:Link 5 Label}</a>{/block:IfLink5Label}
+              {block:IfLink6Label}<a href="{text:Link 6 URL}">{text:Link 6 Label}</a>{/block:IfLink6Label}
+              {block:IfLink7Label}<a href="{text:Link 7 URL}">{text:Link 7 Label}</a>{/block:IfLink7Label}
+              {block:IfLink8Label}<a href="{text:Link 8 URL}">{text:Link 8 Label}</a>{/block:IfLink8Label}
+              {block:IfLink9Label}<a href="{text:Link 9 URL}">{text:Link 9 Label}</a>{/block:IfLink9Label}
+              {block:IfLink10Label}<a href="{text:Link 10 URL}">{text:Link 10 Label}</a>{/block:IfLink10Label}
+              {block:IfShowCustomPages}
+                {block:HasPages}
+                  {block:Pages}<a href="{URL}">{Label}</a>{/block:Pages}
+                {/block:HasPages}
+              {/block:IfShowCustomPages}
+            </nav>
+          </div>
+        </div>
+
+        {block:Pagination}
+        <nav class="sidebar-pagination" aria-label="Pagination">
+          {block:PreviousPage}
+          <a class="page-btn" href="{PreviousPage}" title="Newer posts">←</a>
+          {/block:PreviousPage}
+          {block:JumpPagination length="5"}
+          <div class="jump-pages">
+            {block:CurrentPage}<span class="page-num is-current">{PageNumber}</span>{/block:CurrentPage}
+            {block:JumpPage}<a class="page-num" href="{URL}">{PageNumber}</a>{/block:JumpPage}
+          </div>
+          {/block:JumpPagination}
+          {block:NextPage}
+          <a class="page-btn" href="{NextPage}" title="Older posts">→</a>
+          {/block:NextPage}
+        </nav>
+        {/block:Pagination}
+      </aside>
+
+      <section class="posts-column">
+        {block:TagPage}
+        <div class="stationery-card page-banner">
+          <div class="stationery-inner page-banner-inner">
+            <span class="page-banner-kicker">✿ tagged under</span>
+            <h2 class="page-banner-title">#{Tag}</h2>
+          </div>
+        </div>
+        {/block:TagPage}
+
+        {block:SearchPage}
+        <div class="stationery-card page-banner">
+          <div class="stationery-inner page-banner-inner">
+            <span class="page-banner-kicker">⌕ search results</span>
+            <h2 class="page-banner-title">“{SearchQuery}”</h2>
+            <div class="page-banner-meta">{SearchResultCount} found</div>
+          </div>
+        </div>
+        {block:NoSearchResults}
+        <div class="stationery-card page-banner">
+          <div class="stationery-inner page-banner-inner">
+            <div class="page-banner-empty">no posts matched “{SearchQuery}” — try another word or browse the <a href="/archive">archive</a>.</div>
+          </div>
+        </div>
+        {/block:NoSearchResults}
+        {/block:SearchPage}
+
+        {block:DayPage}
+        <div class="stationery-card page-banner">
+          <div class="stationery-inner page-banner-inner">
+            <span class="page-banner-kicker">❀ entries from</span>
+            <h2 class="page-banner-title">{Month} {DayOfMonth}, {Year}</h2>
+          </div>
+        </div>
+        {/block:DayPage}
+
+        {block:Posts}
+        <article id="post-{PostID}" class="{PostType}-post posts">
+          {block:PinnedPostLabel}
+          <div class="pinned-tape" aria-label="{PinnedPostLabel}">{PinnedPostLabel}</div>
+          {/block:PinnedPostLabel}
+          <div class="post-inner">
+            {block:Date}
+            <header class="post-header">
+              <a class="post-date" href="/day/{Year}/{MonthNumberWithZero}/{DayOfMonthWithZero}" title="{TimeAgo}">
+                <span class="flower">❀</span>
+                <span>{ShortDayOfWeek}</span>
+                <span class="time-dot">·</span>
+                <span>{ShortMonth} {DayOfMonth}, {Year}</span>
+                <span class="time-dot">·</span>
+                <span>{12Hour}:{Minutes}{AmPm}</span>
+              </a>
+              {block:NoteCount}
+              <a class="header-notes" href="{Permalink}">
+                {NoteCountWithLabel}
+              </a>
+              {/block:NoteCount}
+            </header>
+            {/block:Date}
+
+            {block:Text}
+              {block:Title}<h2 class="post-title">{Title}</h2>{/block:Title}
+              {block:AskPage}
+                <div class="ask-page-banner">leave a little note in my inbox ✉</div>
+              {/block:AskPage}
+            {/block:Text}
+
+            {block:Photo}
+              <div class="legacy-photo">
+                {LinkOpenTag}<img src="{PhotoURL-HighRes}" alt="{PhotoAlt}" />{LinkCloseTag}
+              </div>
+            {/block:Photo}
+
+            {block:Photoset}
+              <div class="legacy-photoset">
+                {Photoset}
+              </div>
+            {/block:Photoset}
+
+            {block:Panorama}
+              <div class="legacy-photo">
+                {LinkOpenTag}<img src="{PhotoURL-Panorama}" alt="{PhotoAlt}" />{LinkCloseTag}
+              </div>
+            {/block:Panorama}
+
+            {block:Quote}
+              <div class="quote-wrap">
+                <div class="quote">{Quote}</div>
+                {block:Source}<div class="source">— {Source}</div>{/block:Source}
+              </div>
+            {/block:Quote}
+
+            {block:Link}
+              <div class="npf-link-block">
+                <a href="{URL}" {Target}>{Name}</a>
+                {block:NotReblog}{block:Description}<div class="description">{Description}</div>{/block:Description}{/block:NotReblog}
+              </div>
+            {/block:Link}
+
+            {block:Chat}
+              {block:Title}<h2 class="post-title">{Title}</h2>{/block:Title}
+              <ul class="chat">
+                {block:Lines}
+                <li class="{Alt}">
+                  {block:Label}<span class="chat-label">{Label}</span>{/block:Label}
+                  <span>{Line}</span>
+                </li>
+                {/block:Lines}
+              </ul>
+            {/block:Chat}
+
+            {block:Audio}
+              <div class="audio-embed-wrap">
+                {block:AudioEmbed}{AudioEmbed}{/block:AudioEmbed}
+                {block:AudioPlayer}{AudioPlayer}{/block:AudioPlayer}
+              </div>
+            {/block:Audio}
+
+            {block:Video}
+              {Video-700}
+            {/block:Video}
+
+            {block:Answer}
+              <div class="ask-envelope-wrap">
+                <div class="question-card">
+                  <span class="wax-seal-corner" title="Sealed letter">✉</span>
+                  <div class="asker-header">
+                    <img class="asker-avatar" src="{AskerPortraitURL-64}" alt="" loading="lazy" />
+                    <div class="asker-meta">
+                      <span class="asker-salutation">dearest note from {Asker}</span>
+                      <span class="asker-sub">sealed &amp; delivered to inbox</span>
+                    </div>
+                  </div>
+                  <div class="question">{Question}</div>
+                </div>
+
+                {block:Answerer}
+                <div class="answer-card">
+                  <span class="wax-seal-corner" title="Reply">✿</span>
+                  <div class="asker-header">
+                    <img class="asker-avatar" src="{AnswererPortraitURL-64}" alt="" loading="lazy" />
+                    <div class="asker-meta">
+                      <span class="asker-salutation">with love, {Answerer}</span>
+                      <span class="asker-sub">written in reply</span>
+                    </div>
+                  </div>
+                  <div class="answer">{Answer}</div>
+                </div>
+                {/block:Answerer}
+
+                {block:NotReblog}
+                {block:Replies}
+                <div class="answer-card">
+                  <span class="wax-seal-corner" title="Reply">✿</span>
+                  <div class="answer">{Replies}</div>
+                </div>
+                {/block:Replies}
+                {/block:NotReblog}
+              </div>
+            {/block:Answer}
+
+            <div class="caption {block:NotReblog}original-post{/block:NotReblog}">
+              {block:Text}
+                {block:NotReblog}{Body}{/block:NotReblog}
+              {/block:Text}
+
+              {block:NotReblog}
+                {block:Caption}{Caption}{/block:Caption}
+              {/block:NotReblog}
+
+              {block:RebloggedFrom}
+                {block:Reblogs}
+                  <div class="reblogs">
+                    <div class="reblog-header {block:IsOriginalEntry}original{/block:IsOriginalEntry}">
+                      {block:HasPermalink}
+                        <a href="{Permalink}" target="_blank"><img src="{PortraitURL-64}" alt="{Username}'s avatar" loading="lazy" /></a>
+                        <a href="{Permalink}" target="_blank" {block:IsDeactivated}class="inactive"{/block:IsDeactivated}>{Username}</a>
+                      {/block:HasPermalink}
+                      {block:NoPermalink}
+                        <img src="{PortraitURL-64}" alt="{Username}'s avatar" loading="lazy" />
+                        <span {block:IsDeactivated}class="inactive"{/block:IsDeactivated}>{Username}</span>
+                      {/block:NoPermalink}
+                    </div>
+                    <div class="reblog-content">{Body}</div>
+                  </div>
+                {/block:Reblogs}
+              {/block:RebloggedFrom}
+            </div>
+
+            {block:Date}
+            <footer class="post-footer">
+              <div class="footer-bar">
+                <div class="footer-source">
+                  {block:RebloggedFrom}
+                    <a class="source-item" href="{ReblogParentURL}" data-tooltip="reblogged from {ReblogParentName}">
+                      <svg class="source-icon" viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg>
+                      <img class="source-avatar" src="{ReblogParentPortraitURL-24}" alt="{ReblogParentName}" loading="lazy" />
+                      <span class="source-name">{ReblogParentName}</span>
+                    </a>
+                    <span class="footer-divider">✦</span>
+                    <a class="source-item" href="{ReblogRootURL}" data-tooltip="original post by {ReblogRootName}">
+                      <svg class="source-icon" viewBox="0 0 24 24"><path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/></svg>
+                      <img class="source-avatar" src="{ReblogRootPortraitURL-24}" alt="{ReblogRootName}" loading="lazy" />
+                      <span class="source-name">{ReblogRootName}</span>
+                    </a>
+                  {/block:RebloggedFrom}
+                  {block:NotReblog}
+                    <a class="source-item" href="/" data-tooltip="original post by {Name}">
+                      <svg class="source-icon" viewBox="0 0 24 24"><path d="M12 2L14.8 8.8L22 9.5L16.5 14.2L18.2 21.3L12 17.5L5.8 21.3L7.5 14.2L2 9.5L9.2 8.8L12 2Z"/></svg>
+                      <img class="source-avatar" src="{PortraitURL-24}" alt="{Name}" loading="lazy" />
+                      <span class="source-name">{Name}</span>
+                    </a>
+                  {/block:NotReblog}
+                </div>
+
+                <div class="footer-actions">
+                  {block:HasTags}
+                  <button type="button" class="btn-icon tag-toggle-btn" aria-expanded="false" title="Show tags" onclick="togglePostTags(this)">#</button>
+                  {/block:HasTags}
+                  <button type="button" class="btn-icon copy-link-btn" data-url="{Permalink}" aria-label="Copy post link" onclick="copyPostLink(this)">
+                    <svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>
+                  </button>
+                  <a class="btn-icon" href="{ReblogURL}" target="_blank" title="Reblog">
+                    <svg viewBox="0 0 24 24"><path d="M7 7h10v3l4-4-4-4v3H5v6h2V7zm10 10H7v-3l-4 4 4 4v-3h12v-6h-2v4z"/></svg>
+                  </a>
+                  <div class="like-wrap" title="Like">
+                    {LikeButton size="24" color="black"}
+                    <span class="btn-icon">
+                      <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              {block:HasTags}
+              <div class="tags-drawer" hidden>
+                {block:Tags}<a class="tag-stamp" href="{TagURL}">#{Tag}</a>{/block:Tags}
+              </div>
+              {/block:HasTags}
+            </footer>
+            {/block:Date}
+          </div>
+        </article>
+
+        {block:PermalinkPage}
+          {block:HasTags}
+          <div class="permalink-tags-box">
+            <div class="permalink-tags-inner">
+              <div class="tags-box-label">✿ tags:</div>
+              <div class="permalink-tags-scroll">
+                {block:Tags}<a class="tag-stamp" href="{TagURL}">#{Tag}</a>{/block:Tags}
+              </div>
+            </div>
+          </div>
+          {/block:HasTags}
+
+          {block:PostNotes}
+          <div class="permalink-notes-box">
+            <div class="permalink-notes-scroll">
+              {block:NoteCount}<div class="notes-box-label">✦ {NoteCountWithLabel}</div>{/block:NoteCount}
+              {PostNotes-64}
+            </div>
+          </div>
+          {/block:PostNotes}
+
+          {block:PermalinkPagination}
+          <nav class="permalink-pagination" aria-label="Post navigation">
+            {block:PreviousPost}
+            <a class="page-btn" href="{PreviousPost}">← previous post</a>
+            {/block:PreviousPost}
+            {block:NextPost}
+            <a class="page-btn next-post-btn" href="{NextPost}">next post →</a>
+            {/block:NextPost}
+          </nav>
+          {/block:PermalinkPagination}
+        {/block:PermalinkPage}
+        {/block:Posts}
+      </section>
+    </div>
+  </div>
+
+  <div class="credit-badge" tabindex="0" aria-label="whereinmnl">
+    <span class="credit-circle">W</span>
+    <span class="credit-label">whereinmnl</span>
+  </div>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Scroll to top" title="Back to top">
+    <svg viewBox="0 0 24 24"><path d="M12 4l-7 7h4.5v9h5v-9H19l-7-7z"/></svg>
+  </button>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var toggleBtn = document.getElementById('themeToggleBtn');
+      function getTheme() { try { return localStorage.getItem('theme-mode'); } catch (e) { return null; } }
+      function setTheme(v) { try { localStorage.setItem('theme-mode', v); } catch (e) {} }
+      var savedTheme = getTheme();
+      if (savedTheme === 'dark') {
+        root.setAttribute('data-theme', 'dark');
+        if (toggleBtn) {
+          toggleBtn.textContent = '☀';
+          toggleBtn.setAttribute('data-tooltip', 'light mode');
+        }
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          var isDark = root.getAttribute('data-theme') === 'dark';
+          if (isDark) {
+            root.removeAttribute('data-theme');
+            setTheme('light');
+            toggleBtn.textContent = '☾';
+            toggleBtn.setAttribute('data-tooltip', 'dark mode');
+          } else {
+            root.setAttribute('data-theme', 'dark');
+            setTheme('dark');
+            toggleBtn.textContent = '☀';
+            toggleBtn.setAttribute('data-tooltip', 'light mode');
+          }
+        });
+      }
+    })();
+
+    (function () {
+      var updateBtn = document.getElementById('updateToggleBtn');
+      var updatesDrawer = document.getElementById('updatesDrawer');
+      var gearBtn = document.getElementById('controlsGearBtn');
+      if (!updateBtn || !updatesDrawer) return;
+
+      function closeUpdates() {
+        updatesDrawer.setAttribute('hidden', '');
+        updateBtn.classList.remove('is-active');
+        updateBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      updateBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        document.body.classList.remove('is-controls-open', 'controls-overlap-note');
+        if (gearBtn) gearBtn.setAttribute('aria-expanded', 'false');
+        var isHidden = updatesDrawer.hasAttribute('hidden');
+        if (isHidden) {
+          updatesDrawer.removeAttribute('hidden');
+          updateBtn.classList.add('is-active');
+          updateBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          closeUpdates();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!updatesDrawer.contains(e.target) && !updateBtn.contains(e.target)) {
+          closeUpdates();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeUpdates();
+      });
+    })();
+
+    (function () {
+      var gearBtn = document.getElementById('controlsGearBtn');
+      if (!gearBtn) return;
+
+      var ribbon = gearBtn.closest('.top-ribbon');
+      var controlsWrap = gearBtn.closest('.ribbon-controls') || gearBtn;
+      var ribbonNote = ribbon ? ribbon.querySelector('.ribbon-note') : null;
+
+      var iframeSelector = [
+        'iframe.tmblr-iframe--unified-controls',
+        'iframe.tmblr-iframe--desktop-logged-in-controls',
+        'iframe.tmblr-iframe--desktop-loggedin-controls',
+        'iframe.tmblr-iframe--controls-in-blog-theme',
+        'iframe.tmblr-iframe--follow-teaser',
+        'iframe.tmblr-iframe--compact',
+        'iframe.tmblr-iframe-compact',
+        'iframe#tumblr_controls'
+      ].join(',');
+
+      var scale = 0.74;
+      var hideTimer = null;
+
+      function closeControls() {
+        clearTimeout(hideTimer);
+        document.body.classList.remove('is-controls-open', 'controls-overlap-note');
+        gearBtn.setAttribute('aria-expanded', 'false');
+      }
+
+      function positionControls() {
+        var controlsRect = controlsWrap.getBoundingClientRect();
+        var gearRect = gearBtn.getBoundingClientRect();
+        var ribbonRect = ribbon ? ribbon.getBoundingClientRect() : controlsRect;
+        var iframes = Array.from(document.querySelectorAll(iframeSelector));
+        if (!iframes.length) return;
+
+        var availLeftSpace = controlsRect.left - ribbonRect.left - 14;
+        var maxScaledWidth = 0;
+
+        iframes.forEach(function (el) {
+          var rawW = el.offsetWidth || 360;
+          var scaledW = rawW * scale;
+          if (scaledW > maxScaledWidth) maxScaledWidth = scaledW;
+        });
+
+        var placeBelow = availLeftSpace < maxScaledWidth;
+
+        iframes.forEach(function (el) {
+          var rawH = el.offsetHeight || 36;
+          if (placeBelow) {
+            var top = Math.max(8, Math.round(ribbonRect.bottom + 8));
+            var right = Math.max(8, Math.round(window.innerWidth - gearRect.right));
+            el.style.setProperty('top', top + 'px', 'important');
+            el.style.setProperty('right', right + 'px', 'important');
+          } else {
+            var centerY = controlsRect.top + controlsRect.height / 2;
+            var centerTop = Math.max(4, Math.round(centerY - rawH / 2));
+            var sideRight = Math.max(8, Math.round(window.innerWidth - controlsRect.left + 8));
+            el.style.setProperty('top', centerTop + 'px', 'important');
+            el.style.setProperty('right', sideRight + 'px', 'important');
+          }
+        });
+
+        document.body.classList.toggle('is-controls-below', placeBelow);
+
+        if (!placeBelow && ribbonNote && document.body.classList.contains('is-controls-open')) {
+          var noteRect = ribbonNote.getBoundingClientRect();
+          var iframeLeft = controlsRect.left - 8 - maxScaledWidth;
+          document.body.classList.toggle('controls-overlap-note', noteRect.right + 8 > iframeLeft);
+        } else {
+          document.body.classList.remove('controls-overlap-note');
+        }
+      }
+
+      function openControls() {
+        clearTimeout(hideTimer);
+        var updatesDrawer = document.getElementById('updatesDrawer');
+        var updateBtn = document.getElementById('updateToggleBtn');
+        if (updatesDrawer) updatesDrawer.setAttribute('hidden', '');
+        if (updateBtn) {
+          updateBtn.classList.remove('is-active');
+          updateBtn.setAttribute('aria-expanded', 'false');
+        }
+        document.body.classList.add('is-controls-open');
+        positionControls();
+        gearBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      function scheduleClose(delay) {
+        clearTimeout(hideTimer);
+        hideTimer = setTimeout(closeControls, delay || 340);
+      }
+
+      function bindIframe(el) {
+        if (!el || el.dataset.controlsBound === '1') return;
+        el.dataset.controlsBound = '1';
+        el.addEventListener('mouseenter', openControls);
+        el.addEventListener('mouseleave', function () { scheduleClose(280); });
+        el.addEventListener('load', positionControls);
+        positionControls();
+      }
+
+      gearBtn.addEventListener('mouseenter', openControls);
+      gearBtn.addEventListener('mouseleave', function () { scheduleClose(380); });
+
+      controlsWrap.addEventListener('mouseenter', function () {
+        if (document.body.classList.contains('is-controls-open')) {
+          clearTimeout(hideTimer);
+        }
+      });
+      controlsWrap.addEventListener('mouseleave', function () {
+        if (document.body.classList.contains('is-controls-open')) {
+          scheduleClose(360);
+        }
+      });
+
+      gearBtn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        if (document.body.classList.contains('is-controls-open')) {
+          closeControls();
+        } else {
+          openControls();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!gearBtn.contains(e.target) && !e.target.closest(iframeSelector)) {
+          closeControls();
+        }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          closeControls();
+        }
+      });
+
+      window.addEventListener('resize', positionControls);
+      window.addEventListener('load', positionControls);
+      window.addEventListener('scroll', function () {
+        if (!document.body.classList.contains('is-controls-open')) return;
+        var rect = controlsWrap.getBoundingClientRect();
+        if (rect.bottom < 0 || rect.top > window.innerHeight) {
+          closeControls();
+        } else {
+          positionControls();
+        }
+      }, { passive: true });
+
+      document.querySelectorAll(iframeSelector).forEach(bindIframe);
+      positionControls();
+
+      var observer = new MutationObserver(function () {
+        document.querySelectorAll(iframeSelector).forEach(bindIframe);
+      });
+      observer.observe(document.body, { childList: true, subtree: true });
+    })();
+
+    (function () {
+      var searchForm = document.getElementById('ribbonSearchForm');
+      var searchInput = document.getElementById('ribbonSearchInput');
+      var searchBtn = document.getElementById('ribbonSearchBtn');
+      var gearBtn = document.getElementById('controlsGearBtn');
+      if (!searchForm || !searchInput || !searchBtn) return;
+
+      if (searchInput.value.trim() !== '') {
+        searchForm.classList.add('is-open');
+      }
+
+      searchBtn.addEventListener('click', function () {
+        document.body.classList.remove('is-controls-open', 'controls-overlap-note');
+        if (gearBtn) gearBtn.setAttribute('aria-expanded', 'false');
+        var updatesDrawer = document.getElementById('updatesDrawer');
+        var updateBtn = document.getElementById('updateToggleBtn');
+        if (updatesDrawer) updatesDrawer.setAttribute('hidden', '');
+        if (updateBtn) {
+          updateBtn.classList.remove('is-active');
+          updateBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        if (!searchForm.classList.contains('is-open')) {
+          searchForm.classList.add('is-open');
+          searchInput.focus();
+        } else if (searchInput.value.trim() !== '') {
+          searchForm.submit();
+        } else {
+          searchForm.classList.remove('is-open');
+        }
+      });
+
+      searchInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          searchForm.classList.remove('is-open');
+          searchInput.blur();
+        }
+      });
+
+      document.addEventListener('click', function (e) {
+        if (!searchForm.contains(e.target) && searchInput.value.trim() === '') {
+          searchForm.classList.remove('is-open');
+        }
+      });
+    })();
+
+    function togglePostTags(btn) {
+      var footer = btn.closest('.post-footer');
+      var drawer = footer.querySelector('.tags-drawer');
+      if (!drawer) return;
+      var isHidden = drawer.hasAttribute('hidden');
+      if (isHidden) {
+        drawer.removeAttribute('hidden');
+        btn.classList.add('is-active');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        drawer.setAttribute('hidden', '');
+        btn.classList.remove('is-active');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+
+    var linkIcon = '<svg viewBox="0 0 24 24"><path d="M3.9 12c0-1.71 1.39-3.1 3.1-3.1h4V7H7c-2.76 0-5 2.24-5 5s2.24 5 5 5h4v-1.9H7c-1.71 0-3.1-1.39-3.1-3.1zM8 13h8v-2H8v2zm9-6h-4v1.9h4c1.71 0 3.1 1.39 3.1 3.1s-1.39 3.1-3.1 3.1h-4V17h4c2.76 0 5-2.24 5-5s-2.24-5-5-5z"/></svg>';
+    var checkIcon = '<svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>';
+
+    function copyPostLink(btn) {
+      var url = btn.getAttribute('data-url');
+      if (!url) return;
+
+      var markCopied = function () {
+        btn.classList.add('is-copied');
+        btn.innerHTML = checkIcon;
+        clearTimeout(btn._copyTimer);
+        btn._copyTimer = setTimeout(function () {
+          btn.classList.remove('is-copied');
+          btn.innerHTML = linkIcon;
+        }, 1600);
+      };
+
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(markCopied).catch(function () {
+          fallbackCopy(url, markCopied);
+        });
+      } else {
+        fallbackCopy(url, markCopied);
+      }
+    }
+
+    function fallbackCopy(text, onDone) {
+      var input = document.createElement('textarea');
+      input.value = text;
+      input.setAttribute('readonly', '');
+      input.style.position = 'fixed';
+      input.style.top = '-9999px';
+      document.body.appendChild(input);
+      input.select();
+      try {
+        document.execCommand('copy');
+        if (onDone) onDone();
+      } catch (e) {}
+      document.body.removeChild(input);
+    }
+
+    var scrollTopBtn = document.getElementById('scrollTopBtn');
+    if (scrollTopBtn) {
+      window.addEventListener('scroll', function () {
+        if (window.scrollY > 280) {
+          scrollTopBtn.classList.add('is-visible');
+        } else {
+          scrollTopBtn.classList.remove('is-visible');
+        }
+      });
+      scrollTopBtn.addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+    }
+
+    function fixResponsiveVideos(scope) {
+      var rootEl = scope || document;
+
+      rootEl.querySelectorAll('.tumblr_video_container').forEach(function (container) {
+        var iframe = container.querySelector('iframe');
+        if (!iframe) return;
+        var ratio = iframe.dataset.origRatio;
+        if (!ratio) {
+          var w = parseFloat(iframe.getAttribute('data-width') || iframe.getAttribute('width') || container.style.width);
+          var h = parseFloat(iframe.getAttribute('data-height') || iframe.getAttribute('height') || container.style.height);
+          if (w > 0 && h > 0) {
+            ratio = w + ' / ' + h;
+            iframe.dataset.origRatio = ratio;
+          }
+        }
+        container.style.setProperty('width', '100%', 'important');
+        container.style.setProperty('max-width', '100%', 'important');
+        container.style.setProperty('height', 'auto', 'important');
+        iframe.style.setProperty('width', '100%', 'important');
+        iframe.style.setProperty('max-width', '100%', 'important');
+        iframe.style.setProperty('height', '100%', 'important');
+        iframe.setAttribute('allow', 'autoplay; fullscreen; picture-in-picture');
+        if (ratio) {
+          container.style.setProperty('aspect-ratio', ratio, 'important');
+          iframe.style.setProperty('aspect-ratio', ratio, 'important');
+        }
+      });
+
+      rootEl.querySelectorAll('iframe[src*="youtube.com"], iframe[src*="youtube-nocookie.com"], iframe[src*="youtu.be"], iframe[src*="vimeo.com"]').forEach(function (iframe) {
+        var fig = iframe.closest('figure.tmblr-embed, figure.tmblr-full, .tumblr_video_container');
+        var ratio = iframe.dataset.origRatio;
+        if (!ratio) {
+          var w = parseFloat((fig && fig.getAttribute('data-orig-width')) || iframe.getAttribute('data-width') || iframe.getAttribute('width') || 0);
+          var h = parseFloat((fig && fig.getAttribute('data-orig-height')) || iframe.getAttribute('data-height') || iframe.getAttribute('height') || 0);
+          ratio = (w > 0 && h > 0) ? (w + ' / ' + h) : '16 / 9';
+          iframe.dataset.origRatio = ratio;
+        }
+        iframe.removeAttribute('width');
+        iframe.removeAttribute('height');
+
+        var canFillParent = fig && !fig.querySelector('figcaption, p');
+        if (canFillParent) {
+          fig.style.setProperty('width', '100%', 'important');
+          fig.style.setProperty('max-width', '100%', 'important');
+          fig.style.setProperty('height', 'auto', 'important');
+          fig.style.setProperty('padding', '0', 'important');
+          fig.style.setProperty('margin', '0', 'important');
+          fig.style.setProperty('aspect-ratio', ratio, 'important');
+          fig.style.setProperty('position', 'relative', 'important');
+          fig.style.setProperty('overflow', 'hidden', 'important');
+          iframe.style.setProperty('position', 'absolute', 'important');
+          iframe.style.setProperty('inset', '0', 'important');
+          iframe.style.setProperty('width', '100%', 'important');
+          iframe.style.setProperty('height', '100%', 'important');
+        } else {
+          iframe.style.setProperty('width', '100%', 'important');
+          iframe.style.setProperty('height', 'auto', 'important');
+          iframe.style.setProperty('aspect-ratio', ratio, 'important');
+        }
+        iframe.style.setProperty('max-width', '100%', 'important');
+        iframe.style.setProperty('border', 'none', 'important');
+        iframe.style.setProperty('display', 'block', 'important');
+      });
+
+      rootEl.querySelectorAll('iframe.spotify_audio_player, iframe[src*="spotify.com"]').forEach(function (iframe) {
+        var src = (iframe.getAttribute('src') || '').toLowerCase();
+        var targetHeight = iframe.dataset.origHeight;
+        if (!targetHeight) {
+          var rawH = parseFloat(iframe.getAttribute('height') || 0);
+          if (
+            src.includes('/embed/album') ||
+            src.includes('/embed/playlist') ||
+            src.includes('/embed/artist') ||
+            src.includes('spotify:album') ||
+            src.includes('spotify:playlist') ||
+            src.includes('spotify:artist') ||
+            src.includes('spotify%3aalbum') ||
+            src.includes('spotify%3aplaylist') ||
+            src.includes('spotify%3aartist')
+          ) {
+            targetHeight = (rawH >= 152 ? rawH : 352) + 'px';
+          } else if (
+            src.includes('/embed/episode') ||
+            src.includes('/embed/show') ||
+            src.includes('spotify:episode') ||
+            src.includes('spotify:show') ||
+            src.includes('spotify%3aepisode') ||
+            src.includes('spotify%3ashow')
+          ) {
+            targetHeight = (rawH >= 152 ? rawH : 152) + 'px';
+          } else {
+            targetHeight = '80px';
+          }
+          iframe.dataset.origHeight = targetHeight;
+        }
+        iframe.removeAttribute('width');
+        iframe.removeAttribute('height');
+        iframe.style.setProperty('width', '100%', 'important');
+        iframe.style.setProperty('max-width', '100%', 'important');
+        iframe.style.setProperty('height', targetHeight, 'important');
+        iframe.style.setProperty('border', 'none', 'important');
+        iframe.style.setProperty('box-shadow', 'none', 'important');
+        iframe.style.setProperty('background', 'transparent', 'important');
+        var parentFig = iframe.closest('figure, .tmblr-embed, .tmblr-full');
+        if (parentFig) {
+          parentFig.style.setProperty('width', '100%', 'important');
+          parentFig.style.setProperty('max-width', '100%', 'important');
+          parentFig.style.setProperty('height', 'auto', 'important');
+          parentFig.style.setProperty('padding', '0', 'important');
+          parentFig.style.setProperty('background', 'transparent', 'important');
+        }
+      });
+
+      rootEl.querySelectorAll('video').forEach(function (vid) {
+        vid.setAttribute('controls', 'controls');
+        vid.setAttribute('playsinline', 'playsinline');
+        vid.style.width = '100%';
+        vid.style.maxWidth = '100%';
+        vid.style.height = 'auto';
+      });
+    }
+
+    document.querySelectorAll('p').forEach(function (p) {
+      if (p.innerHTML.trim() === '' && !p.querySelector('img, figure, video, iframe')) {
+        p.remove();
+      }
+    });
+
+    var posts = [];
+    {block:Posts}
+      try {
+        posts.push({ npf: JSON.parse({JSNPF}), id: {JSPostID} });
+      } catch (e) {}
+    {/block:Posts}
+
+    function updateTypes(type, article) {
+      article.classList.remove('text-post');
+      article.classList.add(type + '-post', 'npf-post');
+    }
+
+    posts.forEach(function (post) {
+      var npf = post.npf;
+      var article = document.getElementById('post-' + post.id);
+      if (!article || !npf) return;
+
+      var caption = article.querySelector('.caption:not(:empty)');
+      if (caption !== null && article.classList.contains('text-post')) {
+        var trail = Array.isArray(npf.trail) ? npf.trail : [];
+        var content = Array.isArray(npf.content) ? npf.content : [];
+
+        if (trail.length || content.length) {
+          var firstTrailItem = trail[0] && trail[0].content && trail[0].content[0];
+          var firstContentItem = content[0];
+          var firstType = firstTrailItem ? firstTrailItem.type : (firstContentItem ? firstContentItem.type : null);
+
+          switch (firstType) {
+            case 'image':
+              updateTypes('photos', article);
+              break;
+            case 'video': {
+              updateTypes('video', article);
+              var video = article.querySelector('figure');
+              if (video) caption.before(video);
+              break;
+            }
+            case 'link':
+              updateTypes('link', article);
+              break;
+            case 'audio':
+              updateTypes('audio', article);
+              break;
+            case 'quote':
+              updateTypes('quote', article);
+              break;
+          }
+
+          if (article.classList.contains('photos-post')) {
+            var photoset = document.createElement('div');
+            photoset.classList.add('npf-photos');
+
+            var sourceContainer = article.querySelector('.reblog-content') || caption;
+            var photoBreak = sourceContainer.querySelector(':scope > p, :scope > h1, :scope > h2');
+            var elements = [];
+
+            if (photoBreak) {
+              var prevElement = sourceContainer.firstElementChild;
+              while (prevElement && prevElement !== photoBreak) {
+                elements.push(prevElement);
+                prevElement = prevElement.nextElementSibling;
+              }
+            } else {
+              elements = Array.from(sourceContainer.querySelectorAll(':scope > .npf_row, :scope > figure'));
+              if (!elements.length) {
+                elements = Array.from(article.querySelectorAll('.npf_row'));
+              }
+            }
+
+            if (!elements.length) {
+              var singleFig = sourceContainer.querySelector('figure') || article.querySelector('figure');
+              if (singleFig) elements = [singleFig];
+            }
+
+            elements.forEach(function (el) {
+              photoset.append(el);
+            });
+
+            if (photoset.childElementCount > 0) {
+              caption.before(photoset);
+            }
+
+            article.classList.remove('photos-post');
+            if (photoset.querySelectorAll('.npf_row').length > 1) {
+              updateTypes('photoset', article);
+            } else {
+              updateTypes('photo', article);
+            }
+          }
+
+          var reblogHeader = article.querySelector('.reblog-header');
+          var reblogContent = article.querySelector('.reblog-content');
+          if (
+            reblogHeader &&
+            reblogHeader.nextElementSibling === reblogContent &&
+            reblogContent &&
+            reblogContent.childElementCount === 0 &&
+            reblogContent.textContent.trim() === ''
+          ) {
+            var reblogWrap = reblogHeader.closest('.reblogs');
+            if (reblogWrap) {
+              reblogWrap.remove();
+            } else {
+              reblogHeader.remove();
+              reblogContent.remove();
+            }
+          }
+
+          if (
+            caption.textContent.trim() === '' &&
+            !caption.querySelector('img, figure, video, iframe, audio, .reblogs, .npf-link-block, .poll-post')
+          ) {
+            caption.innerHTML = '';
+          }
+        }
+      }
+
+      article.querySelectorAll('.caption.original-post, .reblog-content').forEach(function (box) {
+        var paragraphs = Array.from(box.querySelectorAll(':scope > p.npf_chat'));
+        if (paragraphs.length > 1) {
+          var group = document.createElement('div');
+          group.className = 'npf-chat-group';
+          paragraphs[0].parentNode.insertBefore(group, paragraphs[0]);
+          paragraphs.forEach(function (p) { group.appendChild(p); });
+        }
+      });
+    });
+
+    fixResponsiveVideos(document);
+    window.addEventListener('resize', function () { fixResponsiveVideos(document); });
+  </script>
+</body>
+</html>
